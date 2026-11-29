@@ -1,0 +1,913 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Nocta: the matte-black wallet for role-play</title>
+<meta name="description" content="Nocta is a free, matte-black card wallet for role-play with friends. Design cards, go ghost, trade sample crypto. Sample money only, and everything stays encrypted on your device.">
+<link rel="canonical" href="https://oi3h.github.io/nocta/">
+<meta name="theme-color" content="#0a0a0b">
+<meta name="color-scheme" content="dark">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Nocta">
+<meta property="og:title" content="Nocta: the matte-black wallet for role-play">
+<meta property="og:description" content="Design cards, go ghost and trade sample crypto. Sample money only. Free for Windows, Linux and your phone's browser.">
+<meta property="og:url" content="https://oi3h.github.io/nocta/">
+<meta property="og:image" content="https://oi3h.github.io/nocta/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A matte black Nocta card next to the Nocta wallet app">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" href="assets/img/icon-64.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preload" href="assets/fonts/inter-tight-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/fonts.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Nocta","applicationCategory":"GameApplication","operatingSystem":"Windows 10, Windows 11, Linux, Web","softwareVersion":"2.2.0","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"A matte-black card wallet for role-play. Sample money only.","url":"https://oi3h.github.io/nocta/"}
+</script>
+<style>
+/* Nocta site. One page in bands: announcement, hero, the role-play promise, features (with a card you can design),
+   two spaces (Nocta / Crypto), privacy, desktop, what's new, downloads, questions. Matches the app's design system. */
+:root{
+  --bg:#0a0a0b;--bg2:#0d0d0f;--p1:#111113;--p2:#161619;--p3:#1c1c20;
+  --ln:rgba(255,255,255,.07);--ln2:rgba(255,255,255,.12);--ln3:rgba(255,255,255,.2);
+  --t1:#f2f2f0;--t2:#a8a8a4;--t3:#83837c;--ac:#e9e6df;
+  --ok:#7fd1a3;--bad:#ff8a80;--cr1:#b9a7ff;--cr2:#8fe3d0;
+  --r1:12px;--r2:18px;--r3:28px;
+  --e:cubic-bezier(.2,.8,.2,1);--spring:cubic-bezier(.34,1.4,.5,1);
+  --sans:NInter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;--disp:NTight,NInter,system-ui,sans-serif;
+  --serif:NSerif,Georgia,serif;--mono:NMono,ui-monospace,Consolas,monospace;
+  --wrap:1180px;--gut:max(20px,env(safe-area-inset-left,0px));
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:84px;-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--t1);font:400 16px/1.6 var(--sans);-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;overflow-x:hidden}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+button{font:inherit;color:inherit}
+h1,h2,h3,h4{margin:0;font-family:var(--disp);font-weight:600;letter-spacing:-.025em;text-wrap:balance}
+p{margin:0}
+.wrap{max-width:var(--wrap);margin:0 auto;padding-left:var(--gut);padding-right:max(20px,env(safe-area-inset-right,0px))}
+.sr{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.skip{position:fixed;left:12px;top:-60px;z-index:100;background:var(--ac);color:#0b0b0c;padding:10px 16px;border-radius:10px;font-weight:600;text-decoration:none;transition:top .2s}
+.skip:focus{top:12px}
+:focus-visible{outline:2px solid var(--ac);outline-offset:3px;border-radius:8px}
+::selection{background:rgba(233,230,223,.22)}
+.eyebrow{font:500 12px/1 var(--disp);letter-spacing:.2em;text-transform:uppercase;color:var(--t3)}
+.lead{font-size:clamp(17px,1.6vw,19px);line-height:1.6;color:var(--t2);max-width:46ch}
+.mono{font-family:var(--mono)}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:0 22px;border-radius:14px;border:1px solid var(--ln2);background:transparent;color:var(--t1);
+  font:500 15px/1 var(--sans);text-decoration:none;cursor:pointer;white-space:nowrap;transition:background .2s,border-color .2s,transform .15s var(--e),box-shadow .2s;-webkit-tap-highlight-color:transparent}
+.btn:hover{background:rgba(255,255,255,.05);border-color:var(--ln3)}
+.btn:active{transform:scale(.97)}
+.btn.pri{background:var(--ac);border-color:var(--ac);color:#0b0b0c;font-weight:600;box-shadow:0 10px 30px -12px rgba(233,230,223,.45)}
+.btn.pri:hover{background:#fff;border-color:#fff}
+.btn.lg{min-height:56px;padding:0 26px;font-size:16px;border-radius:16px}
+.btn svg{width:18px;height:18px;flex:none}
+.btn small{font:500 12px var(--mono);opacity:.6;letter-spacing:0}
+.pill{display:inline-flex;align-items:center;gap:8px;height:30px;padding:0 13px;border-radius:999px;border:1px solid var(--ln2);background:rgba(255,255,255,.03);font:500 13px var(--sans);color:var(--t2);white-space:nowrap}
+.pill .dot{width:6px;height:6px;border-radius:50%;background:var(--ok);box-shadow:0 0 10px var(--ok)}
+
+/* announcement + header */
+.announce{border-bottom:1px solid var(--ln);background:linear-gradient(90deg,rgba(185,167,255,.06),rgba(143,227,208,.05));font-size:14px}
+.announce .wrap{display:flex;align-items:center;justify-content:center;gap:12px;min-height:42px;flex-wrap:wrap;padding-top:6px;padding-bottom:6px;text-align:center}
+.announce .new{font:600 11px/1 var(--disp);letter-spacing:.14em;text-transform:uppercase;padding:5px 8px;border-radius:6px;background:var(--ac);color:#0b0b0c}
+.announce a{color:var(--t1);text-underline-offset:3px;text-decoration-color:var(--ln3);white-space:nowrap}
+.announce span.txt{color:var(--t2)}
+header.top{position:sticky;top:0;z-index:40;transition:background .3s,border-color .3s,backdrop-filter .3s;border-bottom:1px solid transparent}
+header.top.scrolled{background:rgba(10,10,11,.72);-webkit-backdrop-filter:saturate(160%) blur(18px);backdrop-filter:saturate(160%) blur(18px);border-bottom-color:var(--ln)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;height:68px;gap:20px}
+.brand{display:flex;align-items:center;gap:11px;min-height:44px;text-decoration:none;font:600 15px/1 var(--disp);letter-spacing:.32em;flex:none}
+.brand img{width:30px;height:30px;border-radius:8px}
+nav.main{display:flex;align-items:center;gap:4px}
+nav.main a{text-decoration:none;color:var(--t2);font-size:14px;padding:9px 12px;border-radius:10px;transition:color .2s,background .2s}
+nav.main a:hover{color:var(--t1);background:rgba(255,255,255,.04)}
+nav.main .btn{min-height:40px;padding:0 16px;font-size:14px;margin-left:8px;color:#0b0b0c}
+nav.main .btn:hover{color:#0b0b0c;background:#fff}
+.menu-btn{display:none;width:44px;height:44px;border-radius:12px;border:1px solid var(--ln2);background:transparent;cursor:pointer;place-items:center}
+.menu-btn svg{width:20px;height:20px}
+@media (max-width:900px){
+  .menu-btn{display:grid}
+  nav.main{position:fixed;inset:68px 0 auto 0;flex-direction:column;align-items:stretch;gap:2px;padding:12px var(--gut) 20px;background:rgba(10,10,11,.97);-webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px);border-bottom:1px solid var(--ln);
+    transform:translateY(-8px);opacity:0;visibility:hidden;transition:opacity .22s,transform .3s var(--e),visibility 0s .3s}
+  nav.main.open{opacity:1;transform:none;visibility:visible;transition:opacity .22s,transform .3s var(--e)}
+  nav.main a{font-size:17px;padding:14px 12px}
+  nav.main .btn{margin:10px 0 0;min-height:50px;font-size:16px}
+  header.top.menu-open{background:rgba(10,10,11,.97)}
+}
+
+/* hero */
+.hero{position:relative;padding:clamp(40px,7vw,96px) 0 clamp(56px,8vw,110px);overflow:hidden}
+.hero::before{content:"";position:absolute;inset:-20% -10% auto;height:120%;background:radial-gradient(50% 45% at 72% 38%,rgba(185,167,255,.09),transparent 70%),radial-gradient(40% 40% at 18% 20%,rgba(255,255,255,.045),transparent 70%);pointer-events:none}
+.hero .wrap{position:relative;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(32px,5vw,72px);align-items:center}
+.hero h1{font-size:clamp(44px,6.6vw,86px);line-height:.98;letter-spacing:-.04em;margin:22px 0 22px}
+.hero h1 em{font:italic 500 1.08em/1 var(--serif);letter-spacing:-.01em;color:var(--ac)}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+.fine{margin-top:16px;font-size:13px;color:var(--t3)}
+.fine bdi{color:var(--t2)}
+.calm{margin-top:22px;max-width:520px;display:flex;gap:12px;align-items:flex-start;padding:14px 16px;border:1px solid var(--ln);border-radius:var(--r2);background:rgba(255,255,255,.025);font-size:14px;color:var(--t2)}
+.calm b{color:var(--t1);font-weight:600}
+.calm .ic{flex:none;width:26px;height:26px;border-radius:50%;display:grid;place-items:center;background:rgba(233,230,223,.1);color:var(--ac);font:700 13px var(--disp)}
+.stage{position:relative;height:clamp(460px,52vw,620px)}
+.phone{position:absolute;right:4%;top:0;width:min(300px,62%);aspect-ratio:780/1688;border-radius:44px;padding:9px;background:linear-gradient(160deg,#2a2a2e,#111113 40%,#1c1c1f);box-shadow:0 60px 100px -40px rgba(0,0,0,.95),0 0 0 1px rgba(255,255,255,.08),inset 0 0 0 1px rgba(255,255,255,.05)}
+.phone>img,.phone>.screen{width:100%;height:100%;border-radius:36px;object-fit:cover;object-position:top;background:#0a0a0b}
+.hero .phone{transform:rotate(3deg);animation:rise 1.1s .1s var(--e) both}
+.float-card{position:absolute;left:0;bottom:12%;width:min(340px,70%);z-index:2;animation:rise 1.1s .25s var(--e) both}
+.chipf{position:absolute;z-index:3;display:flex;align-items:center;gap:8px;padding:9px 13px;border-radius:13px;border:1px solid var(--ln2);background:rgba(20,20,23,.78);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);font:500 13px var(--sans);box-shadow:0 20px 40px -20px #000;white-space:nowrap}
+.chipf svg{width:16px;height:16px}
+.chipf.c1{left:6%;top:12%;animation:rise .9s .5s var(--e) both,bob 6s 1.4s ease-in-out infinite}
+.chipf.c2{right:0;bottom:6%;animation:rise .9s .65s var(--e) both,bob 7s 1.6s ease-in-out infinite reverse}
+.chipf .g{color:var(--ok)}
+@keyframes rise{from{opacity:0;transform:translateY(28px)}}
+@keyframes bob{50%{transform:translateY(-8px)}}
+@media (max-width:900px){
+  .hero .wrap{grid-template-columns:1fr}
+  .stage{height:auto;aspect-ratio:1/1.02;max-width:520px;width:100%;margin:0 auto}
+}
+@media (max-width:520px){
+  .cta .btn{flex:1 1 100%}
+  .stage{aspect-ratio:1/1.12}
+  .phone{width:58%;right:2%;border-radius:34px;padding:7px}
+  .phone>img{border-radius:28px}
+  .float-card{width:74%}
+  .chipf{font-size:12px;padding:8px 11px}
+}
+
+/* card (mirrors the app's card) */
+.ncard{--a:#0b0b0c;--b:#202024;--fin:linear-gradient(135deg,var(--a),var(--b));--ink:#e9e7e2;position:relative;aspect-ratio:1.586;border-radius:16px;overflow:hidden;color:var(--ink);padding:7% 7.5%;
+  display:flex;flex-direction:column;justify-content:space-between;background:var(--fx,none),linear-gradient(135deg,var(--a),var(--b));container-type:inline-size;isolation:isolate;
+  box-shadow:0 40px 70px -30px rgba(0,0,0,.95),0 2px 6px rgba(0,0,0,.5),inset 0 1px 0 rgba(255,255,255,.08),inset 0 0 0 1px rgba(255,255,255,.05);
+  transform:perspective(1000px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));transition:transform .7s var(--spring),background .5s var(--e)}
+.ncard::before{content:"";position:absolute;inset:0;z-index:-1;opacity:.2;mix-blend-mode:overlay;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+.ncard::after{content:"";position:absolute;inset:-40%;pointer-events:none;background:linear-gradient(115deg,transparent 38%,rgba(255,255,255,.08) 48%,transparent 58%);transform:translate3d(var(--mx,0%),0,0);transition:transform .7s var(--spring)}
+.ncard .row{display:flex;justify-content:space-between;align-items:flex-start;gap:8px}
+.ncard .wm{font:600 6cqw/1 var(--disp);letter-spacing:.32em}
+.ncard .nfc{width:5.5cqw;height:5.5cqw;opacity:.75}
+.ncard .chip{width:15%;aspect-ratio:1.3;border-radius:16%;background:linear-gradient(135deg,#c2bdb2,#6d6a63 55%,#a29e95);box-shadow:inset 0 0 0 1px rgba(0,0,0,.25);position:relative}
+.ncard .chip::after{content:"";position:absolute;inset:22% 30%;border:1px solid rgba(0,0,0,.25);border-radius:3px}
+.ncard .num{font:500 5.6cqw/1 var(--mono);letter-spacing:.12em;opacity:.92;margin-top:-2%}
+.ncard .bot{display:flex;justify-content:space-between;align-items:flex-end;gap:8px;font:500 3.6cqw/1.2 var(--disp);letter-spacing:.18em;text-transform:uppercase;opacity:.75}
+.ncard .bot .eng{max-width:62%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.ncard .bot .kind{letter-spacing:.06em;text-transform:none;opacity:.8}
+.ncard .ghost{position:absolute;right:7%;top:24%;width:10cqw;height:10cqw;opacity:0;transform:scale(.6);transition:opacity .4s,transform .5s var(--spring);filter:drop-shadow(0 4px 10px rgba(0,0,0,.5))}
+.ncard.ghosted .ghost{opacity:.95;transform:none}
+.ncard.ghosted .num{filter:blur(3px);opacity:.5;transition:filter .5s,opacity .5s}
+.ncard.light{--ink:#1a1916}
+.ncard.light .chip{background:linear-gradient(135deg,#ead492,#9c7d3c 55%,#d4b46a)}
+
+/* sections */
+section.band{padding:clamp(72px,10vw,140px) 0;position:relative}
+section.band.alt{background:var(--bg2);border-top:1px solid var(--ln);border-bottom:1px solid var(--ln)}
+.head{display:grid;gap:14px;max-width:720px;margin-bottom:clamp(36px,5vw,60px)}
+.head.center{margin-left:auto;margin-right:auto;text-align:center;justify-items:center}
+.head h2{font-size:clamp(34px,4.6vw,58px);line-height:1.02;letter-spacing:-.035em}
+.head h2 em{font:italic 500 1.08em/1 var(--serif);color:var(--ac);letter-spacing:-.01em}
+.head p{color:var(--t2);font-size:clamp(16px,1.5vw,18px);max-width:58ch}
+
+/* marquee */
+.marquee{border-top:1px solid var(--ln);border-bottom:1px solid var(--ln);overflow:hidden;padding:18px 0;background:var(--bg2);-webkit-mask:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent);mask:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent)}
+.track{display:flex;gap:44px;width:max-content;animation:slide 48s linear infinite;font:500 clamp(15px,1.6vw,18px)/1 var(--disp);color:var(--t3);white-space:nowrap}
+.track span{display:inline-flex;align-items:center;gap:44px}
+.track span::after{content:"";width:5px;height:5px;border-radius:50%;background:var(--ln3)}
+@keyframes slide{to{transform:translateX(-50%)}}
+
+/* promise */
+.promise{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.pr{padding:26px;border:1px solid var(--ln);border-radius:var(--r3);background:linear-gradient(180deg,rgba(255,255,255,.03),transparent);display:grid;gap:10px;align-content:start}
+.pr .ic{width:44px;height:44px;border-radius:13px;display:grid;place-items:center;background:var(--p3);border:1px solid var(--ln);margin-bottom:6px}
+.pr .ic svg{width:21px;height:21px}
+.pr h3{font-size:21px}
+.pr p{color:var(--t2);font-size:15px}
+@media (max-width:820px){.promise{grid-template-columns:1fr}}
+
+/* bento */
+.bento{display:grid;grid-template-columns:repeat(6,1fr);gap:16px}
+.tile{position:relative;overflow:hidden;border:1px solid var(--ln);border-radius:var(--r3);background:var(--p1);padding:28px;display:flex;flex-direction:column;gap:10px;min-height:300px;isolation:isolate}
+.tile h3{font-size:22px}
+.tile p{color:var(--t2);font-size:15px;max-width:40ch}
+.tile .tag{font:500 12px var(--mono);color:var(--t3)}
+.t-studio{grid-column:span 4;flex-direction:row;gap:28px;align-items:stretch;padding:0}
+.t-studio .txt{padding:32px 0 32px 32px;display:flex;flex-direction:column;gap:12px;flex:1;min-width:0}
+.t-studio .shot{flex:none;width:44%;align-self:flex-end;margin-right:28px;margin-top:28px}
+.shot.phone-crop{border-radius:26px 26px 0 0;overflow:hidden;border:1px solid var(--ln2);border-bottom:0;box-shadow:0 -20px 60px -30px rgba(0,0,0,.9)}
+.shot.phone-crop img{width:100%;aspect-ratio:780/1000;object-fit:cover;object-position:top}
+.t-ghost{grid-column:span 2;justify-content:flex-end;min-height:360px}
+.t-ghost .mini{position:relative;margin-bottom:auto;padding:6px 0 18px}
+.t-cards{grid-column:span 2}
+.t-scan{grid-column:span 2}
+.t-console{grid-column:span 2;background:#070708}
+.t-markets{grid-column:span 3}
+.t-browse{grid-column:span 3}
+.t-wide-img{margin:6px -28px -28px;border-top:1px solid var(--ln)}
+.t-wide-img img{width:100%;aspect-ratio:16/8.4;object-fit:cover;object-position:top left}
+.term{font:500 12.5px/1.6 var(--mono);color:#8fe3a8;background:#050506;border:1px solid var(--ln);border-radius:14px;padding:14px 16px;margin-top:auto;overflow:hidden;white-space:pre}
+.term .p{color:var(--t3)}
+.term .o{color:var(--t2)}
+.scanbox{position:relative;margin-top:auto;height:150px;border-radius:16px;border:1px solid var(--ln);background:radial-gradient(circle at 50% 50%,#17171a,#0c0c0e);display:grid;place-items:center;overflow:hidden}
+.scanbox .qr{width:86px;height:86px;opacity:.9}
+.scanbox .corner{position:absolute;width:118px;height:118px;border-radius:18px;
+  background:linear-gradient(var(--ac),var(--ac)) top left/22px 2px,linear-gradient(var(--ac),var(--ac)) top left/2px 22px,linear-gradient(var(--ac),var(--ac)) top right/22px 2px,linear-gradient(var(--ac),var(--ac)) top right/2px 22px,
+  linear-gradient(var(--ac),var(--ac)) bottom left/22px 2px,linear-gradient(var(--ac),var(--ac)) bottom left/2px 22px,linear-gradient(var(--ac),var(--ac)) bottom right/22px 2px,linear-gradient(var(--ac),var(--ac)) bottom right/2px 22px;background-repeat:no-repeat}
+.scanbox .laser{position:absolute;left:calc(50% - 56px);width:112px;height:2px;background:linear-gradient(90deg,transparent,var(--ok),transparent);box-shadow:0 0 12px var(--ok);animation:laser 2.6s ease-in-out infinite}
+@keyframes laser{0%,100%{top:calc(50% - 52px)}50%{top:calc(50% + 50px)}}
+.browser-mini{margin-top:auto;border:1px solid var(--ln);border-radius:14px;background:var(--bg);overflow:hidden}
+.browser-mini .bar{display:flex;align-items:center;gap:10px;padding:10px 12px;border-bottom:1px solid var(--ln);font:500 12.5px var(--mono);color:var(--t2)}
+.browser-mini .bar .lock{color:var(--ok)}
+.browser-mini .list{padding:10px 12px;display:grid;gap:6px;font-size:13px;color:var(--t3)}
+.browser-mini .list div{display:flex;justify-content:space-between;gap:10px}
+.browser-mini .list b{color:var(--bad);font-weight:500;font-family:var(--mono);font-size:12px}
+@media (max-width:1000px){
+  .bento{grid-template-columns:repeat(2,1fr)}
+  .t-studio,.t-markets,.t-browse{grid-column:span 2}
+  .t-ghost,.t-cards,.t-scan,.t-console{grid-column:span 1}
+}
+@media (max-width:680px){
+  .bento{grid-template-columns:1fr}
+  .tile,.t-studio,.t-ghost,.t-cards,.t-scan,.t-console,.t-markets,.t-browse{grid-column:span 1}
+  .t-studio{flex-direction:column;gap:0}
+  .t-studio .txt{padding:28px 28px 0}
+  .t-studio .shot{width:78%;align-self:center;margin:24px auto 0}
+  .tile{min-height:0;padding:24px}
+  .t-wide-img{margin:6px -24px -24px}
+}
+
+/* designer */
+.designer{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(28px,5vw,64px);align-items:center}
+.designer .preview{position:relative;padding:clamp(24px,5vw,64px);border-radius:var(--r3);border:1px solid var(--ln);background:radial-gradient(70% 80% at 50% 40%,#1a1a1d,#0b0b0c);min-height:100%;display:grid;place-items:center;overflow:hidden}
+.designer .preview .ncard{width:min(100%,440px)}
+.flyghost{position:absolute;left:-90px;bottom:18%;width:64px;height:64px;opacity:0;pointer-events:none;z-index:5;filter:drop-shadow(0 10px 20px rgba(0,0,0,.6))}
+.flyghost.go{animation:fly 1.6s var(--e) forwards}
+@keyframes fly{0%{opacity:0;transform:translate(0,0) scale(.7) rotate(-8deg)}15%{opacity:1}60%{transform:translate(calc(var(--w,600px)*.55),-60px) scale(1.3) rotate(6deg);opacity:1}100%{transform:translate(calc(var(--w,600px) + 120px),-10px) scale(.8) rotate(0);opacity:0}}
+.ctrls{display:grid;gap:26px}
+.ctrl{display:grid;gap:12px}
+.ctrl .lab{display:flex;justify-content:space-between;align-items:baseline;font:500 13px var(--sans);color:var(--t2)}
+.ctrl .lab output{color:var(--t1);font-family:var(--disp)}
+.swatches{display:flex;flex-wrap:wrap;gap:10px}
+.sw{width:42px;height:42px;border-radius:50%;border:0;cursor:pointer;position:relative;box-shadow:inset 0 0 0 1px rgba(255,255,255,.14);transition:transform .2s var(--spring)}
+.sw:hover{transform:scale(1.08)}
+.sw[aria-checked="true"]{box-shadow:inset 0 0 0 1px rgba(255,255,255,.14),0 0 0 2px var(--bg),0 0 0 4px var(--ac)}
+.seg{display:flex;flex-wrap:wrap;gap:6px;padding:5px;border-radius:14px;border:1px solid var(--ln);background:var(--p1);width:fit-content;max-width:100%}
+.seg button{border:0;background:transparent;color:var(--t2);padding:9px 14px;border-radius:10px;cursor:pointer;font-size:14px;transition:background .2s,color .2s;min-height:40px}
+.seg button:hover{color:var(--t1)}
+.seg button[aria-checked="true"],.seg button[aria-selected="true"]{background:var(--p3);color:var(--t1);box-shadow:inset 0 0 0 1px var(--ln2)}
+.field{display:flex;align-items:center;gap:10px;height:50px;padding:0 14px;border-radius:14px;border:1px solid var(--ln2);background:var(--p1);transition:border-color .2s}
+.field:focus-within{border-color:var(--ac)}
+.field input{flex:1;min-width:0;background:none;border:0;outline:0;color:var(--t1);font:500 16px var(--disp);letter-spacing:.08em;text-transform:uppercase}
+.field input::placeholder{color:var(--t3);letter-spacing:.04em;text-transform:none}
+.field .cnt{font:500 12px var(--mono);color:var(--t3)}
+.toggle{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 16px;border-radius:16px;border:1px solid var(--ln);background:var(--p1);cursor:pointer}
+.toggle .t{font-weight:500}
+.toggle .s{font-size:13px;color:var(--t3)}
+.switch{position:relative;flex:none;width:46px;height:28px}
+.switch input{position:absolute;inset:0;opacity:0;margin:0;cursor:pointer}
+.switch i{position:absolute;inset:0;border-radius:14px;background:#2a2a2e;transition:background .25s var(--e);pointer-events:none}
+.switch i::after{content:"";position:absolute;left:3px;top:3px;width:22px;height:22px;border-radius:50%;background:#8b8b88;transition:transform .35s var(--spring),background .25s}
+.switch input:checked+i{background:var(--ac)}
+.switch input:checked+i::after{transform:translateX(18px);background:#0b0b0c}
+.switch input:focus-visible+i{outline:2px solid var(--ac);outline-offset:3px}
+.note{font-size:13px;color:var(--t3)}
+@media (max-width:900px){.designer{grid-template-columns:1fr}.designer .preview{min-height:0}}
+
+@media (max-width:520px){.seg{width:100%}.seg button{flex:1 1 auto;padding:9px 10px}#desktabs{flex-wrap:nowrap}}
+/* spaces */
+.spaces{display:grid;grid-template-columns:minmax(0,.78fr) minmax(0,1.22fr);gap:clamp(28px,5vw,72px);align-items:center}
+.spaces .seg.big button{padding:11px 20px;font-size:15px}
+.spaces .seg.big button.cr[aria-selected="true"]{background:linear-gradient(135deg,var(--cr1),var(--cr2));color:#0b0b0c;box-shadow:none}
+.facts{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:28px}
+.fact{padding:16px;border:1px solid var(--ln);border-radius:16px;background:var(--p1)}
+.fact b{display:block;font:600 26px/1.1 var(--disp);letter-spacing:-.02em}
+.fact span{font-size:13px;color:var(--t3)}
+.panel[hidden]{display:none!important}
+.phones{display:flex;gap:clamp(12px,2vw,22px);justify-content:center;align-items:flex-start}
+.phones .phone{position:relative;right:auto;top:auto;width:min(250px,31%);flex:none;border-radius:36px;padding:7px}
+.phones .phone>img{border-radius:30px}
+.phones .phone:nth-child(2){margin-top:44px}
+.phones .phone:nth-child(3){margin-top:88px}
+.panel.on .phone{animation:rise .7s var(--e) both}
+.panel.on .phone:nth-child(2){animation-delay:.08s}
+.panel.on .phone:nth-child(3){animation-delay:.16s}
+@media (max-width:900px){.spaces{grid-template-columns:1fr}}
+@media (max-width:560px){
+  .phones .phone{width:46%}
+  .phones .phone:nth-child(3){display:none}
+  .facts{grid-template-columns:1fr 1fr 1fr}
+  .fact{padding:12px}.fact b{font-size:21px}
+}
+
+/* privacy */
+.priv{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+.spec{border:1px solid var(--ln);border-radius:var(--r3);background:var(--p1);overflow:hidden}
+.spec h3{font-size:20px;padding:24px 26px 6px}
+.spec>p{padding:0 26px 18px;color:var(--t2);font-size:15px}
+.spec dl{margin:0;border-top:1px solid var(--ln)}
+.spec .r{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px;padding:14px 26px;border-bottom:1px solid var(--ln);align-items:baseline}
+.spec .r:last-child{border-bottom:0}
+.spec dt{color:var(--t2);font-size:14px}
+.spec dd{margin:0;font:500 13px var(--mono);color:var(--t1);text-align:right}
+.spec dd .g{color:var(--ok)}
+.vault{grid-column:1/-1;display:grid;grid-template-columns:1.2fr 1fr;gap:0;border:1px solid var(--ln);border-radius:var(--r3);overflow:hidden;background:var(--p1)}
+.vault .l{padding:30px;display:grid;gap:12px;align-content:center}
+.vault .l h3{font-size:24px}
+.vault .l p{color:var(--t2);font-size:15px}
+.vault .r2{border-left:1px solid var(--ln);background:#060607;padding:22px;font:500 12.5px/1.75 var(--mono);color:var(--t3);overflow:hidden;position:relative}
+.vault .r2 .k{color:var(--cr1)}.vault .r2 .v{color:var(--t1)}.vault .r2 .c{color:#7d7d77}
+.cipher{word-break:break-all;color:#6f6f6a;transition:color .3s}
+@media (max-width:900px){.priv{grid-template-columns:1fr}.vault{grid-template-columns:1fr}.vault .r2{border-left:0;border-top:1px solid var(--ln)}}
+@media (max-width:480px){.spec .r{grid-template-columns:1fr;gap:4px}.spec dd{text-align:left}}
+
+/* desktop window */
+.win{border-radius:16px;border:1px solid var(--ln2);background:#0b0b0c;overflow:hidden;box-shadow:0 70px 120px -50px rgba(0,0,0,1),0 0 0 1px rgba(0,0,0,.6)}
+.win .tb{display:flex;align-items:center;gap:8px;height:38px;padding:0 14px;border-bottom:1px solid var(--ln);background:#0f0f11}
+.win .tb i{width:12px;height:12px;border-radius:50%}
+.win .tb span{margin-left:auto;margin-right:auto;font:500 12px var(--sans);color:var(--t3);transform:translateX(-22px)}
+.win .view{position:relative;aspect-ratio:16/10;background:#0a0a0b}
+.win .view img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top left;opacity:0;transition:opacity .45s var(--e)}
+.win .view img.on{opacity:1}
+.deskbar{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;align-items:center;margin-bottom:22px}
+.deskfeat{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:28px}
+.df{padding:20px;border:1px solid var(--ln);border-radius:var(--r2);background:var(--p1)}
+.df b{display:block;font:600 16px var(--disp);margin-bottom:4px}
+.df span{color:var(--t2);font-size:14px}
+.installer{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(24px,4vw,56px);align-items:center;margin-top:clamp(56px,7vw,96px)}
+.installer .shot{border-radius:20px;overflow:hidden;border:1px solid var(--ln2);box-shadow:0 50px 90px -40px #000}
+.installer ul{margin:18px 0 0;padding:0;list-style:none;display:grid;gap:12px}
+.installer li{display:flex;gap:12px;color:var(--t2);font-size:15px}
+.installer li::before{content:"";flex:none;width:18px;height:18px;margin-top:3px;border-radius:50%;background:rgba(127,209,163,.12) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%237fd1a3' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 12.5l4 4 8-9'/%3E%3C/svg%3E") center/11px no-repeat;border:1px solid rgba(127,209,163,.3)}
+@media (max-width:900px){.deskfeat{grid-template-columns:1fr 1fr}.installer{grid-template-columns:1fr}}
+@media (max-width:520px){.deskfeat{grid-template-columns:1fr}.win .tb span{display:none}}
+
+/* what's new */
+.changes{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.ch{padding:24px;border:1px solid var(--ln);border-radius:var(--r3);background:var(--p1);display:grid;gap:10px;align-content:start}
+.ch .v{font:500 12px var(--mono);color:var(--t3)}
+.ch h3{font-size:19px}
+.ch ul{margin:0;padding-left:18px;color:var(--t2);font-size:14.5px;display:grid;gap:6px}
+.ch.now{border-color:var(--ln3);background:linear-gradient(180deg,rgba(233,230,223,.05),var(--p1) 60%)}
+@media (max-width:900px){.changes{grid-template-columns:1fr}}
+
+/* downloads */
+.dls{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.dl{padding:26px;border:1px solid var(--ln);border-radius:var(--r3);background:var(--p1);display:flex;flex-direction:column;gap:12px}
+.dl.main{grid-column:span 2;background:radial-gradient(90% 120% at 100% 0%,rgba(233,230,223,.07),transparent 60%),var(--p1);border-color:var(--ln2);flex-direction:row;align-items:center;gap:28px}
+.dl.main .body{display:flex;flex-direction:column;gap:12px;flex:1;min-width:0}
+.dl.main img.ico{width:112px;height:112px;border-radius:26px;flex:none;box-shadow:0 30px 60px -24px #000}
+.dl .os{display:flex;align-items:center;gap:10px;font:600 13px var(--disp);letter-spacing:.06em;text-transform:uppercase;color:var(--t3)}
+.dl .os svg{width:18px;height:18px}
+.dl h3{font-size:22px}
+.dl p{color:var(--t2);font-size:14.5px}
+.dl .meta{font:500 12px var(--mono);color:var(--t3);margin-top:auto}
+.dl .btn{align-self:flex-start}
+.dl ol{margin:0;padding-left:20px;color:var(--t2);font-size:14px;display:grid;gap:4px}
+@media (max-width:980px){.dls{grid-template-columns:repeat(2,minmax(0,1fr))}.dl.main{grid-column:1/-1}}
+@media (max-width:640px){.dl .btn small{display:none}.dls{grid-template-columns:minmax(0,1fr)}.dl .btn{white-space:normal;text-align:center;line-height:1.25;padding-top:10px;padding-bottom:10px}.dl.main{flex-direction:column;align-items:flex-start}.dl.main img.ico{width:84px;height:84px;border-radius:20px}.dl .btn{align-self:stretch}}
+
+/* faq */
+.faq{max-width:820px;margin:0 auto;border-top:1px solid var(--ln)}
+.faq details{border-bottom:1px solid var(--ln)}
+.faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:22px 4px;font:500 clamp(16px,1.6vw,18px)/1.35 var(--disp)}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary .pm{flex:none;width:30px;height:30px;border-radius:50%;border:1px solid var(--ln2);position:relative;transition:transform .3s var(--e),background .2s}
+.faq summary .pm::before,.faq summary .pm::after{content:"";position:absolute;left:50%;top:50%;width:12px;height:1.5px;background:var(--t2);transform:translate(-50%,-50%)}
+.faq summary .pm::after{transform:translate(-50%,-50%) rotate(90deg);transition:transform .3s var(--e)}
+.faq details[open] .pm::after{transform:translate(-50%,-50%) rotate(0)}
+.faq summary:hover .pm{background:rgba(255,255,255,.05)}
+.faq .a{padding:0 4px 24px;color:var(--t2);font-size:15.5px;max-width:68ch;display:grid;gap:10px}
+.faq .a b{color:var(--t1);font-weight:500}
+
+/* final + footer */
+.final{text-align:center;padding:clamp(80px,11vw,150px) 0;position:relative;overflow:hidden}
+.final::before{content:"";position:absolute;left:50%;top:50%;width:900px;height:600px;transform:translate(-50%,-50%);background:radial-gradient(closest-side,rgba(233,230,223,.07),transparent);pointer-events:none}
+.final h2{font-size:clamp(40px,6vw,76px);line-height:1;letter-spacing:-.04em;position:relative}
+.final h2 em{font:italic 500 1.08em/1 var(--serif);color:var(--ac)}
+.final p{color:var(--t2);margin:18px auto 30px;max-width:46ch;position:relative}
+.final .cta{justify-content:center;position:relative}
+footer{border-top:1px solid var(--ln);padding:40px 0 calc(40px + env(safe-area-inset-bottom,0px));font-size:14px;color:var(--t3)}
+footer .wrap{display:grid;grid-template-columns:1fr auto;gap:24px;align-items:start}
+footer .legal{max-width:62ch;display:grid;gap:8px}
+footer nav{display:flex;flex-wrap:wrap;gap:6px 20px}
+footer nav a{text-decoration:none;color:var(--t2)}
+footer nav a:hover{color:var(--t1)}
+@media (max-width:700px){footer .wrap{grid-template-columns:1fr}}
+
+/* download dialog */
+dialog.dlg{border:1px solid var(--ln2);border-radius:24px;background:#111113;color:var(--t1);padding:0;width:min(480px,calc(100vw - 32px));max-height:calc(100dvh - 32px);box-shadow:0 60px 120px -40px #000}
+dialog.dlg::backdrop{background:rgba(0,0,0,.62);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+dialog.dlg[open]{animation:pop .35s var(--spring)}
+@keyframes pop{from{opacity:0;transform:translateY(14px) scale(.97)}}
+.dlg .in{padding:28px;display:grid;gap:18px}
+.dlg h3{font-size:24px}
+.dlg ol{margin:0;padding:0;list-style:none;counter-reset:s;display:grid;gap:14px}
+.dlg li{counter-increment:s;display:grid;grid-template-columns:30px 1fr;gap:12px;align-items:start;font-size:15px;color:var(--t2)}
+.dlg li::before{content:counter(s);width:30px;height:30px;border-radius:50%;display:grid;place-items:center;background:var(--p3);border:1px solid var(--ln2);font:600 13px var(--disp);color:var(--t1)}
+.dlg li b{color:var(--t1);font-weight:500}
+.smart{margin-top:10px;background:#0067b8;color:#fff;border-radius:6px;padding:14px 16px;font-family:"Segoe UI",var(--sans);display:grid;gap:8px;font-size:12.5px}
+.smart .t{font-size:17px;font-weight:300}
+.smart .m{text-decoration:underline;justify-self:start;outline:2px solid #ffd54a;outline-offset:2px;border-radius:2px}
+.smart .ra{justify-self:end;background:#fff;color:#111;padding:4px 14px;outline:2px solid #ffd54a;outline-offset:2px}
+.dlg .row{display:flex;gap:10px;justify-content:flex-end;flex-wrap:wrap}
+.dlg .x{position:absolute;right:14px;top:14px;width:38px;height:38px;border-radius:50%;border:1px solid var(--ln2);background:transparent;cursor:pointer;display:grid;place-items:center}
+.dlg .x svg{width:16px;height:16px}
+
+/* toast */
+.toast{position:fixed;left:50%;bottom:calc(20px + env(safe-area-inset-bottom,0px));transform:translate(-50%,20px);opacity:0;z-index:80;background:#1c1c20;border:1px solid var(--ln2);padding:12px 18px;border-radius:14px;font-size:14px;box-shadow:0 20px 50px -20px #000;transition:opacity .25s,transform .35s var(--e);pointer-events:none}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+
+/* reveal */
+.js .reveal{opacity:0;transform:translateY(26px);transition:opacity .8s var(--e),transform .9s var(--e)}
+.js .reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important}
+  .js .reveal{opacity:1;transform:none}
+  .track{animation:none}
+}
+@media (hover:none){.ncard{transition:transform .9s var(--e)}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-win" viewBox="0 0 24 24"><path fill="currentColor" d="M3 5.1l7.4-1v7.2H3V5.1zm0 13.8l7.4 1v-7.1H3v6.1zm8.3 1.1L21 21.4v-8.6h-9.7V20zm0-15.9v7.2H21V2.6l-9.7 1.5z"/></symbol>
+  <symbol id="i-linux" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" d="M12 3c-2.2 0-3.4 1.8-3.4 4.2 0 1.4.4 2.3-.6 3.8-1.2 1.8-2.6 3.6-2.6 6 0 .9.3 1.6.8 2.1M12 3c2.2 0 3.4 1.8 3.4 4.2 0 1.4-.4 2.3.6 3.8 1.2 1.8 2.6 3.6 2.6 6 0 .9-.3 1.6-.8 2.1M7 19.5c1 .9 2.9 1.5 5 1.5s4-.6 5-1.5M10.5 8.2h.01M13.5 8.2h.01M11 10.5h2"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><rect x="6.5" y="2.5" width="11" height="19" rx="2.8" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M10.5 18.5h3" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></symbol>
+  <symbol id="i-code" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M8.5 7L3.5 12l5 5M15.5 7l5 5-5 5M13.5 4.5l-3 15"/></symbol>
+  <symbol id="i-down" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M12 4v11m0 0l-4.5-4.5M12 15l4.5-4.5M5 19.5h14"/></symbol>
+  <symbol id="i-open" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" d="M14 4.5h5.5V10M19.5 4.5L11 13M10 5.5H6.5a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2V14"/></symbol>
+  <symbol id="i-ghost" viewBox="0 0 64 64"><path fill="#f2f0ea" d="M32 6C19.3 6 11 15.4 11 28v26.5c0 2 2.3 3.1 3.9 1.9l4.3-3.3 4.6 3.6c.9.7 2.1.7 3 0l4.6-3.6 4.6 3.6c.9.7 2.1.7 3 0l4.6-3.6 4.3 3.3c1.6 1.2 3.9.1 3.9-1.9V28C53 15.4 44.7 6 32 6z"/><ellipse cx="24.5" cy="28" rx="3.6" ry="5" fill="#0b0b0c"/><ellipse cx="39.5" cy="28" rx="3.6" ry="5" fill="#0b0b0c"/></symbol>
+  <symbol id="i-nfc" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M8 8.5a5 5 0 010 7M11.5 6a8.5 8.5 0 010 12M15 3.5a12 12 0 010 17"/></symbol>
+  <symbol id="i-lock" viewBox="0 0 24 24"><rect x="5" y="10.5" width="14" height="10" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M8.5 10.5V8a3.5 3.5 0 017 0v2.5" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M12 3.5l7.5 3v5.5c0 4.6-3.2 7.9-7.5 9-4.3-1.1-7.5-4.4-7.5-9V6.5l7.5-3z"/><path d="M9 12l2.2 2.2L15.5 10" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-device" viewBox="0 0 24 24"><rect x="3" y="4.5" width="18" height="12" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M8.5 20h7M12 16.5V20" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+  <symbol id="i-mask" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M3 7.5c3-1.5 6-1.5 9 0 3-1.5 6-1.5 9 0 0 6-2.5 10-6 10-1.8 0-2.3-2-3-2s-1.2 2-3 2c-3.5 0-6-4-6-10z"/><path d="M7.5 11h2M14.5 11h2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+</svg>
+
+<div class="announce" role="region" aria-label="Announcement">
+  <div class="wrap"><span class="new">New</span><span class="txt">Nocta 2.2 is out, with a new Windows installer and a new icon.</span><a href="#new">See what’s new&nbsp;→</a></div>
+</div>
+
+<header class="top" id="top">
+  <div class="wrap">
+    <a class="brand" href="#main" aria-label="Nocta, back to top"><img src="assets/img/icon-64.png" alt="" width="30" height="30">NOCTA</a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav" aria-label="Open menu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h16M4 16h16" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></button>
+    <nav class="main" id="nav" aria-label="Main">
+      <a href="#features">Features</a>
+      <a href="#crypto">Crypto</a>
+      <a href="#privacy">Privacy</a>
+      <a href="#desktop">Desktop</a>
+      <a href="#faq">Questions</a>
+      <a class="btn pri" href="#download">Download</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- hero -->
+<section class="hero" aria-labelledby="hero-h">
+  <div class="wrap">
+    <div class="copy">
+      <span class="pill"><span class="dot" aria-hidden="true"></span>Version 2.2 · free · role-play only</span>
+      <h1 id="hero-h">Your money, <em>sealed.</em></h1>
+      <p class="lead">A matte-black card wallet for role-play with friends. Design your cards, send ghost mode across the screen, trade sample crypto. Every balance lives in an encrypted vault on your own device.</p>
+      <div class="cta" id="hero-cta">
+        <a class="btn pri lg" href="https://github.com/oi3h/nocta/releases/latest/download/Nocta-Setup.exe" data-dl="win" data-primary="win"><svg aria-hidden="true"><use href="#i-win"/></svg>Download for Windows</a>
+        <a class="btn lg" href="app/" data-primary="web"><svg aria-hidden="true"><use href="#i-open"/></svg>Open in your browser</a>
+      </div>
+      <div class="calm" role="note">
+        <span class="ic" aria-hidden="true">!</span>
+        <p><b>Sample money only.</b> Nocta is a game prop. It isn’t a bank, it can’t hold or move real money, and its card numbers don’t work anywhere.</p>
+      </div>
+      <p class="fine">Version <bdi>2.2.0</bdi> · <bdi>Windows 10/11</bdi> · <bdi>151 MB</bdi> · also for Linux and phones · no sign-up</p>
+    </div>
+    <div class="stage" aria-hidden="true">
+      <div class="phone"><img src="assets/img/p-wallet.webp" alt="" width="780" height="1688" fetchpriority="high"></div>
+      <div class="float-card" data-tilt>
+        <div class="ncard" style="--fx:radial-gradient(130% 150% at 0% 0%,rgba(255,255,255,.08),transparent 55%)">
+          <div class="row"><span class="wm">NOCTA</span><svg class="nfc"><use href="#i-nfc"/></svg></div>
+          <div class="chip"></div>
+          <div class="num">•••• 2006</div>
+          <div class="bot"><span class="eng">Maya Lior</span><span class="kind">Debit</span></div>
+        </div>
+      </div>
+      <div class="chipf c1"><svg><use href="#i-ghost"/></svg>Ghost mode <span class="g">on</span></div>
+      <div class="chipf c2"><svg style="color:var(--ok)"><use href="#i-lock"/></svg>AES-256 vault</div>
+    </div>
+  </div>
+</section>
+
+<div class="marquee" aria-hidden="true">
+  <div class="track"><span>Card studio</span><span>Ghost mode</span><span>23 currencies</span><span>8 coins</span><span>QR scanning</span><span>Private browser</span><span>Tor mode</span><span>Console</span><span>Scam Spotter</span><span>24-word recovery</span><span>Card studio</span><span>Ghost mode</span><span>23 currencies</span><span>8 coins</span><span>QR scanning</span><span>Private browser</span><span>Tor mode</span><span>Console</span><span>Scam Spotter</span><span>24-word recovery</span></div>
+</div>
+
+<!-- the promise -->
+<section class="band" aria-labelledby="promise-h">
+  <div class="wrap">
+    <div class="head reveal"><span class="eyebrow">How it works</span><h2 id="promise-h">Built for the story. <em>Not</em> for your bank.</h2><p>Nocta looks and feels like a premium card app, so your scene feels real. Underneath, it’s a closed game with no money in it.</p></div>
+    <div class="promise">
+      <article class="pr reveal"><div class="ic"><svg aria-hidden="true"><use href="#i-mask"/></svg></div><h3>Sample money only</h3><p>Balances, cards and prices are props. Set any amount you like for your role-play. Nothing connects to a bank, a card network or an exchange.</p></article>
+      <article class="pr reveal"><div class="ic"><svg aria-hidden="true"><use href="#i-device"/></svg></div><h3>Stays on your device</h3><p>No account servers and no tracking. Your wallet is a vault on this device, and only your passcode or recovery phrase opens it.</p></article>
+      <article class="pr reveal"><div class="ic"><svg aria-hidden="true"><use href="#i-play"/></svg></div><h3>Free, no sign-up</h3><p>Download it or open it in a browser and make your first card in under a minute. No email, no card details, no subscription.</p></article>
+    </div>
+  </div>
+</section>
+
+<!-- features -->
+<section class="band alt" id="features" aria-labelledby="feat-h">
+  <div class="wrap">
+    <div class="head reveal"><span class="eyebrow">Features</span><h2 id="feat-h">Every tab works. <em>Every detail</em> is on purpose.</h2><p>Smooth, 120 Hz-ready motion across the whole app, from the first card you make to the last exchange you sign.</p></div>
+    <div class="bento">
+      <article class="tile t-studio reveal">
+        <div class="txt"><span class="tag">Studio</span><h3>A card studio, not a color picker</h3><p>Eight base colors or your own gradient, five finishes, engraving, layouts and a crypto edition. Then order it as physical or virtual.</p></div>
+        <div class="shot phone-crop"><img src="assets/img/p-studio.webp" alt="Nocta's card studio with color swatches and a live card preview" width="780" height="1688" loading="lazy"></div>
+      </article>
+      <article class="tile t-ghost reveal">
+        <div class="mini"><div class="ncard ghosted" style="--a:#070b18;--b:#1b2544;--fx:radial-gradient(90% 70% at 85% 0%,rgba(255,255,255,.18),transparent 60%)" aria-hidden="true">
+          <div class="row"><span class="wm">NOCTA</span><svg class="nfc"><use href="#i-nfc"/></svg></div><div class="chip"></div><div class="num">•••• 4861</div><div class="bot"><span class="eng">Ghosted</span><span class="kind">Virtual</span></div><svg class="ghost"><use href="#i-ghost"/></svg></div></div>
+        <span class="tag">Ghost mode</span><h3>Go under the radar</h3><p>Ghosted cards “stop working” until you approve each charge in the app. A ghost flies across the screen to seal it.</p>
+      </article>
+      <article class="tile t-cards reveal">
+        <span class="tag">Library</span><h3>All your cards, one swipe apart</h3><p>Drag, swipe or use the arrow keys. Search and filter by physical, virtual, ghosted or frozen.</p>
+        <div class="shot phone-crop" style="margin-top:auto"><img src="assets/img/p-cards.webp" alt="The card library with search and filters" width="780" height="1688" loading="lazy" style="aspect-ratio:780/620"></div>
+      </article>
+      <article class="tile t-scan reveal">
+        <span class="tag">Scan</span><h3>Scan to pay</h3><p>The camera reads real QR codes, and you can make your own for friends to scan.</p>
+        <div class="scanbox" aria-hidden="true"><svg class="qr" viewBox="0 0 21 21" shape-rendering="crispEdges"><path fill="#e9e6df" d="M0 0h7v7H0zM14 0h7v7h-7zM0 14h7v7H0z"/><path fill="#111113" d="M1 1h5v5H1zM15 1h5v5h-5zM1 15h5v5H1z"/><path fill="#e9e6df" d="M2 2h3v3H2zM16 2h3v3h-3zM2 16h3v3H2zM8 0h1v2H8zM10 1h2v1h-2zM9 3h3v1H9zM8 5h1v3H8zM10 6h2v2h-2zM12 8h3v1h-3zM0 8h2v1H0zM3 9h3v1H3zM8 10h2v2H8zM11 10h1v3h-1zM13 10h3v1h-3zM17 8h2v2h-2zM19 11h2v1h-2zM14 12h2v2h-2zM8 14h3v1H8zM9 16h1v3H9zM11 15h2v2h-2zM12 18h3v1h-3zM14 15h1v2h-1zM16 16h2v1h-2zM17 18h4v1h-4zM19 14h2v2h-2zM8 20h2v1H8zM15 20h2v1h-2z"/></svg><span class="corner"></span><span class="laser"></span></div>
+      </article>
+      <article class="tile t-console reveal">
+        <span class="tag">Console</span><h3>A shell for people who know</h3><p>Check balances, freeze cards and run exchanges by typing.</p>
+<div class="term"><span class="p">[lior@nocta ~]$</span> balance
+<span class="o">EUR  €8,420.55   main</span>
+<span class="p">[lior@nocta ~]$</span> ghost on 4861
+<span class="o">Card •••• 4861 is now ghosted</span>
+<span class="p">[lior@nocta ~]$</span> <span class="cur">▍</span></div>
+      </article>
+      <article class="tile t-markets reveal">
+        <span class="tag">Markets + Scam Spotter</span><h3>Watch stocks. Learn to spot a scam.</h3><p>Follow simulated stock prices with links to real brokers. Scam Spotter is a fictional pump-and-dump you can’t win, so you’ll recognise the real ones.</p>
+        <div class="t-wide-img"><img src="assets/img/d-markets.webp" alt="The Markets page showing a stock chart and a watchlist" width="1600" height="1000" loading="lazy"></div>
+      </article>
+      <article class="tile t-browse reveal">
+        <span class="tag">Desktop only</span><h3>A private browser, built in</h3><p>Blocks trackers, strips tracking codes from links, uses encrypted DNS and forgets everything when you close it. Tor mode can route Nocta through Tor to hide your IP.</p>
+        <div class="browser-mini" aria-hidden="true">
+          <div class="bar"><svg width="14" height="14" class="lock"><use href="#i-lock"/></svg>news.example.com</div>
+          <div class="list"><div>googletagmanager.com<b>blocked</b></div><div>connect.facebook.net<b>blocked</b></div><div>bat.bing.com<b>blocked</b></div></div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- designer -->
+<section class="band" id="design" aria-labelledby="design-h">
+  <div class="wrap">
+    <div class="head reveal"><span class="eyebrow">Try it here</span><h2 id="design-h">Design a card <em>right now.</em></h2><p>This is the same card the app draws. Pick a color and a finish, engrave a name, then switch on ghost mode.</p></div>
+    <div class="designer">
+      <div class="preview reveal" id="pv">
+        <div class="ncard" id="dcard" data-tilt>
+          <div class="row"><span class="wm">NOCTA</span><svg class="nfc" aria-hidden="true"><use href="#i-nfc"/></svg></div>
+          <div class="chip" aria-hidden="true"></div>
+          <div class="num" aria-hidden="true">•••• •••• •••• 1710</div>
+          <div class="bot"><span class="eng" id="deng">Your name</span><span class="kind">Debit</span></div>
+          <svg class="ghost" aria-hidden="true"><use href="#i-ghost"/></svg>
+        </div>
+        <svg class="flyghost" id="fly" aria-hidden="true"><use href="#i-ghost"/></svg>
+        <p class="sr" id="dsum" aria-live="polite"></p>
+      </div>
+      <div class="ctrls reveal">
+        <div class="ctrl"><div class="lab"><span id="lab-color">Color</span><output id="o-color">Obsidian</output></div><div class="swatches" role="radiogroup" aria-labelledby="lab-color" id="swatches"></div></div>
+        <div class="ctrl"><div class="lab"><span id="lab-fin">Finish</span></div><div class="seg" role="radiogroup" aria-labelledby="lab-fin" id="finishes"></div></div>
+        <div class="ctrl"><label class="lab" for="eng"><span>Engraving</span><span class="cnt mono" id="engc" aria-hidden="true">0/22</span></label><div class="field"><input type="text" id="eng" maxlength="22" placeholder="Name on the card" autocomplete="off" spellcheck="false"></div></div>
+        <label class="toggle"><span><span class="t">Ghost mode</span><br><span class="s">Hide the number until you approve a charge</span></span><span class="switch"><input type="checkbox" id="ghost"><i></i></span></label>
+        <p class="note">In the app you can also set your own gradient, layout and text color, and order the card.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- crypto / spaces -->
+<section class="band alt" id="crypto" aria-labelledby="crypto-h">
+  <div class="wrap spaces">
+    <div class="reveal">
+      <div class="head" style="margin-bottom:28px"><span class="eyebrow">Two spaces</span><h2 id="crypto-h">Nocta for cards. <em>Nocta Crypto</em> for coins.</h2><p>One switch at the top of the app changes the tabs, the brand and the accent. Hold money in 23 currencies and 8 coins, and exchange between any of them.</p></div>
+      <div class="seg big" role="tablist" aria-label="Space">
+        <button type="button" role="tab" id="tab-n" aria-selected="true" aria-controls="pan-n">Nocta</button>
+        <button type="button" role="tab" id="tab-c" class="cr" aria-selected="false" aria-controls="pan-c" tabindex="-1">Crypto</button>
+      </div>
+      <div class="facts"><div class="fact"><b>23</b><span>currencies</span></div><div class="fact"><b>8</b><span>coins</span></div><div class="fact"><b>0.25%</b><span>sample fee</span></div></div>
+    </div>
+    <div>
+      <div class="panel on" id="pan-n" role="tabpanel" aria-labelledby="tab-n">
+        <div class="phones">
+          <div class="phone"><img src="assets/img/p-wallet.webp" alt="Wallet with total balance, a card and quick actions" width="780" height="1688" loading="lazy"></div>
+          <div class="phone"><img src="assets/img/p-cards.webp" alt="Card library" width="780" height="1688" loading="lazy"></div>
+          <div class="phone"><img src="assets/img/p-control.webp" alt="Security settings" width="780" height="1688" loading="lazy"></div>
+        </div>
+      </div>
+      <div class="panel" id="pan-c" role="tabpanel" aria-labelledby="tab-c" hidden>
+        <div class="phones">
+          <div class="phone"><img src="assets/img/p-portfolio.webp" alt="Crypto portfolio with allocation and coins" width="780" height="1688" loading="lazy"></div>
+          <div class="phone"><img src="assets/img/p-exchange.webp" alt="Exchange screen from euros to bitcoin" width="780" height="1688" loading="lazy"></div>
+          <div class="phone"><img src="assets/img/p-ccard.webp" alt="The crypto card with a pay-from coin picker" width="780" height="1688" loading="lazy"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- privacy -->
+<section class="band" id="privacy" aria-labelledby="priv-h">
+  <div class="wrap">
+    <div class="head reveal"><span class="eyebrow">Privacy</span><h2 id="priv-h">Locked like it <em>matters.</em></h2><p>It’s a game, but the protection is real. Your wallet is encrypted with the same building blocks real security software uses.</p></div>
+    <div class="priv">
+      <div class="vault reveal">
+        <div class="l"><h3>One vault. Two keys.</h3><p>A random 256-bit key encrypts everything. That key is locked twice: once by your passcode and once by your 24-word recovery phrase. Lose one, and the other still gets you in.</p></div>
+        <div class="r2">
+<div><span class="c">// what's actually stored</span></div>
+<div><span class="k">cipher</span>  <span class="v">AES-256-GCM</span></div>
+<div><span class="k">passcode</span> <span class="v">PBKDF2-SHA256 · 310,000 rounds</span></div>
+<div><span class="k">phrase</span>  <span class="v">BIP39 24 words · PBKDF2-SHA512</span></div>
+<div><span class="k">data</span>    <span class="cipher" id="cipher">9f3a1c…</span></div>
+        </div>
+      </div>
+      <div class="spec reveal">
+        <h3>On every device</h3><p>Phone, browser and desktop.</p>
+        <dl>
+          <div class="r"><dt>Auto-lock</dt><dd>30 s to 15 min</dd></div>
+          <div class="r"><dt>Wrong passcode lockout</dt><dd>survives reloads</dd></div>
+          <div class="r"><dt>Erase after 10 wrong tries</dt><dd>optional</dd></div>
+          <div class="r"><dt>Security log</dt><dd>on the device</dd></div>
+          <div class="r"><dt>Encrypted backup code</dt><dd>checked on restore</dd></div>
+        </dl>
+      </div>
+      <div class="spec reveal">
+        <h3>On desktop, even more</h3><p>The app window itself can’t reach the internet.</p>
+        <dl>
+          <div class="r"><dt>App page network access</dt><dd><span class="g">blocked</span></dd></div>
+          <div class="r"><dt>Tor mode</dt><dd>hides your IP</dd></div>
+          <div class="r"><dt>Browser DNS</dt><dd>encrypted (DoH)</dd></div>
+          <div class="r"><dt>Trackers and link tracking</dt><dd><span class="g">blocked</span></dd></div>
+          <div class="r"><dt>Live rates</dt><dd>ECB + CoinGecko</dd></div>
+        </dl>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- desktop -->
+<section class="band alt" id="desktop" aria-labelledby="desk-h">
+  <div class="wrap">
+    <div class="head reveal"><span class="eyebrow">Desktop</span><h2 id="desk-h">Big screen. <em>Same</em> calm.</h2><p>A frameless window with red, yellow and green buttons, a sidebar, and room for your activity next to your cards.</p></div>
+    <div class="deskbar reveal">
+      <div class="seg" role="tablist" aria-label="Desktop screens" id="desktabs">
+        <button type="button" role="tab" aria-selected="true" data-shot="0">Wallet</button>
+        <button type="button" role="tab" aria-selected="false" data-shot="1" tabindex="-1">Markets</button>
+        <button type="button" role="tab" aria-selected="false" data-shot="2" tabindex="-1">Console</button>
+        <button type="button" role="tab" aria-selected="false" data-shot="3" tabindex="-1">Crypto</button>
+      </div>
+      <span class="note">Windows 10 and 11 · Linux</span>
+    </div>
+    <figure class="win reveal" style="margin:0" role="tabpanel" aria-label="Desktop screenshot">
+      <div class="tb" aria-hidden="true"><i style="background:#ff5f57"></i><i style="background:#febc2e"></i><i style="background:#28c840"></i><span>Nocta</span></div>
+      <div class="view" id="deskview">
+        <img class="on" src="assets/img/d-wallet.webp" alt="Nocta desktop wallet with a card and recent activity" width="1600" height="1000" loading="lazy">
+        <img src="assets/img/d-markets.webp" alt="Nocta desktop Markets page" width="1600" height="1000" loading="lazy">
+        <img src="assets/img/d-console.webp" alt="Nocta desktop Console with an ASCII-art welcome" width="1600" height="1000" loading="lazy">
+        <img src="assets/img/d-portfolio.webp" alt="Nocta Crypto portfolio on desktop" width="1600" height="1000" loading="lazy">
+      </div>
+    </figure>
+    <div class="deskfeat">
+      <div class="df reveal"><b>Opens with a flourish</b><span>A short, smooth opening animation, then your passcode.</span></div>
+      <div class="df reveal"><b>Keyboard first</b><span>Arrow keys move between cards, and the console takes commands.</span></div>
+      <div class="df reveal"><b>Live rates</b><span>Daily exchange rates and live coin prices, through Tor if you want.</span></div>
+      <div class="df reveal"><b>One window</b><span>Opening Nocta again brings back the window you already have.</span></div>
+    </div>
+    <div class="installer">
+      <div class="reveal">
+        <span class="eyebrow">New in 2.2</span>
+        <h3 style="font-size:clamp(26px,3vw,36px);margin-top:12px">An installer we built from scratch</h3>
+        <p class="lead" style="margin-top:12px">No grey wizard. Nocta Setup has its own window, in the same matte black as the app.</p>
+        <ul>
+          <li>Installs just for you, with no admin prompt</li>
+          <li>Choose the folder, desktop shortcut and Start menu</li>
+          <li>Run it again to update. Your wallet stays as it is</li>
+          <li>Uninstall from Windows Settings, and choose whether to delete your data</li>
+        </ul>
+      </div>
+      <div class="shot reveal"><img src="assets/img/installer.webp" alt="Nocta Setup screens: welcome, options, installing and done" width="1632" height="1072" loading="lazy"></div>
+    </div>
+  </div>
+</section>
+
+<!-- what's new -->
+<section class="band" id="new" aria-labelledby="new-h">
+  <div class="wrap">
+    <div class="head reveal"><span class="eyebrow">What’s new</span><h2 id="new-h">Shipping, <em>steadily.</em></h2></div>
+    <div class="changes">
+      <article class="ch now reveal"><span class="v">2.2.0 · latest</span><h3>Install like a real app</h3><ul><li>One-file Windows setup with its own interface</li><li>Matching uninstaller, with an option to keep your wallet</li><li>New app icon, drawn for every size from 16 to 256 px</li><li>File details on Nocta.exe: name, version, copyright</li></ul></article>
+      <article class="ch reveal"><span class="v">2.1.0</span><h3>Welcome, currencies and Crypto</h3><ul><li>Sign-up, log-in and a first-card maker</li><li>7-step guided tour</li><li>23 currencies and exchange between any two</li><li>Nocta and Nocta Crypto spaces</li><li>Delete account</li></ul></article>
+      <article class="ch reveal"><span class="v">2.0.0</span><h3>The final build</h3><ul><li>Private browser with tracker blocking</li><li>Console with ASCII-art header</li><li>Scam Spotter simulation</li><li>Drag and arrow-key card switching</li><li>Tor mode and 24-word recovery phrase</li></ul></article>
+    </div>
+  </div>
+</section>
+
+<!-- download -->
+<section class="band alt" id="download" aria-labelledby="dl-h">
+  <div class="wrap">
+    <div class="head reveal"><span class="eyebrow">Download</span><h2 id="dl-h">Get Nocta. <em>It’s free.</em></h2><p>Version 2.2.0. Every file comes straight from the project’s GitHub releases.</p></div>
+    <div class="dls">
+      <article class="dl main reveal">
+        <img class="ico" src="assets/img/icon-512.png" alt="" width="112" height="112" loading="lazy">
+        <div class="body">
+          <span class="os"><svg aria-hidden="true"><use href="#i-win"/></svg>Windows 10 and 11</span>
+          <h3>Nocta Setup</h3>
+          <p>One file. Installs in seconds, for just you, with no admin prompt. If Windows warns you, choose <b>More info</b>, then <b>Run anyway</b>.</p>
+          <a class="btn pri lg" href="https://github.com/oi3h/nocta/releases/latest/download/Nocta-Setup.exe" data-dl="win"><svg aria-hidden="true"><use href="#i-down"/></svg>Download for Windows <small>151 MB</small></a>
+          <span class="meta">Nocta-Setup.exe · 151 MB · x64</span>
+        </div>
+      </article>
+      <article class="dl reveal">
+        <span class="os"><svg aria-hidden="true"><use href="#i-phone"/></svg>iPhone and Android</span>
+        <h3>Web app</h3>
+        <p>Runs in your browser and saves to your Home Screen like a real app.</p>
+        <ol><li>Open Nocta in Safari or Chrome</li><li>Tap Share, or the ⋮ menu</li><li>Choose <b>Add to Home Screen</b></li></ol>
+        <a class="btn" href="app/"><svg aria-hidden="true"><use href="#i-open"/></svg>Open Nocta</a>
+      </article>
+      <article class="dl reveal">
+        <span class="os"><svg aria-hidden="true"><use href="#i-win"/></svg>Windows, no install</span>
+        <h3>Portable zip</h3>
+        <p>Unzip anywhere and run Nocta.exe. Good for a USB stick.</p>
+        <a class="btn" href="https://github.com/oi3h/nocta/releases/latest/download/Nocta-win-x64.zip" data-dl="zip"><svg aria-hidden="true"><use href="#i-down"/></svg>Download zip</a>
+        <span class="meta">151 MB · x64</span>
+      </article>
+      <article class="dl reveal">
+        <span class="os"><svg aria-hidden="true"><use href="#i-linux"/></svg>Linux</span>
+        <h3>AppImage</h3>
+        <p>Make it executable, then double-click it. Works on most 64-bit distributions.</p>
+        <a class="btn" href="https://github.com/oi3h/nocta/releases/latest/download/Nocta-x86_64.AppImage" data-dl="linux"><svg aria-hidden="true"><use href="#i-down"/></svg>Download AppImage</a>
+        <span class="meta">120 MB · x86-64</span>
+      </article>
+      <article class="dl reveal">
+        <span class="os"><svg aria-hidden="true"><use href="#i-code"/></svg>Everything</span>
+        <h3>Source and all files</h3>
+        <p>Every release, its notes and the full source on GitHub.</p>
+        <a class="btn" href="https://github.com/oi3h/nocta/releases/latest"><svg aria-hidden="true"><use href="#i-open"/></svg>Open releases</a>
+        <span class="meta">macOS: use the web app</span>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- faq -->
+<section class="band" id="faq" aria-labelledby="faq-h">
+  <div class="wrap">
+    <div class="head center reveal"><span class="eyebrow">Questions</span><h2 id="faq-h">Good to know</h2></div>
+    <div class="faq reveal">
+      <details><summary>Is any of this real money?<span class="pm" aria-hidden="true"></span></summary><div class="a"><p><b>No.</b> Nocta is a role-play prop. Every balance, card number, price and payment is sample data inside the app. It can’t connect to a bank or a card network, and its card numbers don’t work anywhere.</p><p>Please don’t use it to trick anyone into thinking they’ve been paid.</p></div></details>
+      <details><summary>Windows says “Windows protected your PC”. Is it safe?<span class="pm" aria-hidden="true"></span></summary><div class="a"><p>That blue screen appears because Nocta is new and isn’t code-signed yet, so Windows doesn’t recognise it. It isn’t a virus warning. Choose <b>More info</b>, then <b>Run anyway</b>.</p><p>If your browser asks whether to keep the file, choose <b>Keep</b>.</p></div></details>
+      <details><summary>Where is my wallet stored?<span class="pm" aria-hidden="true"></span></summary><div class="a"><p>Only on the device you use, encrypted. On desktop it’s in your user folder. In a browser it’s in that browser’s storage for this site. Nothing is uploaded, so each device has its own wallet. To move it, use <b>Settings › Backup</b> and restore with the code on the other device.</p></div></details>
+      <details><summary>I forgot my passcode.<span class="pm" aria-hidden="true"></span></summary><div class="a"><p>On the log-in page, choose <b>Forgot passcode?</b> and enter your 24-word recovery phrase. If you lost both, nobody can open the vault, including us. You can delete the account from the same page and start again.</p></div></details>
+      <details><summary>How do I delete my account?<span class="pm" aria-hidden="true"></span></summary><div class="a"><p>In <b>Settings › Account › Delete account</b>, type DELETE and confirm with your passcode. You’ll go back to the welcome screen, which is also how friends you share Nocta with get their own fresh sign-up.</p></div></details>
+      <details><summary>How do I uninstall it on Windows?<span class="pm" aria-hidden="true"></span></summary><div class="a"><p>Go to <b>Settings › Apps › Installed apps</b>, find Nocta and choose <b>Uninstall</b>. Nocta’s own uninstaller lets you choose whether to also delete your wallet data.</p></div></details>
+      <details><summary>Is there a Mac or iPhone app?<span class="pm" aria-hidden="true"></span></summary><div class="a"><p>Use the web app: it’s the same Nocta, built for iPhone first. Open it in Safari and choose <b>Add to Home Screen</b> for a full-screen app with its own icon. The Windows and Linux apps add Tor mode, the private browser and live rates.</p></div></details>
+      <details><summary>What’s the secret code people talk about?<span class="pm" aria-hidden="true"></span></summary><div class="a"><p>Nocta has a hidden balance editor for whoever runs the game, so you can set the amounts your scene needs. Ask the person who shared Nocta with you. It’s sample money either way.</p></div></details>
+    </div>
+  </div>
+</section>
+
+<section class="final" aria-labelledby="final-h">
+  <div class="wrap">
+    <h2 id="final-h" class="reveal">Make your <em>first card.</em></h2>
+    <p class="reveal">Free on Windows, Linux and your phone’s browser. It takes under a minute.</p>
+    <div class="cta reveal" id="final-cta">
+      <a class="btn pri lg" href="https://github.com/oi3h/nocta/releases/latest/download/Nocta-Setup.exe" data-dl="win" data-primary="win"><svg aria-hidden="true"><use href="#i-win"/></svg>Download for Windows</a>
+      <a class="btn lg" href="app/" data-primary="web"><svg aria-hidden="true"><use href="#i-open"/></svg>Open in your browser</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="legal">
+      <a class="brand" href="#main" aria-label="Nocta, back to top"><img src="assets/img/icon-64.png" alt="" width="30" height="30" loading="lazy">NOCTA</a>
+      <p>Nocta is a fictional brand made for role-play. It isn’t a bank or a payment service and doesn’t hold, send or receive real money. All balances, cards, prices and transactions in the app are sample data. Stock and coin names belong to their owners and appear for simulation only.</p>
+      <p>© <span id="yr">2026</span> Nocta</p>
+    </div>
+    <nav aria-label="Footer">
+      <a href="#features">Features</a><a href="#privacy">Privacy</a><a href="#download">Download</a><a href="app/">Web app</a><a href="https://github.com/oi3h/nocta">GitHub</a>
+    </nav>
+  </div>
+</footer>
+
+<dialog class="dlg" id="dlg" aria-labelledby="dlg-h">
+  <form method="dialog"><button type="submit" class="x" aria-label="Close"><svg aria-hidden="true"><use href="#i-x"/></svg></button></form>
+  <div class="in">
+    <span class="eyebrow" id="dlg-eye">Downloading</span>
+    <h3 id="dlg-h">Almost there</h3>
+    <ol id="dlg-steps"></ol>
+    <div class="row"><form method="dialog"><button type="submit" class="btn pri">Got it</button></form></div>
+  </div>
+</dialog>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+'use strict';
+var d=document,de=d.documentElement;de.classList.add('js');
+var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+var $=function(s,r){return (r||d).querySelector(s)},$$=function(s,r){return Array.prototype.slice.call((r||d).querySelectorAll(s))};
+
+/* header: scrolled state + mobile menu */
+var hdr=$('header.top'),nav=$('#nav'),mb=$('.menu-btn');
+function onScroll(){hdr.classList.toggle('scrolled',window.scrollY>8)}
+onScroll();window.addEventListener('scroll',onScroll,{passive:true});
+function setMenu(open){nav.classList.toggle('open',open);hdr.classList.toggle('menu-open',open);mb.setAttribute('aria-expanded',String(open));mb.setAttribute('aria-label',open?'Close menu':'Open menu')}
+mb.addEventListener('click',function(){setMenu(!nav.classList.contains('open'))});
+$$('a',nav).forEach(function(a){a.addEventListener('click',function(){setMenu(false)})});
+d.addEventListener('keydown',function(e){if(e.key==='Escape'&&nav.classList.contains('open')){setMenu(false);mb.focus()}});
+window.addEventListener('resize',function(){if(window.innerWidth>900)setMenu(false)});
+
+/* reveal on scroll */
+var rv=$$('.reveal');
+if('IntersectionObserver' in window&&!reduce){
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{rootMargin:'0px 0px -8% 0px',threshold:.08});
+  rv.forEach(function(el){io.observe(el)});
+}else rv.forEach(function(el){el.classList.add('in')});
+
+/* card tilt (fine pointers only) */
+if(window.matchMedia('(hover:hover) and (pointer:fine)').matches&&!reduce){
+  $$('[data-tilt]').forEach(function(host){
+    var card=host.classList.contains('ncard')?host:$('.ncard',host);
+    host.addEventListener('pointermove',function(e){var r=host.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;
+      card.style.setProperty('--ry',(x*16).toFixed(2)+'deg');card.style.setProperty('--rx',(-y*12).toFixed(2)+'deg');card.style.setProperty('--mx',(x*60).toFixed(1)+'%')});
+    host.addEventListener('pointerleave',function(){card.style.setProperty('--ry','0deg');card.style.setProperty('--rx','0deg');card.style.setProperty('--mx','0%')});
+  });
+}
+
+/* card designer */
+var BASES=[['Obsidian','#0b0b0c','#202024'],['Midnight','#070b18','#1b2544'],['Forest','#06110c','#1c3226'],['Bordeaux','#16070b','#3d1522'],['Titanium','#151619','#3a3b40'],['Rose','#2b1519','#8f6458'],['Sand','#5f5241','#b29f83'],['Ivory','#cfc9bc','#f2eee6']];
+var FX={Matte:'radial-gradient(130% 150% at 0% 0%,rgba(255,255,255,.07),transparent 55%)',Carbon:'repeating-linear-gradient(45deg,rgba(255,255,255,.05) 0 2px,rgba(0,0,0,.2) 2px 4px)',Steel:'linear-gradient(135deg,rgba(255,255,255,.13),transparent 40%,rgba(255,255,255,.07) 70%,transparent),repeating-linear-gradient(90deg,rgba(255,255,255,.03) 0 1px,transparent 1px 3px)',Gloss:'radial-gradient(90% 70% at 85% 0%,rgba(255,255,255,.2),transparent 60%)',Aurora:'radial-gradient(90% 120% at 100% 100%,rgba(110,150,255,.24),transparent 60%),radial-gradient(80% 110% at 0% 0%,rgba(185,120,255,.18),transparent 55%),radial-gradient(60% 80% at 60% 40%,rgba(120,255,220,.07),transparent 70%)'};
+var dcard=$('#dcard'),sws=$('#swatches'),fins=$('#finishes'),eng=$('#eng'),deng=$('#deng'),engc=$('#engc'),gh=$('#ghost'),oc=$('#o-color'),sum=$('#dsum'),st={c:0,f:'Matte'};
+function radios(group,btns,cur,cb){btns.forEach(function(b,i){
+  b.setAttribute('role','radio');b.setAttribute('aria-checked',String(i===cur));b.tabIndex=i===cur?0:-1;
+  b.addEventListener('click',function(){pick(i)});
+  b.addEventListener('keydown',function(e){var k=e.key,n=btns.length,j=null;if(k==='ArrowRight'||k==='ArrowDown')j=(i+1)%n;else if(k==='ArrowLeft'||k==='ArrowUp')j=(i-1+n)%n;else if(k==='Home')j=0;else if(k==='End')j=n-1;if(j!==null){e.preventDefault();pick(j);btns[j].focus()}});
+});function pick(i){btns.forEach(function(b,k){b.setAttribute('aria-checked',String(k===i));b.tabIndex=k===i?0:-1});cb(i)}}
+var swb=BASES.map(function(b){var x=d.createElement('button');x.type='button';x.className='sw';x.style.background='linear-gradient(135deg,'+b[1]+','+b[2]+')';x.setAttribute('aria-label',b[0]);x.title=b[0];sws.appendChild(x);return x});
+var fnames=Object.keys(FX),fb=fnames.map(function(n){var x=d.createElement('button');x.type='button';x.textContent=n;fins.appendChild(x);return x});
+function paint(){var b=BASES[st.c];dcard.style.setProperty('--a',b[1]);dcard.style.setProperty('--b',b[2]);dcard.style.setProperty('--fx',FX[st.f]);dcard.classList.toggle('light',st.c>=6);oc.textContent=b[0];
+  sum.textContent='Card preview: '+b[0]+', '+st.f.toLowerCase()+' finish'+(deng.textContent&&eng.value?', engraved '+eng.value:'')+(gh.checked?', ghost mode on':'')+'.'}
+radios(sws,swb,0,function(i){st.c=i;paint()});
+radios(fins,fb,0,function(i){st.f=fnames[i];paint()});
+eng.addEventListener('input',function(){var v=eng.value.replace(/[^\p{L}\p{N} .'\-&]/gu,'');if(v!==eng.value)eng.value=v;deng.textContent=v.trim()||'Your name';engc.textContent=v.length+'/22';paint()});
+var fly=$('#fly'),pv=$('#pv');
+gh.addEventListener('change',function(){dcard.classList.toggle('ghosted',gh.checked);paint();
+  if(gh.checked&&!reduce){fly.style.setProperty('--w',pv.clientWidth+'px');fly.classList.remove('go');void fly.offsetWidth;fly.classList.add('go')}});
+fly.addEventListener('animationend',function(){fly.classList.remove('go')});
+paint();
+
+/* tabs helper (roving focus, arrow keys) */
+function tabs(list,onSel){var bs=$$('[role=tab]',list);
+  function sel(i,focus){bs.forEach(function(b,k){var on=k===i;b.setAttribute('aria-selected',String(on));b.tabIndex=on?0:-1});if(focus)bs[i].focus();onSel(i,bs[i])}
+  bs.forEach(function(b,i){b.addEventListener('click',function(){sel(i)});b.addEventListener('keydown',function(e){var n=bs.length,j=null;if(e.key==='ArrowRight')j=(i+1)%n;else if(e.key==='ArrowLeft')j=(i-1+n)%n;else if(e.key==='Home')j=0;else if(e.key==='End')j=n-1;if(j!==null){e.preventDefault();sel(j,true)}})});
+}
+tabs($('[aria-label=Space]'),function(i,b){$$('#crypto .panel').forEach(function(p){var on=p.id===b.getAttribute('aria-controls');p.hidden=!on;p.classList.toggle('on',on)})});
+var dimgs=$$('#deskview img');
+tabs($('#desktabs'),function(i){dimgs.forEach(function(im,k){im.classList.toggle('on',k===i)})});
+
+/* vault cipher shimmer */
+var cph=$('#cipher'),hex='0123456789abcdef';
+function rnd(n){var s='';for(var i=0;i<n;i++)s+=hex[Math.random()*16|0];return s}
+cph.textContent=rnd(64);
+if(!reduce){var ci=setInterval(function(){if(d.hidden)return;var r=cph.getBoundingClientRect();if(r.bottom<0||r.top>innerHeight)return;cph.textContent=rnd(64)},900)}
+
+/* platform: on phones and Macs, lead with the web app */
+var ua=navigator.userAgent||'',plat=(navigator.userAgentData&&navigator.userAgentData.platform)||navigator.platform||'';
+var mobile=/Android|iPhone|iPad|iPod/i.test(ua)||(/Mac/.test(plat)&&navigator.maxTouchPoints>1);
+var mac=!mobile&&/Mac/i.test(plat);
+if(mobile||mac){['#hero-cta','#final-cta'].forEach(function(id){var box=$(id);if(!box)return;var w=$('[data-primary=win]',box),web=$('[data-primary=web]',box);
+  web.classList.add('pri');w.classList.remove('pri');box.insertBefore(web,w);web.lastChild.textContent=mobile?'Open Nocta':'Open in your browser'})}
+
+/* download dialog */
+var dlg=$('#dlg'),steps=$('#dlg-steps'),eye=$('#dlg-eye'),hh=$('#dlg-h');
+var GUIDE={
+  win:{eye:'Downloading Nocta Setup',h:'Three quick steps',s:['Open <b>Nocta-Setup.exe</b> from your downloads. If your browser asks, choose <b>Keep</b>.','Windows doesn’t know Nocta yet. Click <b>More info</b>, then <b>Run anyway</b>.<div class="smart" aria-hidden="true"><span class="t">Windows protected your PC</span><span>Microsoft Defender SmartScreen prevented an unrecognized app from starting.</span><span class="m">More info</span><span class="ra">Run anyway</span></div>','Click <b>Install</b>, then <b>Open Nocta</b> and make your first card.']},
+  zip:{eye:'Downloading the portable zip',h:'No install needed',s:['Right-click the zip and choose <b>Extract All…</b>','Open the folder and double-click <b>Nocta.exe</b>.','If Windows warns you, click <b>More info</b>, then <b>Run anyway</b>.']},
+  linux:{eye:'Downloading for Linux',h:'Make it runnable',s:['Right-click the file › <b>Properties</b> › <b>Permissions</b>, and allow running it as a program.','Or in a terminal: <code class="mono">chmod +x Nocta-x86_64.AppImage</code>','Double-click it to open Nocta.']}
+};
+function showGuide(k){var g=GUIDE[k];if(!g)return;eye.textContent=g.eye;hh.textContent=g.h;steps.innerHTML=g.s.map(function(x){return '<li><span>'+x+'</span></li>'}).join('');
+  if(typeof dlg.showModal==='function'){try{dlg.showModal()}catch(e){}}}
+$$('[data-dl]').forEach(function(a){a.addEventListener('click',function(){var k=a.getAttribute('data-dl');setTimeout(function(){showGuide(k)},350)})});
+dlg.addEventListener('click',function(e){if(e.target===dlg)dlg.close()});
+
+$('#yr').textContent=String(new Date().getFullYear());
+})();
+</script>
+</body>
+</html>
