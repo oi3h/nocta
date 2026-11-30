@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Nocta: the matte-black wallet for role-play</title>
-<meta name="description" content="Nocta is a free, matte-black card wallet for role-play with friends. Design cards, go ghost, trade sample crypto. Sample money only, and everything stays encrypted on your device.">
+<meta name="description" content="Nocta is a free, matte-black card wallet you earn your way into. Start at zero, work gigs, run stores, launch a brand and an app. Sample money only, encrypted on your device.">
 <link rel="canonical" href="https://oi3h.github.io/nocta/">
 <meta name="theme-color" content="#0a0a0b">
 <meta name="color-scheme" content="dark">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Nocta">
 <meta property="og:title" content="Nocta: the matte-black wallet for role-play">
-<meta property="og:description" content="Design cards, go ghost and trade sample crypto. Sample money only. Free for Windows, Linux and your phone's browser.">
+<meta property="og:description" content="Start at zero and earn it: gigs, dropshipping, your own brand and an app. Sample money only. Free for Windows, Linux and your phone's browser.">
 <meta property="og:url" content="https://oi3h.github.io/nocta/">
 <meta property="og:image" content="https://oi3h.github.io/nocta/og.png">
 <meta property="og:image:width" content="1200">
@@ -25,7 +25,7 @@
 <link rel="preload" href="assets/fonts/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/fonts.css">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Nocta","applicationCategory":"GameApplication","operatingSystem":"Windows 10, Windows 11, Linux, Web","softwareVersion":"2.2.0","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"A matte-black card wallet for role-play. Sample money only.","url":"https://oi3h.github.io/nocta/"}
+{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Nocta","applicationCategory":"GameApplication","operatingSystem":"Windows 10, Windows 11, Linux, Web","softwareVersion":"2.3.0","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"A matte-black card wallet for role-play. Sample money only.","url":"https://oi3h.github.io/nocta/"}
 </script>
 <style>
 /* Nocta site. One page in bands: announcement, hero, the role-play promise, features (with a card you can design),
@@ -273,7 +273,7 @@ section.band.alt{background:var(--bg2);border-top:1px solid var(--ln);border-bot
 .note{font-size:13px;color:var(--t3)}
 @media (max-width:900px){.designer{grid-template-columns:1fr}.designer .preview{min-height:0}}
 
-@media (max-width:520px){.seg{width:100%}.seg button{flex:1 1 auto;padding:9px 10px}#desktabs{flex-wrap:nowrap}}
+@media (max-width:520px){.seg{width:100%}.seg button{flex:1 1 auto;padding:9px 10px}#desktabs{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}#desktabs button{flex:0 0 auto}}
 /* spaces */
 .spaces{display:grid;grid-template-columns:minmax(0,.78fr) minmax(0,1.22fr);gap:clamp(28px,5vw,72px);align-items:center}
 .spaces .seg.big button{padding:11px 20px;font-size:15px}
@@ -298,6 +298,22 @@ section.band.alt{background:var(--bg2);border-top:1px solid var(--ln);border-bot
   .facts{grid-template-columns:1fr 1fr 1fr}
   .fact{padding:12px}.fact b{font-size:21px}
 }
+
+
+/* hustle */
+.hustle{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(28px,5vw,64px);align-items:center}
+.ladder{list-style:none;margin:0;padding:0;display:grid;gap:12px;position:relative}
+.ladder::before{content:"";position:absolute;left:47px;top:24px;bottom:24px;width:1px;background:linear-gradient(var(--ln3),transparent)}
+.ladder li{position:relative;display:grid;grid-template-columns:96px minmax(0,1fr) auto;gap:16px;align-items:start;padding:18px 18px 18px 0;border:1px solid var(--ln);border-radius:var(--r2);background:var(--p1)}
+.ladder .lv{justify-self:center;margin-top:1px;font:600 12px/1 var(--disp);letter-spacing:.04em;padding:7px 10px;border-radius:999px;background:var(--p3);border:1px solid var(--ln2);color:var(--ac);white-space:nowrap;position:relative}
+.ladder b{display:block;font:600 18px/1.25 var(--disp);letter-spacing:-.01em}
+.ladder p{color:var(--t2);font-size:14.5px;margin-top:4px}
+.ladder i{font-style:normal;color:var(--t1)}
+.ladder .cost{font:500 13px var(--mono);color:var(--t2);white-space:nowrap;margin-top:2px}
+.hustle .phones{justify-content:center}
+.hfacts{grid-template-columns:repeat(4,1fr);margin-top:clamp(28px,4vw,44px)}
+@media (max-width:900px){.hustle{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:560px){.ladder li{grid-template-columns:minmax(0,1fr) auto;padding:16px;gap:6px 12px}.ladder .lv{grid-column:1/-1;justify-self:start}.ladder::before{display:none}.hfacts{grid-template-columns:1fr 1fr}}
 
 /* privacy */
 .priv{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
@@ -449,7 +465,7 @@ dialog.dlg[open]{animation:pop .35s var(--spring)}
 </svg>
 
 <div class="announce" role="region" aria-label="Announcement">
-  <div class="wrap"><span class="new">New</span><span class="txt">Nocta 2.2 is out, with a new Windows installer and a new icon.</span><a href="#new">See what’s new&nbsp;→</a></div>
+  <div class="wrap"><span class="new">New</span><span class="txt">Nocta 2.3 is out. Start at zero and earn your money in Hustle.</span><a href="#hustle">See how&nbsp;→</a></div>
 </div>
 
 <header class="top" id="top">
@@ -457,6 +473,7 @@ dialog.dlg[open]{animation:pop .35s var(--spring)}
     <a class="brand" href="#main" aria-label="Nocta, back to top"><img src="assets/img/icon-64.png" alt="" width="30" height="30">NOCTA</a>
     <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav" aria-label="Open menu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h16M4 16h16" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></button>
     <nav class="main" id="nav" aria-label="Main">
+      <a href="#hustle">Hustle</a>
       <a href="#features">Features</a>
       <a href="#crypto">Crypto</a>
       <a href="#privacy">Privacy</a>
@@ -473,9 +490,9 @@ dialog.dlg[open]{animation:pop .35s var(--spring)}
 <section class="hero" aria-labelledby="hero-h">
   <div class="wrap">
     <div class="copy">
-      <span class="pill"><span class="dot" aria-hidden="true"></span>Version 2.2 · free · role-play only</span>
+      <span class="pill"><span class="dot" aria-hidden="true"></span>Version 2.3 · free · role-play only</span>
       <h1 id="hero-h">Your money, <em>sealed.</em></h1>
-      <p class="lead">A matte-black card wallet for role-play with friends. Design your cards, send ghost mode across the screen, trade sample crypto. Every balance lives in an encrypted vault on your own device.</p>
+      <p class="lead">A matte-black card wallet you earn your way into. Start at zero, work gigs, run your own stores, then design cards, go ghost and trade crypto with what you made. It all stays encrypted on your device.</p>
       <div class="cta" id="hero-cta">
         <a class="btn pri lg" href="https://github.com/oi3h/nocta/releases/latest/download/Nocta-Setup.exe" data-dl="win" data-primary="win"><svg aria-hidden="true"><use href="#i-win"/></svg>Download for Windows</a>
         <a class="btn lg" href="app/" data-primary="web"><svg aria-hidden="true"><use href="#i-open"/></svg>Open in your browser</a>
@@ -484,7 +501,7 @@ dialog.dlg[open]{animation:pop .35s var(--spring)}
         <span class="ic" aria-hidden="true">!</span>
         <p><b>Sample money only.</b> Nocta is a game prop. It isn’t a bank, it can’t hold or move real money, and its card numbers don’t work anywhere.</p>
       </div>
-      <p class="fine">Version <bdi>2.2.0</bdi> · <bdi>Windows 10/11</bdi> · <bdi>151 MB</bdi> · also for Linux and phones · no sign-up</p>
+      <p class="fine">Version <bdi>2.3.0</bdi> · <bdi>Windows 10/11</bdi> · <bdi>151 MB</bdi> · also for Linux and phones · no sign-up</p>
     </div>
     <div class="stage" aria-hidden="true">
       <div class="phone"><img src="assets/img/p-wallet.webp" alt="" width="780" height="1688" fetchpriority="high"></div>
@@ -503,7 +520,7 @@ dialog.dlg[open]{animation:pop .35s var(--spring)}
 </section>
 
 <div class="marquee" aria-hidden="true">
-  <div class="track"><span>Card studio</span><span>Ghost mode</span><span>23 currencies</span><span>8 coins</span><span>QR scanning</span><span>Private browser</span><span>Tor mode</span><span>Console</span><span>Scam Spotter</span><span>24-word recovery</span><span>Card studio</span><span>Ghost mode</span><span>23 currencies</span><span>8 coins</span><span>QR scanning</span><span>Private browser</span><span>Tor mode</span><span>Console</span><span>Scam Spotter</span><span>24-word recovery</span></div>
+  <div class="track"><span>Hustle</span><span>Dropshipping</span><span>Card studio</span><span>Ghost mode</span><span>23 currencies</span><span>8 coins</span><span>QR scanning</span><span>Private browser</span><span>Tor mode</span><span>Console</span><span>Scam Spotter</span><span>12-word recovery</span><span>Hustle</span><span>Dropshipping</span><span>Card studio</span><span>Ghost mode</span><span>23 currencies</span><span>8 coins</span><span>QR scanning</span><span>Private browser</span><span>Tor mode</span><span>Console</span><span>Scam Spotter</span><span>12-word recovery</span></div>
 </div>
 
 <!-- the promise -->
@@ -511,10 +528,31 @@ dialog.dlg[open]{animation:pop .35s var(--spring)}
   <div class="wrap">
     <div class="head reveal"><span class="eyebrow">How it works</span><h2 id="promise-h">Built for the story. <em>Not</em> for your bank.</h2><p>Nocta looks and feels like a premium card app, so your scene feels real. Underneath, it’s a closed game with no money in it.</p></div>
     <div class="promise">
-      <article class="pr reveal"><div class="ic"><svg aria-hidden="true"><use href="#i-mask"/></svg></div><h3>Sample money only</h3><p>Balances, cards and prices are props. Set any amount you like for your role-play. Nothing connects to a bank, a card network or an exchange.</p></article>
+      <article class="pr reveal"><div class="ic"><svg aria-hidden="true"><use href="#i-mask"/></svg></div><h3>Sample money only</h3><p>Balances, cards and prices are props that you earn inside the game. Nothing connects to a bank, a card network or an exchange.</p></article>
       <article class="pr reveal"><div class="ic"><svg aria-hidden="true"><use href="#i-device"/></svg></div><h3>Stays on your device</h3><p>No account servers and no tracking. Your wallet is a vault on this device, and only your passcode or recovery phrase opens it.</p></article>
       <article class="pr reveal"><div class="ic"><svg aria-hidden="true"><use href="#i-play"/></svg></div><h3>Free, no sign-up</h3><p>Download it or open it in a browser and make your first card in under a minute. No email, no card details, no subscription.</p></article>
     </div>
+  </div>
+</section>
+
+<!-- hustle -->
+<section class="band" id="hustle" aria-labelledby="hustle-h">
+  <div class="wrap">
+    <div class="head reveal"><span class="eyebrow">Hustle · new in 2.3</span><h2 id="hustle-h">Start at zero. <em>Earn every euro.</em></h2><p>Nocta is a grinding game now. Your wallet starts empty. Work gigs, open stores, ship orders, grow a brand and an app, then spend it all on cards and crypto.</p></div>
+    <div class="hustle">
+      <ol class="ladder">
+        <li class="reveal"><span class="lv">Level 1</span><div><b>Gigs</b><p>Deliver food, test apps, flip sneakers, design logos. Each gig uses energy and pays in seconds to minutes. Tap <i>Hustle</i> to work faster.</p></div><span class="cost">Free</span></li>
+        <li class="reveal"><span class="lv">Level 2</span><div><b>Dropshipping store</b><p>Pick a trending product and set your price. Run ads, and ship every order within 3 minutes, or your reputation drops.</p></div><span class="cost">€120</span></li>
+        <li class="reveal"><span class="lv">Level 6</span><div><b>Your own brand</b><p>Buy stock in bulk for bigger margins. A warehouse ships for you, so it sells while you sleep.</p></div><span class="cost">€2,500</span></li>
+        <li class="reveal"><span class="lv">Level 10</span><div><b>Subscription app</b><p>Grow monthly subscribers, price it right and keep the servers up. The endgame.</p></div><span class="cost">€15,000</span></li>
+      </ol>
+      <div class="phones reveal">
+        <div class="phone"><img src="assets/img/p-hustle.webp" alt="Hustle tab: level 6, energy, a running gig and a trending product" width="780" height="1688" loading="lazy"></div>
+        <div class="phone"><img src="assets/img/p-store.webp" alt="A dropshipping store with three orders to ship before they expire" width="780" height="1688" loading="lazy"></div>
+        <div class="phone"><img src="assets/img/p-open.webp" alt="Opening your own brand and picking a product line" width="780" height="1688" loading="lazy"></div>
+      </div>
+    </div>
+    <div class="facts hfacts reveal"><div class="fact"><b>7</b><span>gigs</span></div><div class="fact"><b>4</b><span>kinds of income</span></div><div class="fact"><b>15</b><span>achievements</span></div><div class="fact"><b>8 h</b><span>of earning while away</span></div></div>
   </div>
 </section>
 
@@ -626,12 +664,12 @@ dialog.dlg[open]{animation:pop .35s var(--spring)}
     <div class="head reveal"><span class="eyebrow">Privacy</span><h2 id="priv-h">Locked like it <em>matters.</em></h2><p>It’s a game, but the protection is real. Your wallet is encrypted with the same building blocks real security software uses.</p></div>
     <div class="priv">
       <div class="vault reveal">
-        <div class="l"><h3>One vault. Two keys.</h3><p>A random 256-bit key encrypts everything. That key is locked twice: once by your passcode and once by your 24-word recovery phrase. Lose one, and the other still gets you in.</p></div>
+        <div class="l"><h3>One vault. Two keys.</h3><p>A random 256-bit key encrypts everything. That key is locked twice: once by your passcode and once by your 12-word recovery phrase. Lose one, and the other still gets you in.</p></div>
         <div class="r2">
 <div><span class="c">// what's actually stored</span></div>
 <div><span class="k">cipher</span>  <span class="v">AES-256-GCM</span></div>
 <div><span class="k">passcode</span> <span class="v">PBKDF2-SHA256 · 310,000 rounds</span></div>
-<div><span class="k">phrase</span>  <span class="v">BIP39 24 words · PBKDF2-SHA512</span></div>
+<div><span class="k">phrase</span>  <span class="v">BIP39 12 words · PBKDF2-SHA512</span></div>
 <div><span class="k">data</span>    <span class="cipher" id="cipher">9f3a1c…</span></div>
         </div>
       </div>
@@ -665,17 +703,19 @@ dialog.dlg[open]{animation:pop .35s var(--spring)}
     <div class="head reveal"><span class="eyebrow">Desktop</span><h2 id="desk-h">Big screen. <em>Same</em> calm.</h2><p>A frameless window with red, yellow and green buttons, a sidebar, and room for your activity next to your cards.</p></div>
     <div class="deskbar reveal">
       <div class="seg" role="tablist" aria-label="Desktop screens" id="desktabs">
-        <button type="button" role="tab" aria-selected="true" data-shot="0">Wallet</button>
-        <button type="button" role="tab" aria-selected="false" data-shot="1" tabindex="-1">Markets</button>
-        <button type="button" role="tab" aria-selected="false" data-shot="2" tabindex="-1">Console</button>
-        <button type="button" role="tab" aria-selected="false" data-shot="3" tabindex="-1">Crypto</button>
+        <button type="button" role="tab" aria-selected="true" data-shot="0">Hustle</button>
+        <button type="button" role="tab" aria-selected="false" data-shot="1" tabindex="-1">Wallet</button>
+        <button type="button" role="tab" aria-selected="false" data-shot="2" tabindex="-1">Markets</button>
+        <button type="button" role="tab" aria-selected="false" data-shot="3" tabindex="-1">Console</button>
+        <button type="button" role="tab" aria-selected="false" data-shot="4" tabindex="-1">Crypto</button>
       </div>
       <span class="note">Windows 10 and 11 · Linux</span>
     </div>
     <figure class="win reveal" style="margin:0" role="tabpanel" aria-label="Desktop screenshot">
       <div class="tb" aria-hidden="true"><i style="background:#ff5f57"></i><i style="background:#febc2e"></i><i style="background:#28c840"></i><span>Nocta</span></div>
       <div class="view" id="deskview">
-        <img class="on" src="assets/img/d-wallet.webp" alt="Nocta desktop wallet with a card and recent activity" width="1600" height="1000" loading="lazy">
+        <img class="on" src="assets/img/d-hustle.webp" alt="Nocta desktop Hustle tab with a running gig, two stores and a trending product" width="1600" height="1000" loading="lazy">
+        <img src="assets/img/d-wallet.webp" alt="Nocta desktop wallet with a card and recent activity" width="1600" height="1000" loading="lazy">
         <img src="assets/img/d-markets.webp" alt="Nocta desktop Markets page" width="1600" height="1000" loading="lazy">
         <img src="assets/img/d-console.webp" alt="Nocta desktop Console with an ASCII-art welcome" width="1600" height="1000" loading="lazy">
         <img src="assets/img/d-portfolio.webp" alt="Nocta Crypto portfolio on desktop" width="1600" height="1000" loading="lazy">
@@ -689,7 +729,7 @@ dialog.dlg[open]{animation:pop .35s var(--spring)}
     </div>
     <div class="installer">
       <div class="reveal">
-        <span class="eyebrow">New in 2.2</span>
+        <span class="eyebrow">Since 2.2</span>
         <h3 style="font-size:clamp(26px,3vw,36px);margin-top:12px">An installer we built from scratch</h3>
         <p class="lead" style="margin-top:12px">No grey wizard. Nocta Setup has its own window, in the same matte black as the app.</p>
         <ul>
@@ -709,9 +749,9 @@ dialog.dlg[open]{animation:pop .35s var(--spring)}
   <div class="wrap">
     <div class="head reveal"><span class="eyebrow">What’s new</span><h2 id="new-h">Shipping, <em>steadily.</em></h2></div>
     <div class="changes">
-      <article class="ch now reveal"><span class="v">2.2.0 · latest</span><h3>Install like a real app</h3><ul><li>One-file Windows setup with its own interface</li><li>Matching uninstaller, with an option to keep your wallet</li><li>New app icon, drawn for every size from 16 to 256 px</li><li>File details on Nocta.exe: name, version, copyright</li></ul></article>
+      <article class="ch now reveal"><span class="v">2.3.0 · latest</span><h3>Earn every euro</h3><ul><li>New accounts start at zero</li><li>Hustle: 7 gigs with energy and XP levels</li><li>Dropshipping stores, your own brand and a subscription app</li><li>Businesses keep earning while you’re away</li><li>15 achievements and a daily streak</li></ul></article>
+      <article class="ch reveal"><span class="v">2.2.0</span><h3>Install like a real app</h3><ul><li>One-file Windows setup with its own interface</li><li>Matching uninstaller, with an option to keep your wallet</li><li>New app icon, drawn for every size from 16 to 256 px</li><li>File details on Nocta.exe: name, version, copyright</li></ul></article>
       <article class="ch reveal"><span class="v">2.1.0</span><h3>Welcome, currencies and Crypto</h3><ul><li>Sign-up, log-in and a first-card maker</li><li>7-step guided tour</li><li>23 currencies and exchange between any two</li><li>Nocta and Nocta Crypto spaces</li><li>Delete account</li></ul></article>
-      <article class="ch reveal"><span class="v">2.0.0</span><h3>The final build</h3><ul><li>Private browser with tracker blocking</li><li>Console with ASCII-art header</li><li>Scam Spotter simulation</li><li>Drag and arrow-key card switching</li><li>Tor mode and 24-word recovery phrase</li></ul></article>
     </div>
   </div>
 </section>
@@ -719,7 +759,7 @@ dialog.dlg[open]{animation:pop .35s var(--spring)}
 <!-- download -->
 <section class="band alt" id="download" aria-labelledby="dl-h">
   <div class="wrap">
-    <div class="head reveal"><span class="eyebrow">Download</span><h2 id="dl-h">Get Nocta. <em>It’s free.</em></h2><p>Version 2.2.0. Every file comes straight from the project’s GitHub releases.</p></div>
+    <div class="head reveal"><span class="eyebrow">Download</span><h2 id="dl-h">Get Nocta. <em>It’s free.</em></h2><p>Version 2.3.0. Every file comes straight from the project’s GitHub releases.</p></div>
     <div class="dls">
       <article class="dl main reveal">
         <img class="ico" src="assets/img/icon-512.png" alt="" width="112" height="112" loading="lazy">
@@ -769,9 +809,10 @@ dialog.dlg[open]{animation:pop .35s var(--spring)}
     <div class="head center reveal"><span class="eyebrow">Questions</span><h2 id="faq-h">Good to know</h2></div>
     <div class="faq reveal">
       <details><summary>Is any of this real money?<span class="pm" aria-hidden="true"></span></summary><div class="a"><p><b>No.</b> Nocta is a role-play prop. Every balance, card number, price and payment is sample data inside the app. It can’t connect to a bank or a card network, and its card numbers don’t work anywhere.</p><p>Please don’t use it to trick anyone into thinking they’ve been paid.</p></div></details>
+      <details><summary>How do I get money in Nocta?<span class="pm" aria-hidden="true"></span></summary><div class="a"><p>You earn it in the <b>Hustle</b> tab. Every new account starts at zero. Work gigs for your first euros, open a dropshipping store at level 2, launch your own brand at level 6 and a subscription app at level 10.</p><p>Gigs use energy, which refills over time. Businesses keep earning while you’re away, for up to 8 hours, and you withdraw their balance to your wallet.</p></div></details>
       <details><summary>Windows says “Windows protected your PC”. Is it safe?<span class="pm" aria-hidden="true"></span></summary><div class="a"><p>That blue screen appears because Nocta is new and isn’t code-signed yet, so Windows doesn’t recognise it. It isn’t a virus warning. Choose <b>More info</b>, then <b>Run anyway</b>.</p><p>If your browser asks whether to keep the file, choose <b>Keep</b>.</p></div></details>
       <details><summary>Where is my wallet stored?<span class="pm" aria-hidden="true"></span></summary><div class="a"><p>Only on the device you use, encrypted. On desktop it’s in your user folder. In a browser it’s in that browser’s storage for this site. Nothing is uploaded, so each device has its own wallet. To move it, use <b>Settings › Backup</b> and restore with the code on the other device.</p></div></details>
-      <details><summary>I forgot my passcode.<span class="pm" aria-hidden="true"></span></summary><div class="a"><p>On the log-in page, choose <b>Forgot passcode?</b> and enter your 24-word recovery phrase. If you lost both, nobody can open the vault, including us. You can delete the account from the same page and start again.</p></div></details>
+      <details><summary>I forgot my passcode.<span class="pm" aria-hidden="true"></span></summary><div class="a"><p>On the log-in page, choose <b>Forgot passcode?</b> and enter your 12-word recovery phrase. If you lost both, nobody can open the vault, including us. You can delete the account from the same page and start again.</p></div></details>
       <details><summary>How do I delete my account?<span class="pm" aria-hidden="true"></span></summary><div class="a"><p>In <b>Settings › Account › Delete account</b>, type DELETE and confirm with your passcode. You’ll go back to the welcome screen, which is also how friends you share Nocta with get their own fresh sign-up.</p></div></details>
       <details><summary>How do I uninstall it on Windows?<span class="pm" aria-hidden="true"></span></summary><div class="a"><p>Go to <b>Settings › Apps › Installed apps</b>, find Nocta and choose <b>Uninstall</b>. Nocta’s own uninstaller lets you choose whether to also delete your wallet data.</p></div></details>
       <details><summary>Is there a Mac or iPhone app?<span class="pm" aria-hidden="true"></span></summary><div class="a"><p>Use the web app: it’s the same Nocta, built for iPhone first. Open it in Safari and choose <b>Add to Home Screen</b> for a full-screen app with its own icon. The Windows and Linux apps add Tor mode, the private browser and live rates.</p></div></details>

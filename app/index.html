@@ -521,12 +521,89 @@ body.covered #cover{display:grid}
 @media(min-width:900px){#lock{padding:var(--top) 0 0}.lk-side{display:flex;flex-direction:column;justify-content:center;gap:18px;width:44%;max-width:560px;padding:48px 56px;background:radial-gradient(100% 70% at 0% 0%,#1d1d21,transparent 60%),linear-gradient(160deg,#121215,#09090a);border-right:1px solid var(--line)}
   .lk-brand{font-family:var(--disp);font-weight:600;letter-spacing:.34em;font-size:14px}.lk-art{width:min(340px,100%);transform:perspective(900px) rotateY(-10deg) rotateX(6deg)}
   .lk-side h3{font-size:34px;margin:8px 0 0;letter-spacing:-.02em}.lk-side ul{margin:0;padding:0;list-style:none;display:grid;gap:10px;color:var(--mute)}.lk-side li::before{content:"";display:inline-block;width:6px;height:6px;border-radius:3px;background:var(--ok);margin:0 10px 2px 0}.lk-foot{color:var(--dim);font-size:13px;margin:0}#lock .lk-side p{text-align:left;max-width:none}.lk-main{padding:24px}}
+
+/* ---------- Hustle ---------- */
+nav.tabs button{position:relative}
+nav.tabs .nb{position:absolute;top:7px;left:calc(50% + 7px);width:8px;height:8px;border-radius:50%;background:#ff8a6a;box-shadow:0 0 0 2px #0c0c0d}
+.linkbtn{color:var(--ink);text-decoration:underline;text-underline-offset:3px;text-decoration-color:var(--line2);font:inherit}
+.btn.sm{width:auto;min-height:38px;padding:0 14px;border-radius:11px;font-size:14px;flex:none}
+.btn[disabled]{opacity:.4;pointer-events:none}
+.hx-en{display:grid;grid-template-columns:auto auto;column-gap:6px;align-items:center;padding:8px 12px;border-radius:14px;background:var(--s2);border:1px solid var(--line);font-variant-numeric:tabular-nums}
+.hx-en span{grid-row:span 2;color:#ffb38a;display:grid}.hx-en b{font-size:15px;font-weight:600}.hx-en small{font-size:11px;color:var(--dim)}
+.hx-bar{display:block;height:6px;border-radius:3px;background:var(--s3);overflow:hidden}
+.hx-bar i{display:block;height:100%;border-radius:inherit;background:linear-gradient(90deg,#d9d6cf,#fff);transition:width .9s linear}
+.hx-bar.warn i{background:linear-gradient(90deg,#ff6f59,#ff9a7a)}
+.hx-xp{margin-top:4px;display:grid;gap:6px}.hx-xp small{font-size:12px;color:var(--mute);font-variant-numeric:tabular-nums}
+.hx-xp .hx-bar{height:8px;border-radius:4px}.hx-xp .hx-bar i{background:linear-gradient(90deg,#c9b8ff,#9fd8ff 55%,#9ff0d4)}
+.hx-xp.pop .hx-bar{animation:hxpop .9s var(--spring)}
+@keyframes hxpop{30%{transform:scaleY(2.2);filter:brightness(1.6)}}
+.hx-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:16px}
+.hx-stats div{padding:12px;border-radius:16px;background:var(--s1);border:1px solid var(--line);min-width:0}
+.hx-stats span{display:block;font-size:11.5px;color:var(--mute)}.hx-stats b{display:block;font-size:16px;font-weight:600;margin-top:2px;font-variant-numeric:tabular-nums;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.hx-trend{display:flex;align-items:center;gap:10px;margin-top:12px;padding:11px 14px;border-radius:14px;background:rgba(255,160,110,.08);border:1px solid rgba(255,160,110,.25);color:#ffc7a8;font-size:14px}
+.hx-trend b{color:#ffe1d1;font-weight:600}.hx-trend span[data-h]{font-variant-numeric:tabular-nums;color:#ffb38a;font-size:13px}
+.hx-gigs{list-style:none;margin:0;padding:0;background:var(--s1);border:1px solid var(--line);border-radius:var(--r2);overflow:hidden}
+.hx-gigs li{display:flex;align-items:center;gap:12px;padding:12px 14px;border-top:1px solid var(--line);min-height:62px}
+.hx-gigs li:first-child{border-top:0}
+.hx-gigs b{display:block;font-size:15px;font-weight:500}.hx-gigs small{display:block;font-size:12.5px;color:var(--mute);margin-top:2px}
+.hx-gigs li.lock{opacity:.55}.hx-gigs .pill{margin:0;display:inline-flex;align-items:center;gap:4px}.hx-gigs .pill .i{width:12px;height:12px}
+.hx-run{padding:14px;border-radius:var(--r2);background:radial-gradient(120% 140% at 0% 0%,rgba(255,160,110,.1),transparent 60%),var(--s1);border:1px solid var(--line2);margin-bottom:12px;display:grid;gap:10px}
+.hx-run.done{background:radial-gradient(120% 140% at 0% 0%,rgba(143,227,176,.12),transparent 60%),var(--s1)}
+.hx-rt{display:flex;justify-content:space-between;gap:10px;align-items:baseline}.hx-rt b{min-width:0}.hx-rt span{flex:none}.hx-rt b{font-weight:600}.hx-rt span{font-size:13px;color:var(--mute);font-variant-numeric:tabular-nums;white-space:nowrap}
+.hx-run .hx-bar{height:8px}.hx-run.done .hx-bar i{background:linear-gradient(90deg,#8fe3b0,#c9f5da)}
+.hx-tap{user-select:none;-webkit-user-select:none;touch-action:manipulation}
+.hx-tap small{font-weight:400;color:var(--mute);font-size:12px}
+.hx-tap.bump{animation:hxbump .22s var(--ease)}
+.hx-tap.max small::after{content:" · max speed"}
+@keyframes hxbump{50%{transform:scale(.96);background:var(--s3)}}
+.hx-biz,.hx-open{display:flex;align-items:center;gap:12px;width:100%;text-align:left;padding:14px;margin-bottom:10px;border-radius:var(--r2);background:var(--s1);border:1px solid var(--line);transition:transform var(--fast) var(--ease),background var(--fast)}
+.hx-biz:active,.hx-open:active{transform:scale(.985);background:var(--s2)}
+.hx-biz .grow,.hx-open .grow{min-width:0}
+.hx-biz b,.hx-open b{display:block;font-weight:600;font-size:15px}.hx-biz small,.hx-open small{display:block;font-size:12.5px;color:var(--mute);margin-top:2px}
+.hx-biz .hx-num{color:var(--ink);font-variant-numeric:tabular-nums}
+.hx-biz>.i,.hx-open>.i{color:var(--dim);flex:none}
+.hx-open{background:transparent;border-style:dashed;border-color:var(--line2)}
+.hx-open .pill{margin:0;flex:none}.hx-open.lock{opacity:.5}
+.hx-alert{flex:none;font-size:12px;font-weight:600;padding:4px 9px;border-radius:10px;background:rgba(255,138,106,.14);color:#ffb39e;white-space:nowrap}
+.hx-ach{margin-top:18px;border:1px solid var(--line);border-radius:var(--r2);background:var(--s1);overflow:hidden}
+.hx-ach summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;padding:14px;font-weight:600}
+.hx-ach summary::-webkit-details-marker{display:none}.hx-ach summary span{color:var(--mute);font-weight:500}
+.hx-ach ul{list-style:none;margin:0;padding:0}
+.hx-ach li{display:flex;align-items:center;gap:12px;padding:10px 14px;border-top:1px solid var(--line);color:var(--dim)}
+.hx-ach li b{display:block;font-weight:500;font-size:14px}.hx-ach li small{display:block;font-size:12px}
+.hx-ach li.got{color:var(--ink)}.hx-ach li.got .i{color:var(--ok)}.hx-ach li.got small{color:var(--mute)}
+.hx-bh{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.hx-bh div{padding:12px;border-radius:14px;background:var(--s2);border:1px solid var(--line);min-width:0}
+.hx-bh span{display:block;font-size:11.5px;color:var(--mute)}.hx-bh b{display:block;font-size:16px;font-weight:600;font-variant-numeric:tabular-nums;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.hx-funds{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:10px}.hx-funds .btn{min-height:46px;font-size:14.5px}
+.hx-ship{margin-top:4px}
+.hx-q{list-style:none;margin:10px 0 0;padding:0;display:grid;gap:6px}
+.hx-q li{display:grid;grid-template-columns:minmax(0,1fr) 70px 38px;gap:10px;align-items:center;padding:9px 12px;border-radius:12px;background:var(--s2);font-size:13.5px}
+.hx-q li small{color:var(--mute);text-align:right;font-variant-numeric:tabular-nums}.hx-q li.more{display:block;background:none;color:var(--mute);padding:2px 12px}
+.hx-q .grow{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.hx-price{display:grid;grid-template-columns:44px minmax(0,1fr) 44px;gap:10px;align-items:center}
+.hx-price .field{margin:0}.hx-price input{text-align:center;font-size:18px;font-weight:600;font-variant-numeric:tabular-nums}
+.hx-price .icon-btn{font-size:22px;line-height:1}
+.hx-seg button{display:grid;place-items:center;gap:1px;padding:6px 2px;min-height:50px}.hx-seg small{font-size:10.5px;color:var(--dim);font-weight:400}
+.hx-seg button[aria-pressed=true] small{color:var(--mute)}
+.hx-buy{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:12px}
+.hx-buy .opt{display:grid;gap:2px;padding:10px 6px;min-height:58px}.hx-buy b{color:var(--ink);font-weight:600}.hx-buy small{font-size:11.5px}
+.hx-down{background:rgba(255,111,89,.1);border-color:rgba(255,111,89,.3);color:#ffb39e}
+.hx-pick .item{min-height:58px}.hx-pick .item[disabled]{opacity:.45}
+.hx-radio{flex:none;width:20px;height:20px;border-radius:50%;border:2px solid var(--line2);transition:all var(--fast)}
+[aria-pressed=true]>.hx-radio{border:6px solid var(--ink)}
+.hx-what{margin:12px 2px 0;font-size:14px;color:var(--mute);line-height:1.5}
+.hx-close{margin-top:12px;border:1px solid var(--line);border-radius:var(--r2);background:var(--s1)}
+.hx-prod{border:1px solid var(--line);border-radius:var(--r2);background:var(--s1);margin-top:12px}
+@media (max-width:380px){.hx-stats b,.hx-bh b{font-size:14px}.hx-stats div,.hx-bh div{padding:10px}.hx-q li{grid-template-columns:minmax(0,1fr) 50px 34px}}
+@media (min-width:900px){.hx-cols{margin-top:6px}.hx-cols h2{margin-top:28px}nav.tabs .nb{position:static;margin-left:auto;box-shadow:none}}
 </style>
 </head>
 <body>
 <div id="app">
   <main>
     <section class="view" id="v-wallet" aria-label="Wallet"></section>
+    <section class="view" id="v-hustle" aria-label="Hustle"></section>
     <section class="view" id="v-portfolio" aria-label="Portfolio"></section>
     <section class="view" id="v-exchange" aria-label="Exchange"></section>
     <section class="view" id="v-ccard" aria-label="Crypto card"></section>
@@ -544,6 +621,7 @@ body.covered #cover{display:grid}
     <button data-a="tab" data-v="exchange" data-sp="crypto" hidden><svg class="i"><use href="#i-swap"/></svg><span>Exchange</span></button>
     <button data-a="tab" data-v="ccard" data-sp="crypto" hidden><svg class="i"><use href="#i-cards"/></svg><span>Card</span></button>
     <button data-a="tab" data-v="wallet" data-sp="nocta"><svg class="i"><use href="#i-wallet"/></svg><span>Wallet</span></button>
+    <button data-a="tab" data-v="hustle" data-sp="nocta"><svg class="i"><use href="#i-flame"/></svg><span>Hustle</span><i class="nb" hidden></i></button>
     <button data-a="tab" data-v="cards" data-sp="nocta"><svg class="i"><use href="#i-cards"/></svg><span>Cards</span></button>
     <button data-a="tab" data-v="markets" data-sp="nocta"><svg class="i"><use href="#i-mkt"/></svg><span>Markets</span></button>
     <button data-a="tab" data-v="browse" data-sp="nocta"><svg class="i"><use href="#i-globe"/></svg><span>Browse</span></button>
@@ -646,7 +724,7 @@ const eurF=n=>fmtCur(n,'EUR');
 const totalEUR=()=>Object.keys(S.fiat||{}).reduce((t,c)=>t+conv(S.fiat[c],c,'EUR'),0);
 const curOpts=sel=>CURS.map(c=>`<option value="${c}" ${c===sel?'selected':''}>${c} · ${esc(curName(c))}</option>`).join('');
 const sleep=ms=>new Promise(r=>setTimeout(r,ms));
-const APP_VERSION='2.2.0',APP_BUILD=4;
+const APP_VERSION='2.3.0',APP_BUILD=5;
 const VKEY='nocta.vault.v1', ITER=310000, AAD=enc.encode('nocta/vault/v1');
 const mem={};
 const store={get:k=>{try{return localStorage.getItem(k)}catch(e){return mem[k]??null}},set:(k,v)=>{try{localStorage.setItem(k,v)}catch(e){mem[k]=v}},del:k=>{try{localStorage.removeItem(k)}catch(e){}delete mem[k]}};
@@ -701,14 +779,8 @@ function luhn(prefix){const d=prefix.split('').map(Number);while(d.length<15)d.p
 function luhnOk(n){n=n.replace(/\D/g,'');if(n.length<13)return false;let s=0;for(let i=0;i<n.length;i++){let x=+n[n.length-1-i];if(i%2){x*=2;if(x>9)x-=9}s+=x}return s%10===0}
 const expIn=y=>{const d=new Date();return String(d.getMonth()+1).padStart(2,'0')+'/'+String((d.getFullYear()+y)%100)};
 function newCard(o){return Object.assign({id:uid(),kind:'physical',finish:'matte',name:'Nocta Black',number:luhn('9'),exp:expIn(4),frozen:false,ghost:false,bal:0,online:true,contactless:true,limit:2500,status:'active',numberless:false,secret:b64(rnd(20)),added:Date.now()},o)}
-function seed(o={}){const now=Date.now(),h=3600e3,day=24*h;const name=String(o.name||'').trim().slice(0,22)||'J. Arden',cur=CURS.includes(o.cur)?o.cur:'EUR';
-  if(o.sample===false)return{v:2,holder:name,base:cur,fiat:{[cur]:0},cards:[],tx:[],crypto:{fund:'USDC',auto:true,hold:{}},orders:[],scans:[],designs:[],pending:[],draft:{style:styleFrom('steel'),engrave:'',numberless:true,kind:'debit'},settings:{autolock:2,reveal:20,hide:false}};
-  return{v:2,holder:name,base:cur,fiat:{[cur]:r2(conv(8420.55,'EUR',cur))},
-  cards:[newCard({name:'Nocta Black',bal:5240.10}),newCard({kind:'virtual',finish:'ceramic',name:'Online',limit:600,exp:expIn(2),bal:380}),newCard({kind:'crypto',finish:'crypto',name:'Nocta Crypto',limit:1500})],
-  tx:[[ 'Maison Kitsu','Dining',-86.40,2*h],['Transfer from M. Arden','Incoming',1200,9*h],['Lumen Taxi','Travel',-23.10,day],['Atelier Nord','Shopping',-310,day*1.4],['Groundwork Coffee','Dining',-6.80,day*2],['Salary — Halden Studio','Incoming',4850,day*4],['Northline Rail','Travel',-74.20,day*5],['Cinema Rex','Leisure',-28,day*6]].map(([m,c,a,t])=>({id:uid(),m,c,a,t:now-t})),
-  crypto:{fund:'USDC',auto:true,hold:{BTC:.0841,ETH:1.204,USDC:1250,SOL:12.5}},
-  orders:[],scans:[],designs:[],pending:[],draft:{style:styleFrom('steel'),engrave:'',numberless:true,kind:'debit'},
-  settings:{autolock:2,reveal:20,hide:false}}}
+function seed(o={}){const name=String(o.name||'').trim().slice(0,22)||'J. Arden',cur=CURS.includes(o.cur)?o.cur:'EUR';
+  return{v:2,holder:name,base:cur,fiat:{[cur]:0},cards:[],tx:[],crypto:{fund:'USDC',auto:true,hold:{}},orders:[],scans:[],designs:[],pending:[],draft:{style:styleFrom('steel'),engrave:'',numberless:true,kind:'debit'},settings:{autolock:2,reveal:20,hide:false},biz:hNew()}}
 const PRICE={BTC:84200,ETH:3120,USDC:.86,SOL:148,XRP:2.05,ADA:.61,DOGE:.17,LTC:86};
 
 /* ---------- card style system ---------- */
@@ -764,6 +836,7 @@ function sanitize(){const C=clean,ids=new Set();const uniq=x=>{let id=C.id(x);wh
   const st=S.settings&&typeof S.settings==='object'?S.settings:{};S.settings={autolock:C.pick(+st.autolock,[1,2,5,15],2),reveal:C.pick(+st.reveal,[10,20,30],20),hide:!!st.hide,tor:!!st.tor,doh:st.doh!==false,space:C.pick(st.space,['nocta','crypto'],'nocta'),toured:!!st.toured};
   if(S.recovery&&!(Array.isArray(S.recovery)&&S.recovery.length===12&&S.recovery.every(w=>BW.includes(w))))S.recovery=null;
   if(S.sim&&typeof S.sim==='object')S.sim={games:Math.max(0,C.num(S.sim.games)|0),found:Math.max(0,C.num(S.sim.found)|0),total:Math.max(0,C.num(S.sim.total)|0)};else delete S.sim;
+  S.biz=hClean(S.biz);
   if(S.editId)S.editId=C.id(S.editId)}
 function cleanStyle(x){const d=defStyle(),o={};o.a=hexOk(x.a,d.a);o.b=hexOk(x.b,d.b);o.ang=Math.max(0,Math.min(360,clean.num(x.ang,135)));o.finish=clean.pick(x.finish,FIN.map(f=>f.k),'matte');o.pat=clean.pick(x.pat,PATS.map(p=>p.k),'none');
   o.ink=hexOk(x.ink,d.ink);o.chip=clean.pick(x.chip,['silver','gold','black'],'silver');o.font=clean.pick(x.font,FONTS.map(f=>f.k),'tight');o.align=clean.pick(x.align,['left','center'],'left');
@@ -835,8 +908,8 @@ setInterval(()=>{if(K&&Date.now()-lastActive>S.settings.autolock*60000)lockNow()
 document.addEventListener('visibilitychange',()=>{if(document.hidden){hiddenAt=Date.now();document.body.classList.add('covered');stopCam()}else{if(K&&Date.now()-hiddenAt>S.settings.autolock*60000)lockNow();setTimeout(()=>document.body.classList.remove('covered'),120)}});
 
 /* ---------- navigation ---------- */
-const VIEWS=['wallet','cards','markets','browse','scan','studio','console','control','portfolio','exchange','ccard'];
-const SPACE_OF={wallet:'nocta',cards:'nocta',markets:'nocta',browse:'nocta',studio:'nocta',portfolio:'crypto',exchange:'crypto',ccard:'crypto'};
+const VIEWS=['wallet','hustle','cards','markets','browse','scan','studio','console','control','portfolio','exchange','ccard'];
+const SPACE_OF={wallet:'nocta',hustle:'nocta',cards:'nocta',markets:'nocta',browse:'nocta',studio:'nocta',portfolio:'crypto',exchange:'crypto',ccard:'crypto'};
 let cur='';
 function go(v,push=true){if(!VIEWS.includes(v))v=S&&S.settings.space==='crypto'?'portfolio':'wallet';if(S&&SPACE_OF[v]&&SPACE_OF[v]!==S.settings.space){S.settings.space=SPACE_OF[v];save();applySpace()}if(push&&location.hash!=='#'+v){try{history.replaceState(null,'','#'+v)}catch(e){}}
   if(cur==='scan'&&v!=='scan')stopCam();{const ae=document.activeElement;if(ae&&ae.closest&&ae.closest('.view')&&!ae.closest('#v-'+v))ae.blur()}cur=v;render();
@@ -867,7 +940,7 @@ wallet(){const cs=walletCards();const sw=spaceSw();const pk=Object.keys(S.fiat).
   ${cs.length>1?`<div class="dotsrow"><button class="arr" data-a="slide" data-d="-1" aria-label="Previous card">${ic('back')}</button><div class="dots" id="dots">${cs.map((c,i)=>`<button data-a="slideto" data-i="${i}" aria-label="Card ${i+1} of ${cs.length}"><i class="${i===slideIdx?'on':''}"></i></button>`).join('')}</div><button class="arr" data-a="slide" data-d="1" aria-label="Next card">${ic('chev')}</button></div>`:'<div style="height:14px"></div>'}
   <div class="quick">${[['pay','Pay','pay'],['send','Send','send'],['req','Request','req'],['fxsheet','Exchange','swap'],['ghost','Ghost','gh'],['freeze','Freeze','snow']].map(([a,l,i])=>`<button data-a="${a}"><span class="ic">${i==='gh'?GH:ic(i)}</span>${l}</button>`).join('')}</div>
   </div><div><div class="h2row"><h2>Activity</h2><button data-a="alltx">See all</button></div><ul class="tx">${S.tx.slice().sort((a,b)=>b.t-a.t).slice(0,12).map(txRow).join('')||'<li class="empty">No activity yet</li>'}</ul>
-  <p class="note">Sample balances and activity for demonstration.</p></div></div>`},
+  <p class="note">${totalEUR()<1&&!S.tx.length?'Your wallet is empty. <button class="linkbtn" data-a="tab" data-v="hustle">Earn money in Hustle</button>.':'Sample money: earn more in Hustle.'}</p></div></div>`},
 cards(){return `<header class="top"><div><p class="sub">${S.cards.filter(c=>c.kind!=='crypto').length} cards in your library</p><h1>Cards</h1></div><button class="icon-btn" data-a="addcard" aria-label="Add card">${ic('plus')}</button></header>
   <label class="search">${ic('search')}<input id="q" type="search" placeholder="Search cards" value="${esc(ui.q)}" autocomplete="off"></label>
   <div class="chips">${['All','Physical','Virtual','Ghosted','Frozen','In transit'].map(f=>`<button data-a="filter" data-f="${f}" aria-pressed="${ui.filter===f}">${f}</button>`).join('')}</div>
@@ -1514,6 +1587,8 @@ const CMDS={
  help:{d:'Show this list',f:()=>{tout('Commands:','ice');Object.keys(CMDS).forEach(k=>tout('  '+pad(k+(CMDS[k].u?' '+CMDS[k].u:''),28)+CMDS[k].d));tout('');tout('Keys: ↑/↓ history · Tab completes · Ctrl+L clears · Ctrl+C cancels the line · “lock” locks Nocta','dim')}},
  clear:{d:'Clear the screen',f:()=>{termIntro()}},
  whoami:{d:'Who is signed in',f:()=>{tout(`${S.holder} · ${S.cards.length} cards · vault v${(readVault()||{}).v||'?'}`)}},
+ hustle:{d:'Your level, energy and businesses',f:()=>{const H=S.biz,I=hLvlInfo(H.xp);tout(`Level ${I.l} · ${hTitle(I.l)} · ${Math.floor(I.have)}/${I.need} XP`,'ok');tout(`Energy ${Math.floor(H.en)}/${hEnMax(I.l)} · earned today ${eurF(H.today.d===hDay()?H.today.e:0)} · all time ${eurF(H.earned)}`);H.gig.forEach(g=>tout(`  gig  ${pad(HG.find(x=>x.id===g.id).n,30)}${g.left?Math.ceil(g.left)+' s left':'done, collect it in Hustle'}`));H.list.forEach(b=>tout(`  ${pad(b.name,22)}${pad(eurF(b.bal),14)}${b.q&&b.q.length?b.q.length+' to ship':''}`));if(!H.list.length&&!H.gig.length)tout('  Nothing running. Open the Hustle tab to start a gig.')}},
+ payout:{d:'Withdraw every business balance to your wallet',f:()=>{let t=0;S.biz.list.forEach(b=>{if(b.bal>=.01){const e=b.bal;b.bal=0;t+=e;hCredit(e,'Payout · '+b.name,'Income');hXP(Math.min(50,e/25),true)}});save();tout(t?'Moved '+eurF(t)+' to your wallet':'No business money to withdraw',t?'ok':'')}},
  balance:{d:'Total and per-currency balances',f:()=>{tout('Total '+eurF(totalEUR()),'ok');Object.keys(S.fiat).filter(c=>S.fiat[c]>0||c===base()).forEach(c=>tout('  '+pad(c,6)+fmtCur(S.fiat[c],c)))}},
  fx:{u:'<amount> <from> <to>',d:'Convert between currencies or coins',f:a=>{const n=parseFloat(a[0]),f=String(a[1]||'').toUpperCase(),t=String(a[2]||'').toUpperCase();if(!(n>0)||!ASSETS().includes(f)||!ASSETS().includes(t))return tout('Usage: fx 100 usd eur   (coins work too: fx 0.1 btc usd)','err');const q=quote(f,t,n);tout(`${fmtAmt(n,f)} = ${fmtAmt(q.gross,t)}`,'ok');tout(`rate 1 ${f} = ${fmtAmt(q.rate,t)} · ${rateSrc(f,t)}`,'dim')}},
  cards:{d:'List your cards',f:()=>{tout(pad('LAST4',7)+pad('NAME',18)+pad('TYPE',10)+pad('STATE',16)+'BALANCE','dim');S.cards.forEach(c=>{const st=[c.status==='shipping'?'in transit':'',c.frozen?'frozen':'',c.ghost?'ghost':''].filter(Boolean).join(',')||'active';tout(pad(c.number.slice(-4),7)+pad(c.name,18)+pad(c.kind,10)+pad(st,16)+(c.kind==='crypto'?eurF(cryptoTot()):eurF(c.bal||0)))})}},
@@ -1592,10 +1667,10 @@ const showStyle=()=>Object.assign(defStyle(),{finish:'steel',a:'#151619',b:'#3a3
 const showCard=(st,eng)=>cardHTML({id:'show',kind:'physical',number:'9000000000004242',exp:'12/30',frozen:false,ghost:false,status:'active'},{style:st||showStyle(),engrave:eng||'NOCTA MEMBER',numberless:true});
 const ONBV={
  welcome:()=>`<div class="onb-art">${showCard()}</div><h1 class="onb-h">Your money, sealed.</h1><p class="sub onb-p">Nocta keeps your cards, money and crypto in an encrypted vault on this device. No account servers and no tracking. Only you can open it.</p>
-  <button class="btn" data-o="create">Create account</button><button class="btn ghost" data-o="restore">I have a backup code</button><p class="note" style="text-align:center">Nocta ${APP_VERSION} · balances and prices are sample data</p>`,
+  <button class="btn" data-o="create">Create account</button><button class="btn ghost" data-o="restore">I have a backup code</button><p class="note" style="text-align:center">Nocta ${APP_VERSION} · a game: all money is sample money</p>`,
  profile:()=>`<p class="sub" style="margin:0">Step 1 of 3</p><h2 class="onb-h2">Create your account</h2><form id="opf"><label class="field"><span>Your name, as it appears on your cards</span><input id="oname" required maxlength="22" autocomplete="name" value="${esc(ONB.name)}" placeholder="Alex Morgan"></label>
   <label class="field"><span>Main currency</span><select id="ocur">${curOpts(ONB.cur)}</select></label>
-  <div class="group"><div class="item"><span class="grow">Add sample cards and activity<br><small class="sub">Good for exploring. You can change everything later.</small></span><label class="sw"><input type="checkbox" id="osample" ${ONB.sample?'checked':''}><i></i></label></div></div>
+  <div class="warn" style="margin:0">You start with <span id="ozero">${fmtCur(0,ONB.cur)}</span>. Earn your money in Hustle: gigs first, then your own stores, brand and app.</div>
   <button class="btn" type="submit" style="margin-top:16px">Continue</button><button class="btn ghost" type="button" data-o="welcome" style="margin-top:10px">Back</button></form>`,
  restore:()=>`<h2 class="onb-h2">Restore your account</h2><p class="sub" style="margin:0">Paste the backup code from Settings › Encryption code &amp; backup on your other device. You’ll unlock it with that account’s passcode or recovery phrase.</p>
   <textarea id="orst" rows="6" spellcheck="false" style="width:100%;background:var(--s2);border:1px solid var(--line);border-radius:14px;padding:12px;font-family:NMono,ui-monospace,monospace;font-size:13px" aria-label="Backup code"></textarea>
@@ -1608,7 +1683,7 @@ const ONBV={
  done:()=>`<div class="onb-card">${S.cards[0]?cardHTML(S.cards[0]):showCard()}</div><div class="done" style="padding:6px 0"><span class="tick">${ic('check')}</span><h2 class="onb-h2">You’re all set, ${esc(S.holder.split(' ')[0])}</h2><p class="sub" style="margin:0">Want a 30-second tour of Nocta?</p></div>
   <button class="btn" data-o="tour">Show me around</button><button class="btn ghost" data-o="skiptour">Skip the tour</button>`};
 const ONBM={
- profile:el=>{$('#opf',el).addEventListener('submit',e=>{e.preventDefault();const n=$('#oname',el).value.trim();if(!n)return toast('Enter your name');ONB.name=n.slice(0,22);ONB.cur=$('#ocur',el).value;ONB.sample=$('#osample',el).checked;onbHide();showLock('setup','Create passcode','Step 2 of 3 · Choose 6 digits. They encrypt everything on this device.')});setTimeout(()=>$('#oname',el).focus(),300)},
+ profile:el=>{$('#opf',el).addEventListener('submit',e=>{e.preventDefault();const n=$('#oname',el).value.trim();if(!n)return toast('Enter your name');ONB.name=n.slice(0,22);ONB.cur=$('#ocur',el).value;onbHide();showLock('setup','Create passcode','Step 2 of 3 · Choose 6 digits. They encrypt everything on this device.')});$('#ocur',el).addEventListener('change',e=>{const z=$('#ozero',el);if(z&&CURS.includes(e.target.value))z.textContent=fmtCur(0,e.target.value)});setTimeout(()=>$('#oname',el).focus(),300)},
  card:el=>{ONB.style=ONB.style||styleFrom('matte');const draw=()=>{$('#ocard',el).innerHTML=cardHTML({id:'first',kind:'virtual',number:'9000000000004242',exp:'12/30',frozen:false,ghost:false,status:'active'},{style:ONB.style,engrave:$('#oeng',el).value||S.holder,numberless:false});
     $$('[data-of]',el).forEach(b=>{b.setAttribute('aria-pressed',b.dataset.of===ONB.style.finish);b.firstElementChild.setAttribute('style',styleCSS(Object.assign({},ONB.style,{finish:b.dataset.of,pat:'none'})))});
     $$('[data-oc]',el).forEach(b=>{const x=BASES[+b.dataset.oc];b.setAttribute('aria-pressed',x.a===ONB.style.a&&x.b===ONB.style.b)})};
@@ -1630,7 +1705,8 @@ const TOUR=[{v:'wallet',q:'#v-wallet .balance',t:'Your money',d:'Your total acro
  {v:'wallet',q:'#car',t:'Your cards',d:'Drag, swipe or use the arrow keys to move between cards. Tap one for details, limits and ghost mode.'},
  {v:'wallet',q:'#v-wallet .quick',t:'Quick actions',d:'Pay, send, request, exchange, ghost or freeze in one tap.'},
  {v:'wallet',q:'SPACE',t:'Nocta and Nocta Crypto',d:'Switch between your money and your crypto. Each side has its own tabs.'},
- {v:'wallet',q:'nav.tabs',t:'Everything else',d:'Cards, Markets, private Browse, Scan, Studio, Console and Settings.'},
+ {v:'hustle',q:'#v-hustle .hx-gigs',t:'Earn your money',d:'You start with nothing. Work gigs for your first euros, then open stores, launch a brand and build an app. Businesses keep earning while you’re away.'},
+ {v:'wallet',q:'nav.tabs',t:'Everything else',d:'Hustle, Cards, Markets, private Browse, Scan, Studio, Console and Settings.'},
  {v:'control',q:'#v-control .group',t:'Settings',d:'Your recovery phrase, Tor mode, main currency and Delete account live in Settings.'}];
 let TI=-1;
 function tourTarget(st){if(st.q==='SPACE')return $$('.spacesw').find(e=>e.offsetParent!==null&&(e.closest('.view.on')||e.closest('nav')));const e=$(st.q);return e&&e.offsetParent!==null?e:null}
@@ -1819,7 +1895,279 @@ if(S&&t.dataset.c==='limit'){const c=find(t.dataset.id);c.limit=+t.value;$('#lv'
 
 ['#app','main'].forEach(q=>{const el=$(q);el.addEventListener('scroll',()=>{el.scrollTop=0;el.scrollLeft=0})});
 /* ---------- boot ---------- */
-function boot(){migrate();applySpace();lastActive=Date.now();loadRates();if(DESK&&S.settings.doh===false&&window.nocta.browserDoh)window.nocta.browserDoh(false);go(location.hash.slice(1)||(S.settings.space==='crypto'?'portfolio':'wallet'));if(DESK&&S.settings.tor&&!TOR.on&&!TOR.busy)torSet(true,true)}
+/* HUSTLE START */
+/* ---------- Hustle: earn your money (grinding game) ----------
+   Gigs cost energy and pay into the wallet. Businesses earn into their own balance; you withdraw to the wallet.
+   All amounts are EUR internally, shown in the main currency. Rates are per minute; the engine steps in seconds. */
+const HG=[
+ {id:'deliver',n:'Deliver food orders',d:'Bike across town with hot bags',l:1,e:1,s:25,p:[5,8],x:4},
+ {id:'survey',n:'Test an app for a startup',d:'Click through, write up the bugs',l:1,e:1,s:40,p:[7,11],x:5},
+ {id:'flip',n:'Flip thrifted sneakers',d:'Buy low at the market, list them high',l:2,e:2,s:60,p:[16,26],x:9},
+ {id:'logo',n:'Design a logo',d:'Three concepts, two rounds of changes',l:3,e:3,s:90,p:[32,48],x:14},
+ {id:'edit',n:'Edit a short video',d:'Cut, caption and color a reel',l:4,e:3,s:120,p:[45,65],x:18},
+ {id:'site',n:'Build a landing page',d:'One page, fast, on brand',l:6,e:4,s:180,p:[95,140],x:30},
+ {id:'consult',n:'E-commerce consulting call',d:'Fix someone else’s store for an hour',l:9,e:5,s:240,p:[220,320],x:55}];
+const HP=[
+ {id:'mount',n:'Magnetic phone mount',c:3.1,s:14.9,r:.9,l:2},{id:'brush',n:'Self-cleaning pet brush',c:4.2,s:17.9,r:.8,l:2},
+ {id:'posture',n:'Posture corrector',c:6.5,s:24.9,r:.66,l:2},{id:'lamp',n:'Sunset lamp',c:8,s:29.9,r:.58,l:3},
+ {id:'bottle',n:'Smart water bottle',c:9.5,s:32,r:.52,l:3},{id:'ring',n:'LED ring light',c:11,s:39,r:.46,l:4},
+ {id:'galaxy',n:'Galaxy projector',c:14,s:44.9,r:.42,l:4},{id:'gun',n:'Mini massage gun',c:22,s:69,r:.31,l:5}];
+const HBP=[
+ {id:'serum',n:'Vitamin C serum',c:3.2,s:39,r:.9,l:6},{id:'coffee',n:'Coffee subscription box',c:6,s:24,r:1.6,l:7},
+ {id:'set',n:'Athleisure set',c:14,s:79,r:.5,l:8},{id:'buds',n:'Wireless earbuds',c:18,s:89,r:.45,l:9}];
+const HAPP=[{id:'habit',n:'Habit tracker'},{id:'invoice',n:'Invoicing tool'},{id:'notes',n:'AI note taker'},{id:'fit',n:'Workout planner'}];
+const HADS=[{n:'Off',m:0},{n:'Starter',m:.6},{n:'Growth',m:1.8},{n:'Scale',m:4.5}],HADE=[0,1,.85,.7];
+const HMKT=[{n:'Off',m:0},{n:'Starter',m:3},{n:'Growth',m:9},{n:'Scale',m:25}];
+const HTYPE={drop:{n:'Dropshipping store',d:'Sell trending products. You ship every order, or hire help.',l:2,cost:120,max:l=>l>=10?3:l>=5?2:1,def:'Nocta Goods'},
+ brand:{n:'Own brand',d:'Buy stock in bulk for bigger margins. A warehouse ships for you.',l:6,cost:2500,max:l=>l>=14?2:1,def:'Maison Noir'},
+ saas:{n:'Subscription app',d:'Grow monthly subscribers. Keep the servers up.',l:10,cost:15000,max:()=>1,def:'Nocta Labs'}};
+const HUPG={drop:[{id:'theme',n:'Premium theme',d:'15% more orders',c:250,l:2},{id:'reviews',n:'Reviews app',d:'Reputation grows twice as fast',c:400,l:3},{id:'va',n:'Virtual assistant',d:'Ships every order for you. €0.40 a minute',c:600,l:4},{id:'email',n:'Email flows',d:'20% more orders from repeat buyers',c:900,l:5}],
+ brand:[{id:'wh',n:'Bigger warehouse',d:'Room for 3,000 more units',c:1500,l:6},{id:'infl',n:'Influencer program',d:'Brand awareness grows twice as fast',c:3000,l:7},{id:'retail',n:'Retail partners',d:'30% more orders',c:8000,l:9}],
+ saas:[{id:'onb',n:'Better onboarding',d:'35% fewer cancellations',c:4000,l:10},{id:'integ',n:'Integrations',d:'25% more sign-ups',c:7000,l:11},{id:'team',n:'Support team',d:'Outages fixed in 3 minutes on their own',c:12000,l:12}]};
+const HTITLE=[[20,'Tycoon'],[16,'Mogul'],[12,'Founder'],[8,'Operator'],[5,'Hustler'],[3,'Side hustler'],[1,'Rookie']];
+const HACH=[
+ {id:'g1',n:'First shift',d:'Finish your first gig',x:10,t:h=>h.gigs>=1},
+ {id:'e100',n:'First €100',d:'Earn €100 in total',x:20,t:h=>h.earned>=100},
+ {id:'store',n:'Open for business',d:'Open your first store',x:30,t:h=>h.list.some(b=>b.type==='drop')},
+ {id:'o10',n:'Ten orders',d:'Ship 10 orders',x:30,t:h=>h.ship>=10},
+ {id:'g50',n:'Grinder',d:'Finish 50 gigs',x:40,t:h=>h.gigs>=50},
+ {id:'e1k',n:'Four figures',d:'Earn €1,000 in total',x:60,t:h=>h.earned>=1000},
+ {id:'va',n:'Delegator',d:'Hire a virtual assistant',x:40,t:h=>h.list.some(b=>b.u.va)},
+ {id:'r90',n:'Five stars',d:'Get a store to 90 reputation',x:60,t:h=>h.list.some(b=>b.type==='drop'&&b.rep>=90)},
+ {id:'brand',n:'Brand builder',d:'Launch your own brand',x:120,t:h=>h.list.some(b=>b.type==='brand')},
+ {id:'e10k',n:'Five figures',d:'Earn €10,000 in total',x:150,t:h=>h.earned>=10000},
+ {id:'o1k',n:'Fulfilment machine',d:'Ship 1,000 orders',x:150,t:h=>h.ship>=1000},
+ {id:'saas',n:'Founder',d:'Launch a subscription app',x:250,t:h=>h.list.some(b=>b.type==='saas')},
+ {id:'u1k',n:'Thousand users',d:'Reach 1,000 app users',x:250,t:h=>h.list.some(b=>b.type==='saas'&&b.users>=1000)},
+ {id:'e100k',n:'Six figures',d:'Earn €100,000 in total',x:400,t:h=>h.earned>=100000},
+ {id:'l20',n:'Tycoon',d:'Reach level 20',x:0,t:h=>hLvl(h.xp)>=20}];
+const H_ENREG=60,H_EXP=180,H_QMAX=40,H_OFFMAX=8*3600,H_FIX=25;
+const hNeed=l=>Math.round(40*Math.pow(l,1.6));
+function hLvl(xp){let l=1;while(l<99&&xp>=hNeed(l)){xp-=hNeed(l);l++}return l}
+function hLvlInfo(xp){let l=1;while(l<99&&xp>=hNeed(l)){xp-=hNeed(l);l++}return{l,have:xp,need:hNeed(l)}}
+const hTitle=l=>HTITLE.find(([m])=>l>=m)[1];
+const hEnMax=l=>Math.min(24,12+Math.floor(l/2));
+const hDay=()=>{const d=new Date();return d.getFullYear()+'-'+(d.getMonth()+1)+'-'+d.getDate()};
+const hFee=p=>p*.029+.3;
+const hDraw=x=>{const f=Math.floor(x);return f+(Math.random()<x-f?1:0)};
+const hProd=b=>(b.type==='drop'?HP:HBP).find(p=>p.id===b.prod)||(b.type==='drop'?HP:HBP)[0];
+function hNew(){return{v:1,xp:0,en:12,t:Date.now(),gig:[],gigs:0,ship:0,earned:0,today:{d:hDay(),e:0},list:[],ach:[],tr:null,streak:{d:'',n:0},seen:0}}
+function hClean(x){const C=clean,o=hNew();if(!x||typeof x!=='object')return o;const N=(v,lo,hi,d=0)=>Math.min(hi,Math.max(lo,C.num(v,d)));
+  o.xp=N(x.xp,0,1e9);o.en=N(x.en,0,24,12);o.t=N(x.t,0,Date.now()+6e4,Date.now());o.gigs=N(x.gigs,0,1e9)|0;o.ship=N(x.ship,0,1e9)|0;o.earned=N(x.earned,-1e12,1e12);o.seen=N(x.seen,0,1e9)|0;
+  o.today=x.today&&typeof x.today==='object'?{d:C.txt(x.today.d,12),e:N(x.today.e,-1e12,1e12)}:o.today;
+  o.streak=x.streak&&typeof x.streak==='object'?{d:C.txt(x.streak.d,12),n:N(x.streak.n,0,1e5)|0}:o.streak;
+  o.ach=(Array.isArray(x.ach)?x.ach:[]).filter(a=>HACH.some(h=>h.id===a));
+  o.gig=(Array.isArray(x.gig)?x.gig:[]).filter(g=>g&&HG.some(h=>h.id===g.id)).slice(0,2).map(g=>{const G=HG.find(h=>h.id===g.id);return{id:G.id,left:N(g.left,0,G.s,G.s),cut:N(g.cut,0,G.s/2),pay:N(g.pay,G.p[0],G.p[1],G.p[0])}});
+  o.tr=x.tr&&typeof x.tr==='object'&&[...HP,...HBP].some(p=>p.id===x.tr.p)?{p:x.tr.p,until:N(x.tr.until,0,Date.now()+6e5)}:null;
+  const ids=new Set();
+  o.list=(Array.isArray(x.list)?x.list:[]).filter(b=>b&&HTYPE[b.type]).slice(0,6).map(b=>{let id=C.id(b.id);while(ids.has(id))id=uid();ids.add(id);
+    const u=b.u&&typeof b.u==='object'?b.u:{},ty=b.type,cat=ty==='drop'?HP:HBP;
+    const r={id,type:ty,name:C.txt(b.name,24)||HTYPE[ty].def,bal:N(b.bal,0,1e12),u:Object.fromEntries(HUPG[ty].filter(g=>u[g.id]).map(g=>[g.id,true])),
+      st:{rev:N((b.st||{}).rev,0,1e12),prof:N((b.st||{}).prof,-1e12,1e12),sold:N((b.st||{}).sold,0,1e9)|0,lost:N((b.st||{}).lost,0,1e9)|0},at:N(b.at,0,Date.now()+6e4,Date.now())};
+    if(ty==='saas'){r.app=C.pick(b.app,HAPP.map(a=>a.id),'habit');r.price=N(b.price,3,99,12);r.mkt=N(b.mkt,0,3)|0;r.users=N(b.users,0,1e7);r.out=N(b.out,0,Date.now()+6e5)}
+    else{r.prod=C.pick(b.prod,cat.map(p=>p.id),cat[0].id);const P=cat.find(p=>p.id===r.prod);r.price=N(b.price,P.c*1.05,P.s*3,P.s);r.ads=N(b.ads,0,3)|0}
+    if(ty==='drop'){r.rep=N(b.rep,0,100,50);const P=cat.find(p=>p.id===r.prod);r.q=(Array.isArray(b.q)?b.q:[]).slice(0,H_QMAX).map(q=>({t:N(q&&q.t,0,Date.now()+6e4,Date.now()),p:N(q&&q.p,P.c*1.05,P.s*3,P.s),c:P.c}))}
+    if(ty==='brand'){r.stock=N(b.stock,0,1e6)|0;r.aw=N(b.aw,1,2.5,1)}
+    return r});
+  return o}
+const hCap=b=>2000+(b.u.wh?3000:0);
+/* expected orders (or sign-ups) per minute, split into organic and paid */
+function hRates(b,now){const H=S.biz,tr=H.tr&&H.tr.until>now;
+  if(b.type==='saas'){const pf=12/b.price,spend=HMKT[b.mkt].m,cac=4+b.users*.003,out=b.out>now;
+    const sign=(b.bal>0||!spend?spend:0)/cac*Math.pow(pf,.8)*(b.u.integ?1.25:1)+b.users*.0015*Math.pow(pf,.5);
+    const churn=b.users*.0035*(b.u.onb?.65:1)*Math.pow(b.price/12,.7)*(out?4:1);
+    return{sign,churn,rev:out?0:b.users*b.price/60,srv:b.users*.004,spend,out}}
+  const P=hProd(b),pf=Math.min(2.2,Math.pow(P.s/b.price,2.2)),tm=tr&&H.tr.p===P.id?2.5:1;
+  if(b.type==='drop'){const rf=.4+b.rep/83,up=(b.u.theme?1.15:1)*(b.u.email?1.2:1),spend=HADS[b.ads].m;
+    return{org:P.r*pf*rf*up*tm,ad:spend/(.3*P.s)*Math.min(pf,1.5)*Math.sqrt(rf)*HADE[b.ads]*tm,spend,margin:b.price-P.c-hFee(b.price),wage:b.u.va?.4:0,trend:tm>1}}
+  const spend=HADS[b.ads].m;return{org:P.r*pf*b.aw*(b.u.retail?1.3:1)*tm,ad:spend/(.25*P.s)*Math.min(pf,1.5)*HADE[b.ads]*tm,spend,margin:b.price-P.c-hFee(b.price)-1.2,cash:b.price-hFee(b.price)-1.2,trend:tm>1}}
+function hEarn(e){const H=S.biz;H.earned+=e;if(H.today.d!==hDay())H.today={d:hDay(),e:0};H.today.e+=e}
+function hFulfil(b,o,auto){const m=o.p-o.c-hFee(o.p);b.bal+=m;b.st.rev+=o.p;b.st.prof+=m;b.st.sold++;hEarn(m);S.biz.ship++;
+  b.rep=Math.min(100,b.rep+(b.u.reviews?.7:.35)*(auto?.8:1));hXP(auto?1:2,true)}
+/* one engine step of dt seconds. off=true while catching up after time away */
+function hStep(dt,now,off,sum){const H=S.biz;
+  H.en=Math.min(hEnMax(hLvl(H.xp)),H.en+dt/H_ENREG);
+  H.gig.forEach(g=>{g.left=Math.max(0,g.left-dt)});
+  if(H.tr&&H.tr.until<=now)H.tr=null;
+  if(!H.tr&&H.list.some(b=>b.type!=='saas')&&Math.random()<dt/600){const pool=[...HP,...HBP].filter(p=>p.l<=hLvl(H.xp));const p=pool[Math.random()*pool.length|0];H.tr={p:p.id,until:now+300e3};if(!off)toast(`${p.n} is trending. 2.5× demand for 5 minutes`)}
+  for(const b of H.list){const R=hRates(b,now);
+    if(b.type==='drop'){
+      const pay=Math.min(b.bal,R.spend*dt/60);const adOn=R.spend>0&&b.bal>=R.spend*dt/60;if(adOn){b.bal-=pay;b.st.prof-=pay;hEarn(-pay)}
+      const n=hDraw((R.org+(adOn?R.ad:0))*dt/60);for(let i=0;i<n;i++){if(b.q.length>=H_QMAX){b.st.lost++;sum.lost++;continue}b.q.push({t:now-Math.random()*dt*1000,p:b.price,c:hProd(b).c});sum.orders++}
+      if(b.u.va){const w=Math.min(b.bal,R.wage*dt/60);b.bal-=w;b.st.prof-=w;hEarn(-w);while(b.q.length){const o=b.q.shift();hFulfil(b,o,true);sum.shipped++}}
+      const keep=[];for(const o of b.q){if(now-o.t>H_EXP*1000){b.st.lost++;sum.lost++;const hit=off?Math.min(1,Math.max(0,12-(sum.rep[b.id]||0))):3;sum.rep[b.id]=(sum.rep[b.id]||0)+hit;b.rep=Math.max(0,b.rep-hit)}else keep.push(o)}b.q=keep}
+    else if(b.type==='brand'){
+      const adOn=R.spend>0&&b.bal>=R.spend*dt/60;if(adOn){const pay=R.spend*dt/60;b.bal-=pay;b.st.prof-=pay;hEarn(-pay);b.aw=Math.min(2.5,b.aw+pay*.0006*(b.u.infl?2:1)*(2.5-b.aw)/1.5)}
+      b.aw=Math.max(1,b.aw-.0015*(b.aw-1)*dt/60);
+      let n=Math.min(b.stock,hDraw((R.org+(adOn?R.ad:0))*dt/60));if(n>0){const m=n*R.margin;b.stock-=n;b.bal+=n*R.cash;b.st.rev+=n*b.price;b.st.prof+=m;b.st.sold+=n;hEarn(m);sum.sold+=n;hXP(n*.6,true)}
+      if(!b.stock&&R.org>0)sum.out=true}
+    else{const k=dt/60;
+      const pay=Math.min(b.bal,R.spend*k);if(R.spend>0){b.bal-=pay;b.st.prof-=pay;hEarn(-pay)}
+      const srv=Math.min(b.bal+R.rev*k,R.srv*k);const inc=R.rev*k-srv;b.bal=Math.max(0,b.bal+inc);b.st.rev+=R.rev*k;b.st.prof+=inc;hEarn(inc);
+      b.users=Math.max(0,b.users+(R.sign-R.churn)*k);sum.users+=(R.sign-R.churn)*k;
+      if(R.out&&b.u.team&&now-(b.out-15*60e3)>3*60e3)b.out=0;
+      if(!R.out&&b.users>30&&Math.random()<k/40){b.out=now+15*60e3;sum.outage=true;if(!off)toast(`${b.name}: servers are down. Fix them in the app`)}}}
+  hAch(off)}
+function hXP(x,quiet){const H=S.biz,l0=hLvl(H.xp);H.xp+=x;const l1=hLvl(H.xp);if(l1>l0){H.en=Math.max(H.en,hEnMax(l1));const un=hUnlocks(l1);logEv('Hustle level '+l1);hCelebrate(`Level ${l1} · ${hTitle(l1)}${un?'. Unlocked: '+un:''}`)}}
+function hUnlocks(l){const u=[...HG.filter(g=>g.l===l).map(g=>g.n),...Object.values(HTYPE).filter(t=>t.l===l).map(t=>t.n),...HP.filter(p=>p.l===l).map(p=>p.n)];return u.slice(0,3).join(', ')}
+function hAch(off){const H=S.biz;for(const a of HACH){if(!H.ach.includes(a.id)&&a.t(H)){H.ach.push(a.id);logEv('Achievement: '+a.n);if(a.x)hXP(a.x,true);if(!off)hCelebrate(`Achievement: ${a.n}`)}}}
+const HX={off:false,last:0,dirty:0,sig:'',sheet:null,celebrate:[]};
+function hCelebrate(t){if(HX.off){HX.celebrate.push(t);return}toast(t);const x=$('#v-hustle .hx-xp');if(x){x.classList.remove('pop');void x.offsetWidth;x.classList.add('pop')}}
+/* catch up on time away: same rules, 10 s steps, capped */
+function hCatchUp(){if(!S||!S.biz)return null;const now=Date.now(),H=S.biz;let el=Math.min(H_OFFMAX,(now-H.t)/1000);H.t=now;if(!(el>15))return null;
+  const sum={orders:0,shipped:0,lost:0,sold:0,users:0,outage:false,out:false,e0:H.earned,l0:hLvl(H.xp),secs:el,rep:{}};HX.off=true;HX.celebrate=[];
+  try{let t=now-el*1000;while(el>0){const d=Math.min(10,el);t+=d*1000;hStep(d,t,true,sum);el-=d}}finally{HX.off=false}
+  sum.earned=H.earned-sum.e0;sum.l1=hLvl(H.xp);return sum}
+function hDaily(){const H=S.biz,d=hDay();if(H.streak.d===d)return;const y=new Date(Date.now()-864e5),yd=y.getFullYear()+'-'+(y.getMonth()+1)+'-'+y.getDate();
+  H.streak={d,n:H.streak.d===yd?H.streak.n+1:1};H.en=hEnMax(hLvl(H.xp));const x=Math.min(50,5*H.streak.n);hXP(x,true);return{n:H.streak.n,x}}
+function hTick(){if(!S||!K||!S.biz)return;const now=Date.now(),H=S.biz,dt=(now-H.t)/1000;if(dt<=0){H.t=now;return}
+  const l0=hLvl(H.xp);if(dt>15){hCatchUp();HX.celebrate.splice(0).forEach((c,i)=>setTimeout(()=>toast(c),2600*i));HX.dirty+=9}
+  else{H.t=now;const sum={orders:0,shipped:0,lost:0,sold:0,users:0,rep:{}};hStep(dt,now,false,sum);if(sum.orders||sum.shipped||sum.lost||sum.sold)HX.dirty++}
+  if(hLvl(H.xp)!==l0)HX.dirty+=9;
+  if(now-HX.last>10000||HX.dirty>3){HX.last=now;HX.dirty=0;save()}
+  hBadge();if(cur==='hustle')hLive();if(HX.sheet)hSheetLive()}
+setInterval(hTick,1000);
+function hBadge(){const b=$('nav.tabs [data-v="hustle"] .nb');if(!b||!S||!S.biz)return;const n=S.biz.list.reduce((t,x)=>t+(x.q?x.q.length:0),0)+S.biz.gig.filter(g=>!g.left).length+S.biz.list.filter(x=>x.out>Date.now()).length;b.hidden=!n}
+
+/* ---------- money in and out ---------- */
+function hCredit(e,m,c){const B=base(),v=r2(conv(e,'EUR',B));S.fiat[B]=r2((S.fiat[B]||0)+v);S.tx.push({id:uid(),m:m.slice(0,60),c,a:r2(e),oa:v,ocur:B,t:Date.now()})}
+function hPay(e,m,c){const B=base(),v=r2(conv(e,'EUR',B));if((S.fiat[B]||0)+1e-9<v){toast(`You need ${money(e)} in ${B}. You have ${fmtCur(S.fiat[B]||0,B)}`);return false}
+  S.fiat[B]=r2(S.fiat[B]-v);S.tx.push({id:uid(),m:m.slice(0,60),c,a:-r2(e),oa:-v,ocur:B,t:Date.now()});return true}
+const hWallet=()=>conv(S.fiat[base()]||0,base(),'EUR');
+
+/* ---------- screens ---------- */
+const hBar=(p,cls='')=>`<span class="hx-bar ${cls}"><i style="width:${Math.max(0,Math.min(100,p*100)).toFixed(1)}%"></i></span>`;
+const hSecs=s=>{s=Math.ceil(s);if(s<60)return s+' s';const m=Math.floor(s/60),r=s%60;return r?`${m} min ${r} s`:`${m} min`};
+const hShort=e=>{const B=base(),v=conv(e,'EUR',B);if(Math.abs(v)<1000)return fmtCur(v,B);if(Math.abs(v)<10000)return fmtCur(Math.round(v),B).replace(/[.,]00(?=\D*$)/,'');try{return new Intl.NumberFormat('en',{style:'currency',currency:B,notation:'compact',maximumFractionDigits:1}).format(v)}catch(x){return fmtCur(v,B)}};
+const hPerMin=b=>{const now=Date.now(),R=hRates(b,now);if(b.type==='saas')return R.rev-R.srv-R.spend;if(b.type==='brand')return (b.stock?(R.org+R.ad)*R.margin:0)-R.spend;return (R.org+R.ad)*R.margin-R.spend-R.wage};
+function hSig(){const H=S.biz,l=hLvl(H.xp),now=Date.now();return [l,H.gig.map(g=>g.id+(g.left?1:0)).join(),H.list.map(b=>b.id+(b.q?b.q.length>0:'')+(b.out>now)+(b.type==='brand'?b.stock>0:'')).join(),H.ach.length,!!(H.tr&&H.tr.until>now)].join('|')}
+const hGigState=(G,H,L)=>{const busy=H.gig.length>=(L>=5?2:1),noE=H.en<G.e;return{dis:busy||noE,txt:busy?'Busy':noE?'No energy':'Start'}};
+function hustleView(){const H=S.biz,I=hLvlInfo(H.xp),L=I.l,em=hEnMax(L),now=Date.now();HX.sig=hSig();
+  if(H.today.d!==hDay())H.today={d:hDay(),e:0};
+  const gigRun=H.gig.map((g,i)=>{const G=HG.find(x=>x.id===g.id),done=!g.left;return `<div class="hx-run${done?' done':''}"><div class="hx-rt"><b>${esc(G.n)}</b><span data-h="gl${i}">${done?'Done':hSecs(g.left)}</span></div>${hBar(1-g.left/G.s).replace('class="hx-bar ','data-h="gb'+i+'" class="hx-bar ')}
+    ${done?`<button class="btn" data-a="hcollect" data-i="${i}">${ic('check')}Collect ${money(g.pay)}</button>`:`<button class="btn ghost hx-tap" data-a="htap" data-i="${i}">${ic('flame')}Hustle <small>tap to work faster</small></button>`}</div>`}).join('');
+  const gigs=HG.map(G=>{const lock=G.l>L,gs=hGigState(G,H,L);return `<li class="${lock?'lock':''}"><span class="grow"><b>${esc(G.n)}</b><small>${lock?`Unlocks at level ${G.l}`:`${money(G.p[0])}–${money(G.p[1])} · ${hSecs(G.s)} · ${G.e} energy · ${G.x} XP`}</small></span>${lock?`<span class="pill">${ic('lock')}L${G.l}</span>`:`<button class="btn sm" data-a="hgig" data-id="${G.id}" ${gs.dis?'disabled':''} aria-label="Start ${esc(G.n)}">${gs.txt}</button>`}</li>`}).join('');
+  const biz=H.list.map(b=>{const R=hRates(b,now),pm=hPerMin(b);const warn=b.type==='drop'&&b.q.length?`<span class="hx-alert" data-h="bq${b.id}">${b.q.length} to ship</span>`:b.type==='saas'&&R.out?'<span class="hx-alert">Servers down</span>':b.type==='brand'&&!b.stock?'<span class="hx-alert">Out of stock</span>':'';
+    return `<button class="hx-biz" data-a="hbiz" data-id="${b.id}"><span class="av">${ic(b.type==='drop'?'cards':b.type==='brand'?'star':'term')}</span><span class="grow"><b>${esc(b.name)}</b><small>${HTYPE[b.type].n}${b.type==='saas'?` · <span data-h="bu${b.id}">${Math.floor(b.users).toLocaleString('en')}</span> users`:` · ${esc(hProd(b).n)}`}</small><small class="hx-num">Balance <span data-h="bb${b.id}">${money(b.bal)}</span> · <span data-h="bp${b.id}">${pm>=0?'+':'−'}${money(Math.abs(pm))}</span>/min</small></span>${warn}${ic('chev')}</button>`}).join('');
+  const opens=Object.entries(HTYPE).map(([k,T])=>{const n=H.list.filter(b=>b.type===k).length,max=T.max(L);if(L>=T.l&&n>=max)return '';const lock=L<T.l;return `<button class="hx-open${lock?' lock':''}" data-a="hopen" data-t="${k}" ${lock?'disabled':''}><span class="av">${ic(lock?'lock':'plus')}</span><span class="grow"><b>${n?'Another '+T.n.toLowerCase():T.n}</b><small>${lock?`Unlocks at level ${T.l}`:esc(T.d)}</small></span><span class="pill">${money(T.cost)}</span></button>`}).join('');
+  const tot=H.list.reduce((t,b)=>t+b.bal,0);
+  return `<header class="top"><div><p class="sub" data-h="lvl">Level ${L} · ${hTitle(L)}</p><h1>Hustle</h1></div><span class="hx-en" title="Energy. Refills one point a minute"><span>${ic('flame')}</span><b data-h="en">${Math.floor(H.en)}/${em}</b><small data-h="ent">${H.en>=em?'Full':'+1 in '+Math.ceil((1-H.en%1)*H_ENREG)+' s'}</small></span></header>
+  <div class="hx-xp" role="progressbar" aria-label="Level progress" aria-valuemin="0" aria-valuemax="${I.need}" aria-valuenow="${Math.floor(I.have)}">${hBar(I.have/I.need).replace('class="hx-bar ','data-h="xpb" class="hx-bar ')}<small data-h="xpt">${Math.floor(I.have)} / ${I.need} XP to level ${L+1}</small></div>
+  <div class="hx-stats"><div><span>Wallet</span><b data-h="wal">${hShort(hWallet())}</b></div><div><span>Earned today</span><b data-h="tod">${hShort(H.today.e)}</b></div><div><span>In businesses</span><b data-h="tot">${hShort(tot)}</b></div></div>
+  ${H.tr&&H.tr.until>now?`<div class="hx-trend">${ic('flame')}<span class="grow"><b>${esc([...HP,...HBP].find(p=>p.id===H.tr.p).n)}</b> is trending: 2.5× demand</span><span data-h="trt">${hSecs((H.tr.until-now)/1000)}</span></div>`:''}
+  <div class="cols hx-cols"><div><h2>Gigs</h2>${gigRun}<ul class="hx-gigs">${gigs}</ul>${L<5?'<p class="note">At level 5 you can work two gigs at once.</p>':''}</div>
+  <div><h2>Businesses</h2>${biz||'<p class="note" style="margin-top:0">No businesses yet. Earn with gigs, then open your first store at level 2.</p>'}${opens}
+  <details class="hx-ach"><summary>Achievements <span>${H.ach.length}/${HACH.length}</span></summary><ul>${HACH.map(a=>`<li class="${H.ach.includes(a.id)?'got':''}">${ic(H.ach.includes(a.id)?'check':'star')}<span class="grow"><b>${esc(a.n)}</b><small>${esc(a.d)}${a.x?` · ${a.x} XP`:''}</small></span></li>`).join('')}</ul></details>
+  <p class="note">Hustle is a game. All money in Nocta is sample money.${H.streak.n>1?` Daily streak: ${H.streak.n} days.`:''}</p></div></div>`}
+const hSet=(r,k,v)=>{const e=r.querySelector(`[data-h="${k}"]`);if(e&&e.textContent!==v)e.textContent=v};
+const hBarSet=(r,k,p)=>{const e=r.querySelector(`[data-h="${k}"] i`);if(e)e.style.width=Math.max(0,Math.min(100,p*100)).toFixed(1)+'%'};
+function hLive(){const el=$('#v-hustle');if(!el||!el.classList.contains('on'))return;const ae=document.activeElement;
+  if(hSig()!==HX.sig&&!(ae&&el.contains(ae)&&ae.tagName==='INPUT')&&Date.now()-lastActive>900){const y=el.scrollTop;render();el.scrollTop=y;return}
+  const H=S.biz,I=hLvlInfo(H.xp),em=hEnMax(I.l),now=Date.now();
+  hSet(el,'en',`${Math.floor(H.en)}/${em}`);hSet(el,'ent',H.en>=em?'Full':'+1 in '+Math.ceil((1-H.en%1)*H_ENREG)+' s');hBarSet(el,'xpb',I.have/I.need);hSet(el,'xpt',`${Math.floor(I.have)} / ${I.need} XP to level ${I.l+1}`);
+  hSet(el,'wal',hShort(hWallet()));hSet(el,'tod',hShort(H.today.e));hSet(el,'tot',hShort(H.list.reduce((t,b)=>t+b.bal,0)));
+  if(H.tr)hSet(el,'trt',hSecs(Math.max(0,(H.tr.until-now)/1000)));
+  $$('[data-a="hgig"]',el).forEach(x=>{const G=HG.find(g=>g.id===x.dataset.id);if(!G)return;const gs=hGigState(G,H,I.l);x.disabled=gs.dis;if(x.textContent!==gs.txt)x.textContent=gs.txt});
+  H.gig.forEach((g,i)=>{const G=HG.find(x=>x.id===g.id);hSet(el,'gl'+i,g.left?hSecs(g.left):'Done');hBarSet(el,'gb'+i,1-g.left/G.s)});
+  H.list.forEach(b=>{const pm=hPerMin(b);hSet(el,'bb'+b.id,money(b.bal));hSet(el,'bp'+b.id,`${pm>=0?'+':'−'}${money(Math.abs(pm))}`);if(b.q)hSet(el,'bq'+b.id,`${b.q.length} to ship`);if(b.type==='saas')hSet(el,'bu'+b.id,Math.floor(b.users).toLocaleString('en'))})}
+
+/* business sheet */
+const hFind=id=>S.biz.list.find(b=>b.id===id);
+function hBizSheet(id,keep){const b=hFind(id);if(!b)return;const scroll=keep?$('#sh-body').scrollTop:0;
+  openSheet(b.name,hBizHTML(b),el=>{HX.sheet=b.id;hBizMount(el,b);return()=>{if(HX.sheet===b.id)HX.sheet=null}});if(keep)$('#sh-body').scrollTop=scroll}
+function hBizHTML(b){const now=Date.now(),R=hRates(b,now),L=hLvl(S.biz.xp);
+  const money2=x=>money(x);
+  const top=`<div class="hx-bh"><div><span>Balance</span><b data-h="sbal">${hShort(b.bal)}</b></div><div><span>Profit / min</span><b data-h="spm">${money2(hPerMin(b))}</b></div><div><span>${b.type==='saas'?'Users':b.type==='brand'?'In stock':'Reputation'}</span><b data-h="s3">${b.type==='saas'?Math.floor(b.users).toLocaleString('en'):b.type==='brand'?b.stock.toLocaleString('en'):Math.round(b.rep)+'/100'}</b></div></div>
+   <div class="hx-funds"><button class="btn" data-a="hwd" data-id="${b.id}" ${b.bal<.01?'disabled':''}>${ic('req')}Withdraw</button><button class="btn ghost" data-a="hadd" data-id="${b.id}">${ic('plus')}Add funds</button></div>`;
+  let mid='';
+  if(b.type==='drop'){mid=`<div class="h2row"><h2>Orders to ship</h2><span class="pill" data-h="sq">${b.q.length}</span></div>
+   ${b.u.va?'<p class="note" style="margin-top:0">Your virtual assistant ships every order as it comes in.</p>':`<button class="btn hx-ship" data-a="hship" data-id="${b.id}" ${b.q.length?'':'disabled'}>${ic('send')}<span data-h="sqb">${b.q.length?`Ship ${b.q.length} order${b.q.length>1?'s':''}`:'No orders waiting'}</span></button><ul class="hx-q" data-h="ql">${hQueue(b)}</ul><p class="note">Orders not shipped within 3 minutes are refunded and cost you reputation.</p>`}`}
+  if(b.type==='brand'){const cap=hCap(b);mid=`<h2>Stock</h2><div class="group"><div class="kv"><span>Warehouse</span><b><span data-h="stk">${b.stock.toLocaleString('en')}</span> / ${cap.toLocaleString('en')}</b></div><div class="kv"><span>Brand awareness</span><b data-h="aw">${b.aw.toFixed(2)}×</b></div></div>
+   <div class="hx-buy">${[[100,1],[500,.8],[2000,.65]].map(([q,f])=>{const c=q*hProd(b).c*f;return `<button class="opt" data-a="hstock" data-id="${b.id}" data-q="${q}"><b>${q.toLocaleString('en')} units</b><small>${money(c)}${f<1?` · ${Math.round((1-f)*100)}% off`:''}</small></button>`}).join('')}</div><p class="note">Paid from the business balance. A warehouse ships every order for ${money(1.2)} each.</p>`}
+  if(b.type==='saas'){mid=`${R.out?`<button class="banner hx-down" data-a="hfix" data-id="${b.id}">${ic('flame')}<span class="grow">Servers are down. Users can’t pay and more of them cancel. Fix now for ${money(H_FIX)}</span>${ic('chev')}</button>`:''}<h2>Growth</h2><div class="group"><div class="kv"><span>Monthly revenue</span><b data-h="mrr">${money(b.users*b.price)}</b></div><div class="kv"><span>New users / min</span><b data-h="sg">${R.sign.toFixed(2)}</b></div><div class="kv"><span>Cancellations / min</span><b data-h="ch">${R.churn.toFixed(2)}</b></div><div class="kv"><span>Server costs / min</span><b data-h="sv">${money(R.srv)}</b></div></div><p class="note">One hour in the game is one billing month.</p>`}
+  const prodRow=b.type==='saas'?'':`<h2>Product</h2><${b.type==='drop'?'button':'div'} class="item hx-prod" ${b.type==='drop'?`data-a="hprodpick" data-id="${b.id}"`:''}><span class="grow">${esc(hProd(b).n)}<br><small class="sub">Costs ${money(hProd(b).c)} · usually sells for ${money(hProd(b).s)}${R.trend?' · trending now':''}</small></span>${b.type==='drop'?`<span class="val">Change · ${money(40)}</span>`:''}${b.type==='drop'?ic('chev')+'</button>':'</div>'}`;
+  const lo=b.type==='saas'?3:hProd(b).c*1.05,hi=b.type==='saas'?99:hProd(b).s*3;
+  const price=`<h2>${b.type==='saas'?'Price per month':'Price'}</h2><div class="hx-price"><button class="icon-btn" data-a="hprice" data-id="${b.id}" data-d="-1" aria-label="Lower price">−</button><label class="field"><span class="sr">Price</span><input type="number" inputmode="decimal" id="hpi" min="${lo.toFixed(2)}" max="${hi.toFixed(2)}" step="0.5" value="${conv(b.price,'EUR',base()).toFixed(2)}"></label><button class="icon-btn" data-a="hprice" data-id="${b.id}" data-d="1" aria-label="Raise price">+</button></div>
+   <p class="note" data-h="pn">${hPriceNote(b)}</p>`;
+  const adList=b.type==='saas'?HMKT:HADS,adK=b.type==='saas'?'mkt':'ads';
+  const ads=`<h2>${b.type==='saas'?'Marketing':'Ads'}</h2><div class="seg hx-seg" role="group" aria-label="${b.type==='saas'?'Marketing':'Ad'} budget">${adList.map((a,i)=>`<button data-a="hads" data-id="${b.id}" data-i="${i}" aria-pressed="${b[adK]===i}">${a.n}<small>${a.m?money(a.m)+'/min':'Free'}</small></button>`).join('')}</div><p class="note">${b.type==='saas'?'Paid from the business balance. Each new user costs more as you grow.':'Paid from the business balance. Ads pause when it runs out.'}</p>`;
+  const up=`<h2>Upgrades</h2><div class="group">${HUPG[b.type].map(g=>`<div class="item"><span class="grow">${esc(g.n)}<br><small class="sub">${esc(g.d)}</small></span>${b.u[g.id]?`<span class="pill ok">${ic('check')}Owned</span>`:L<g.l?`<span class="pill">${ic('lock')}L${g.l}</span>`:`<button class="btn sm" data-a="hupg" data-id="${b.id}" data-u="${g.id}">${money(g.c)}</button>`}</div>`).join('')}</div><p class="note">Upgrades are paid from your wallet.</p>`;
+  const st=`<h2>All time</h2><div class="group"><div class="kv"><span>Sales</span><b>${money(b.st.rev)}</b></div><div class="kv"><span>Profit</span><b>${money(b.st.prof)}</b></div><div class="kv"><span>${b.type==='saas'?'Opened':'Orders'}</span><b>${b.type==='saas'?new Date(b.at).toLocaleDateString('en-GB'):b.st.sold.toLocaleString('en')}</b></div>${b.type==='drop'?`<div class="kv"><span>Refunded, not shipped in time</span><b>${b.st.lost.toLocaleString('en')}</b></div>`:''}</div>
+   <button class="item danger hx-close" data-a="hsell" data-id="${b.id}"><span class="grow">Close ${esc(HTYPE[b.type].n.toLowerCase())}</span>${ic('chev')}</button>`;
+  return top+mid+prodRow+price+ads+up+st}
+function hPriceNote(b){const R=hRates(b,Date.now());if(b.type==='saas')return `${money(b.price)} a month. Higher prices bring fewer sign-ups and more cancellations.`;
+  const per=R.org+R.ad;return `You make ${money(R.margin)} per order${R.margin<0?' (a loss)':''}. About ${per.toFixed(2)} orders a minute at this price.`}
+function hQueue(b){const now=Date.now();return b.q.slice(0,6).map(o=>{const left=Math.max(0,H_EXP-(now-o.t)/1000);return `<li><span class="grow">${money(o.p)} · ${esc(hProd(b).n)}</span>${hBar(left/H_EXP,left<45?'warn':'')}<small>${Math.ceil(left)} s</small></li>`}).join('')+(b.q.length>6?`<li class="more">and ${b.q.length-6} more</li>`:'')}
+function hSheetLive(){const b=hFind(HX.sheet),el=$('#sh-body');if(!b||!$('#sheet').classList.contains('on')){HX.sheet=null;return}if(el.querySelector('#hpi')===document.activeElement)return;
+  const R=hRates(b,Date.now()),sig=hSheetSig(b);if(el.dataset.sig!==sig){if(Date.now()-lastActive>900)hBizSheet(b.id,true);return}
+  hSet(el,'sbal',hShort(b.bal));hSet(el,'spm',money(hPerMin(b)));hSet(el,'s3',b.type==='saas'?Math.floor(b.users).toLocaleString('en'):b.type==='brand'?b.stock.toLocaleString('en'):Math.round(b.rep)+'/100');
+  if(b.type==='drop'){hSet(el,'sq',String(b.q.length));hSet(el,'sqb',b.q.length?`Ship ${b.q.length} order${b.q.length>1?'s':''}`:'No orders waiting');const ql=el.querySelector('[data-h="ql"]');if(ql)ql.innerHTML=hQueue(b);hSet(el,'pn',hPriceNote(b))}
+  if(b.type==='brand'){hSet(el,'stk',b.stock.toLocaleString('en'));hSet(el,'aw',b.aw.toFixed(2)+'×')}
+  if(b.type==='saas'){hSet(el,'mrr',money(b.users*b.price));hSet(el,'sg',R.sign.toFixed(2));hSet(el,'ch',R.churn.toFixed(2));hSet(el,'sv',money(R.srv))}}
+const hSheetSig=b=>[b.q?b.q.length>0:'',b.out>Date.now(),b.bal>=.01,b.type==='brand'?b.stock>0:''].join();
+function hBizMount(el,b){el.dataset.sig=hSheetSig(b);const i=$('#hpi',el);if(i){const set=()=>{const v=parseFloat(i.value);if(!isFinite(v))return;hSetPrice(b,conv(v,base(),'EUR'))};i.addEventListener('change',set);i.addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();set();i.blur()}})}}
+function hSetPrice(b,eur){const lo=b.type==='saas'?3:hProd(b).c*1.05,hi=b.type==='saas'?99:hProd(b).s*3;b.price=Math.round(Math.min(hi,Math.max(lo,eur))*100)/100;save();
+  const i=$('#hpi');if(i)i.value=conv(b.price,'EUR',base()).toFixed(2);hSet($('#sh-body'),'pn',hPriceNote(b));hSet($('#sh-body'),'spm',money(hPerMin(b)))}
+function hOpenSheet(type){const T=HTYPE[type],L=hLvl(S.biz.xp);if(!T||L<T.l)return;const n=S.biz.list.filter(b=>b.type===type).length;if(n>=T.max(L))return toast('No free slot for another one yet');
+  const cat=type==='drop'?HP:type==='brand'?HBP:HAPP;let pick=(cat.find(p=>!p.l||p.l<=L)||cat[0]).id;
+  openSheet(T.n,`<p class="note" style="margin-top:0">${esc(T.d)}</p><label class="field"><span>Name</span><input id="hon" type="text" maxlength="24" value="${esc(n?T.def+' '+(n+1):T.def)}" autocomplete="off"></label>
+   <span class="lbl">${type==='saas'?'What does the app do?':'What will you sell?'}</span><div class="group hx-pick">${cat.map(p=>{const lock=p.l&&p.l>L;return `<button class="item" data-a="hpick" data-id="${p.id}" ${lock?'disabled':''} aria-pressed="${p.id===pick}"><span class="grow">${esc(p.n)}${p.c?`<br><small class="sub">${lock?'Unlocks at level '+p.l:`Costs ${money(p.c)} · sells for about ${money(p.s)}`}</small>`:''}</span><span class="hx-radio"></span></button>`}).join('')}</div>
+   <button class="btn" id="hgo" style="margin-top:18px">Open for ${money(T.cost)}</button><p class="note">Paid from your wallet. You have ${money(hWallet())}.</p>`,el=>{
+   el.addEventListener('click',e=>{const t=e.target.closest('[data-a="hpick"]');if(!t)return;e.stopPropagation();pick=t.dataset.id;$$('[data-a="hpick"]',el).forEach(x=>x.setAttribute('aria-pressed',x.dataset.id===pick))},true);
+   $('#hgo',el).addEventListener('click',()=>{const nm=$('#hon',el).value.trim().slice(0,24)||T.def;if(S.biz.list.length>=6)return toast('You run as many businesses as you can');if(!hPay(T.cost,'Opened '+nm,'Business'))return;
+     const b={id:uid(),type,name:nm,bal:0,u:{},st:{rev:0,prof:0,sold:0,lost:0},at:Date.now()};
+     if(type==='saas'){Object.assign(b,{app:pick,price:12,mkt:1,users:0,out:0})}else{const P=cat.find(p=>p.id===pick);Object.assign(b,{prod:P.id,price:P.s,ads:0})}
+     if(type==='drop')Object.assign(b,{rep:50,q:[]});if(type==='brand')Object.assign(b,{stock:0,aw:1});
+     S.biz.list.push(b);logEv('Opened '+nm);hAch();save();closeSheet(true);render();hBizSheet(b.id);toast(type==='brand'?'Open! Buy stock to start selling':type==='saas'?'Launched! Add funds for marketing':'Open! Orders will start coming in')})})}
+function hProdSheet(id){const b=hFind(id);if(!b)return;const L=hLvl(S.biz.xp),cat=b.type==='drop'?HP:HBP;
+  if(b.type==='brand')return toast('A brand keeps its product line. Open another brand to sell something else');
+  openSheet('Change product',`<p class="note" style="margin-top:0">A new product page costs ${money(40)} from your wallet. Orders waiting to ship keep their old product.</p><div class="group">${cat.map(p=>{const lock=p.l>L;return `<button class="item" data-a="hprodset" data-id="${b.id}" data-p="${p.id}" ${lock||p.id===b.prod?'disabled':''}><span class="grow">${esc(p.n)}<br><small class="sub">${lock?'Unlocks at level '+p.l:`Costs ${money(p.c)} · sells for about ${money(p.s)}`}${S.biz.tr&&S.biz.tr.p===p.id&&S.biz.tr.until>Date.now()?' · trending now':''}</small></span>${p.id===b.prod?'<span class="pill ok">Selling</span>':lock?`<span class="pill">${ic('lock')}L${p.l}</span>`:ic('chev')}</button>`}).join('')}</div>`)}
+function hAmountSheet(id,mode){const b=hFind(id);if(!b)return;const max=mode==='wd'?b.bal:hWallet();const B=base();
+  openSheet(mode==='wd'?'Withdraw to wallet':'Add funds',`<p class="note" style="margin-top:0">${mode==='wd'?`${esc(b.name)} has ${money(b.bal)}.`:`Move money from your wallet into ${esc(b.name)} for ${b.type==='saas'?'marketing':b.type==='brand'?'stock and ads':'ads and wages'}. You have ${money(hWallet())}.`}</p>
+   <label class="field"><span>Amount (${B})</span><input id="hamt" type="number" inputmode="decimal" min="0.01" step="0.01" value="${conv(Math.floor(max*100)/100,'EUR',B).toFixed(2)}"></label>
+   <div class="chips" style="margin-top:10px">${[.25,.5,1].map(f=>`<button data-f="${f}">${f===1?'All':f*100+'%'}</button>`).join('')}</div>
+   <button class="btn" id="hamtgo" style="margin-top:16px">${mode==='wd'?'Withdraw':'Add funds'}</button>`,el=>{
+   $$('.chips button',el).forEach(x=>x.addEventListener('click',()=>{$('#hamt',el).value=conv(Math.floor(max*(+x.dataset.f)*100)/100,'EUR',B).toFixed(2)}));
+   $('#hamtgo',el).addEventListener('click',()=>{const v=parseFloat($('#hamt',el).value);if(!(v>0))return toast('Enter an amount');let e=conv(v,B,'EUR');
+     if(mode==='wd'){if(e>b.bal+.01)return toast('That’s more than the business has');if(e>=b.bal-.01)e=b.bal;b.bal=Math.max(0,b.bal-e);hCredit(e,'Payout · '+b.name,'Income');logEv(`Withdrew ${money(e)} from ${b.name}`);hXP(Math.min(50,e/25))}
+     else{if(!hPay(e,'Funds to '+b.name,'Business'))return;b.bal+=e;logEv(`Added ${money(e)} to ${b.name}`)}
+     save();toast(mode==='wd'?`${money(e)} is in your wallet`:`${money(e)} added`);hBizSheet(b.id)})})}
+
+/* actions */
+Object.assign(A,{
+ hgig:t=>{const H=S.biz,G=HG.find(g=>g.id===t.dataset.id),L=hLvl(H.xp);if(!G||G.l>L)return;if(H.gig.length>=(L>=5?2:1))return toast('Finish your current gig first');if(H.en<G.e)return toast('Not enough energy yet');
+   H.en-=G.e;H.gig.push({id:G.id,left:G.s,cut:0,pay:r2(G.p[0]+Math.random()*(G.p[1]-G.p[0]))});save();render()},
+ htap:t=>{const g=S.biz.gig[+t.dataset.i];if(!g||!g.left)return;const G=HG.find(x=>x.id===g.id),cut=Math.min(.6,G.s/2-g.cut,g.left);if(cut<=0){t.classList.add('max');return}
+   g.cut+=cut;g.left=Math.max(0,g.left-cut);t.classList.remove('bump');void t.offsetWidth;t.classList.add('bump');if(navigator.vibrate)try{navigator.vibrate(8)}catch(e){}hLive()},
+ hcollect:t=>{const H=S.biz,i=+t.dataset.i,g=H.gig[i];if(!g||g.left)return;const G=HG.find(x=>x.id===g.id);H.gig.splice(i,1);H.gigs++;hCredit(g.pay,'Gig · '+G.n,'Income');hEarn(g.pay);hXP(G.x);hAch();save();render();toast(`+${money(g.pay)} · +${G.x} XP`)},
+ hopen:t=>hOpenSheet(t.dataset.t),
+ hbiz:t=>hBizSheet(t.dataset.id),
+ hship:t=>{const b=hFind(t.dataset.id);if(!b||!b.q.length)return;const n=b.q.length;while(b.q.length)hFulfil(b,b.q.shift(),false);hAch();save();toast(`Shipped ${n} order${n>1?'s':''}`);hBizSheet(b.id,true)},
+ hwd:t=>hAmountSheet(t.dataset.id,'wd'),hadd:t=>hAmountSheet(t.dataset.id,'add'),
+ hads:t=>{const b=hFind(t.dataset.id);if(!b)return;b[b.type==='saas'?'mkt':'ads']=Math.max(0,Math.min(3,+t.dataset.i|0));save();hBizSheet(b.id,true)},
+ hprice:t=>{const b=hFind(t.dataset.id);if(!b)return;const step=b.type==='saas'?1:b.price<20?.5:1;hSetPrice(b,b.price+step*(+t.dataset.d))},
+ hupg:t=>{const b=hFind(t.dataset.id),g=b&&HUPG[b.type].find(x=>x.id===t.dataset.u);if(!g||b.u[g.id]||hLvl(S.biz.xp)<g.l)return;if(!hPay(g.c,g.n+' · '+b.name,'Business'))return;b.u[g.id]=true;logEv(`Bought ${g.n} for ${b.name}`);hAch();save();toast(g.n+' bought');hBizSheet(b.id,true)},
+ hstock:t=>{const b=hFind(t.dataset.id);if(!b)return;const q=+t.dataset.q,f={100:1,500:.8,2000:.65}[q];if(!f)return;const c=q*hProd(b).c*f;if(b.stock+q>hCap(b))return toast('Not enough room in the warehouse');
+   if(b.bal+1e-9<c)return toast(`${b.name} needs ${money(c)}. Add funds first`);b.bal-=c;b.stock+=q;save();toast(`${q.toLocaleString('en')} units on the way to the warehouse`);hBizSheet(b.id,true)},
+ hfix:t=>{const b=hFind(t.dataset.id);if(!b||!(b.out>Date.now()))return;if(!hPay(H_FIX,'Server fix · '+b.name,'Business'))return;b.out=0;save();toast('Servers are back up');hBizSheet(b.id,true)},
+ hprodpick:t=>hProdSheet(t.dataset.id),
+ hprodset:t=>{const b=hFind(t.dataset.id),P=HP.find(p=>p.id===t.dataset.p);if(!b||!P||P.l>hLvl(S.biz.xp)||P.id===b.prod)return;if(!hPay(40,'Product page · '+b.name,'Business'))return;b.prod=P.id;b.price=P.s;logEv(`${b.name} now sells ${P.n}`);save();toast('Now selling '+P.n);hBizSheet(b.id)},
+ hsell:t=>{const b=hFind(t.dataset.id);if(!b)return;const back=HTYPE[b.type].cost*.3+b.bal;
+   openSheet('Close '+b.name+'?',`<p class="note" style="margin-top:0">You get back ${money(back)}: its balance plus 30% of what it cost to open. ${b.q&&b.q.length?'Orders waiting to ship are refunded. ':''}This can’t be undone.</p><button class="btn bad" id="hsx" style="margin-top:12px">Close it</button><button class="btn ghost" style="margin-top:10px" data-a="hbiz" data-id="${b.id}">Keep it</button>`,el=>{
+     $('#hsx',el).addEventListener('click',()=>{S.biz.list=S.biz.list.filter(x=>x!==b);hCredit(back,'Closed '+b.name,'Income');logEv('Closed '+b.name);save();closeSheet();render();toast(`${b.name} closed. ${money(back)} is in your wallet`)})})}
+});
+R.hustle=hustleView;
+after.hustle=el=>{hBadge()};
+function hBoot(){if(!S.biz||typeof S.biz!=='object')S.biz=hNew();const away=hCatchUp(),day=hDaily();HX.sig='';hBadge();save();
+  const rows=[];let what='';if(away&&(Math.abs(away.earned)>=.01||away.lost||away.sold||away.shipped||away.orders)){
+    const mins=Math.round(away.secs/60),bits=[];if(away.shipped)bits.push(`${away.shipped} orders shipped`);if(away.orders-away.shipped>0)bits.push(`${away.orders-away.shipped} new orders`);if(away.sold)bits.push(`${away.sold} units sold`);if(away.lost)bits.push(`${away.lost} orders refunded`);if(Math.abs(away.users)>=1)bits.push(`${away.users>0?'+':'−'}${Math.abs(Math.round(away.users))} app users`);if(away.out)bits.push('a brand ran out of stock');if(away.outage)bits.push('an app had an outage');
+    rows.push(`<div class="kv"><span>Away for</span><b>${mins>=60?Math.floor(mins/60)+' h '+mins%60+' min':mins+' min'}${away.secs>=H_OFFMAX?' (max)':''}</b></div><div class="kv"><span>Businesses earned</span><b>${away.earned<0?'−':''}${money(Math.abs(away.earned))}</b></div>`);what=bits.join(' · ')}
+  if(day&&day.n>0)rows.push(`<div class="kv"><span>Daily streak</span><b>${day.n} day${day.n>1?'s':''} · +${day.x} XP · energy refilled</b></div>`);
+  HX.celebrate.splice(0).forEach((c,i)=>setTimeout(()=>toast(c),2600*(i+1)));
+  if(rows.length&&S.biz.list.length+S.biz.gigs>0)setTimeout(()=>{if(S&&!$('#sheet').classList.contains('on')&&$('#onb').hidden&&!$('#tour')&&$('#lock').classList.contains('off'))openSheet('While you were away',`<div class="group">${rows.join('')}</div>${what?`<p class="hx-what">${esc(what)}</p>`:''}<button class="btn" style="margin-top:16px" data-a="tab" data-v="hustle">Open Hustle</button>`)},700)}
+/* HUSTLE END */
+
+function boot(){migrate();hBoot();applySpace();lastActive=Date.now();loadRates();if(DESK&&S.settings.doh===false&&window.nocta.browserDoh)window.nocta.browserDoh(false);go(location.hash.slice(1)||(S.settings.space==='crypto'?'portfolio':'wallet'));if(DESK&&S.settings.tor&&!TOR.on&&!TOR.busy)torSet(true,true)}
 addEventListener('keydown',e=>{if((e.ctrlKey||e.metaKey)&&e.key.toLowerCase()==='l'&&K){e.preventDefault();if(cur==='browse'&&DESK&&$('#burl')&&$('#lock').classList.contains('off')){$('#burl').focus();$('#burl').select();return}
     if(cur==='console'&&$('#lock').classList.contains('off')&&!$('#sheet').classList.contains('on')){termIntro();termDraw();const i=$('#tin');if(i)i.focus({preventScroll:true});return}lockNow()}});
 if(!window.crypto?.subtle){showLock('unlock','Secure context needed','Open Nocta over HTTPS to use the encrypted vault.');$('#lk-pad').style.display='none'}
