@@ -597,6 +597,192 @@ nav.tabs .nb{position:absolute;top:7px;left:calc(50% + 7px);width:8px;height:8px
 .hx-prod{border:1px solid var(--line);border-radius:var(--r2);background:var(--s1);margin-top:12px}
 @media (max-width:380px){.hx-stats b,.hx-bh b{font-size:14px}.hx-stats div,.hx-bh div{padding:10px}.hx-q li{grid-template-columns:minmax(0,1fr) 50px 34px}}
 @media (min-width:900px){.hx-cols{margin-top:6px}.hx-cols h2{margin-top:28px}nav.tabs .nb{position:static;margin-left:auto;box-shadow:none}}
+/* ---------- Crowex Web ---------- */
+#v-browse.desk{padding:calc(var(--top) + 12px) 12px calc(var(--bot) + 74px);overflow:hidden}
+@media(min-width:900px){#v-browse.desk{padding:calc(var(--top) + 14px) 18px 16px}}
+.bsec.crx{color:var(--ink)}.bsec .i{width:16px;height:16px}
+.bsec.crx .i,.bb .i[aria-hidden]{fill:none}
+@media(max-width:420px){.bb.hide-s{display:none}.btool{gap:2px;padding:5px}.bb{width:36px}}
+.cxp{position:absolute;inset:0;overflow-y:auto;overflow-x:hidden;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;background:var(--cxbg,#0b0b0d)}
+.cxpage{min-height:100%;background:var(--cxbg);color:#eeece7;font-size:15px;--cxl:rgba(255,255,255,.08);--cxm:rgba(238,236,231,.62)}
+.cxpage a{color:inherit;text-decoration:none}
+.cxpage h1,.cxpage h2,.cxpage h3{font-family:var(--disp);letter-spacing:-.02em;margin:0}
+.cxpage h2{font-size:18px;margin:26px 0 10px}
+.cxnote{color:var(--cxm);font-size:13.5px;margin:12px 0 0;line-height:1.5}
+.cxnote a,.cxcrumb a{text-decoration:underline!important;text-underline-offset:3px;text-decoration-color:rgba(255,255,255,.25)!important}
+.up{color:#8fe3b0}.down{color:#ff8a76}.hot{color:#ffb38a}
+.cxhome{max-width:980px;margin:0 auto;padding:22px 18px 40px}
+.cxhero{display:grid;justify-items:center;gap:10px;padding:26px 0 14px;text-align:center}
+.cxbig{width:64px;height:64px;border-radius:20px;display:grid;place-items:center;background:linear-gradient(145deg,#1d1d22,#0c0c0e);border:1px solid var(--cxl);box-shadow:0 20px 40px -20px #000}
+.cxbig .crow{width:40px;height:40px;fill:#eeece7}.cxbig .crow .eye{fill:#0c0c0e}
+.cxbig.sm{width:34px;height:34px;border-radius:11px}.cxbig.sm .crow{width:22px;height:22px}
+.cxhero h1{font:600 clamp(34px,7vw,52px)/1 var(--disp);letter-spacing:-.04em}
+.cxsearch{display:flex;align-items:center;gap:10px;width:min(560px,100%);min-height:50px;padding:0 16px;border-radius:25px;background:#16161a;border:1px solid var(--cxl);margin-top:8px}
+.cxsearch:focus-within{border-color:rgba(255,255,255,.3)}
+.cxsearch input{flex:1;min-width:0;background:none;border:0;outline:0;color:#eeece7;font-size:16px}
+.cxsearch .i{color:var(--cxm);width:18px;height:18px;flex:none}
+.cxsearch.sm{min-height:42px;margin:0;flex:1}
+.cxbar{display:flex;gap:12px;align-items:center;margin-bottom:4px}
+.cxbrand{display:flex;align-items:center;gap:10px;min-width:0}.cxbrand b{font:600 17px var(--disp)}.cxbrand small{display:block;font-size:12px;color:var(--cxm);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.cxbrand>span:last-child{min-width:0}
+.cxtiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin-top:18px}
+.cxtile{display:grid;gap:4px;padding:14px;border-radius:16px;background:#131316;border:1px solid var(--cxl);transition:transform var(--fast) var(--ease),border-color var(--fast)}
+.cxtile:hover{border-color:rgba(255,255,255,.2)}.cxtile:active{transform:scale(.98)}
+.cxtile b{font-weight:600;margin-top:6px}.cxtile small{font-size:12px;color:var(--cxm);line-height:1.35}
+.cxl{width:36px;height:36px;border-radius:11px;display:grid;place-items:center;font:700 17px var(--disp);flex:none;color:#0b0b0d;background:var(--c,#eeece7)}
+.cxl.sm{width:20px;height:20px;border-radius:6px;font-size:11px;display:inline-grid;vertical-align:-4px;margin-right:6px}
+.cxl .crow{width:24px;height:24px;fill:#0b0b0d}.cxl .crow .eye{fill:#eeece7}.cxl.sm .crow{width:15px;height:15px}
+.cxl-crowex{--c:#eeece7}.cxl-wholesail{--c:#ff8a3d}.cxl-vaultique{--c:#d8b56a;font-family:var(--serif,Georgia);font-style:italic}.cxl-revvo{--c:#ff4d3d;color:#fff;font-style:italic}.cxl-keyhaus{--c:#6fb7ff}.cxl-jetsetr{--c:#9fd8d0}.cxl-atlas{--c:#a7e07b}.cxl-storefront{--c:#c9b8ff}.cxl-vault{--c:#2a2a30;color:#eeece7}
+.cxl-vault .i{width:18px;height:18px}
+.cxcols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+@media(max-width:720px){.cxcols{grid-template-columns:minmax(0,1fr);gap:0}}
+.cxlist{display:grid;gap:8px}
+.cxrow{display:flex;align-items:center;gap:12px;padding:10px 12px;border-radius:14px;background:#131316;border:1px solid var(--cxl);min-height:60px}
+a.cxrow:hover{border-color:rgba(255,255,255,.18)}
+.cxrow .grow{min-width:0;flex:1}.cxrow b{display:block;font-weight:500;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.cxrow small{display:block;font-size:12.5px;color:var(--cxm);margin-top:1px}
+.cxrow>.i{color:var(--cxm);flex:none}
+.cxrow .btn.sm{flex:none}
+.cxval{text-align:right;flex:none}.cxval b{font-weight:600}.cxval small{display:block;font-size:12px}
+.cxart{--h:210;display:grid;place-items:center;width:100%;aspect-ratio:1;border-radius:14px;color:hsl(var(--h) 70% 82%);background:radial-gradient(120% 100% at 30% 20%,hsl(var(--h) 45% 26%),hsl(var(--h) 40% 11%) 70%);border:1px solid hsl(var(--h) 40% 30% / .5)}
+.cxart svg{width:58%;height:58%}
+.cxart.sm{width:44px;height:44px;border-radius:12px;flex:none}.cxart.sm svg{width:66%;height:66%}
+.cxart.xl{border-radius:22px}
+.cxrow .cxart{width:44px;height:44px;border-radius:12px;flex:none}
+.cxhd{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 18px;border-bottom:1px solid var(--cxl);position:sticky;top:0;z-index:2;background:color-mix(in srgb,var(--cxbg) 88%,transparent);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px)}
+.cxpill{display:inline-flex;align-items:center;gap:6px;flex:none;font-size:12.5px;padding:7px 11px;border-radius:999px;border:1px solid var(--cxl);color:var(--cxm);white-space:nowrap}
+.cxpill .i{width:14px;height:14px}
+.cxbanner{margin:16px 18px 0;padding:18px;border-radius:18px;display:grid;gap:4px;background:linear-gradient(120deg,color-mix(in srgb,var(--cxc) 22%,transparent),transparent 70%),#121214;border:1px solid color-mix(in srgb,var(--cxc) 30%,transparent)}
+.cxbanner b{font:600 19px/1.25 var(--disp)}.cxbanner span{color:var(--cxm);font-size:14px}
+.cxchips{display:flex;gap:8px;overflow-x:auto;padding:14px 18px 2px;scrollbar-width:none}.cxchips::-webkit-scrollbar{display:none}
+.cxchips a{flex:none;padding:8px 14px;border-radius:999px;border:1px solid var(--cxl);font-size:13.5px;color:var(--cxm);min-height:36px;display:inline-flex;align-items:center}
+.cxchips a.on{background:var(--cxc);color:#0b0b0d;border-color:var(--cxc);font-weight:600}
+.cxgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(168px,1fr));gap:12px;padding:14px 18px}
+.cxcard{position:relative;display:grid;gap:4px;align-content:start;padding:10px;border-radius:18px;background:#141416;border:1px solid var(--cxl);transition:transform var(--fast) var(--ease),border-color var(--fast)}
+.cxcard:hover{border-color:color-mix(in srgb,var(--cxc) 45%,transparent)}.cxcard:active{transform:scale(.985)}
+.cxcard .cxart{margin-bottom:6px}
+.cxcard b{font-weight:600;font-size:14.5px;line-height:1.3}.cxcard small{font-size:12px;color:var(--cxm)}
+.cxcard.lock{opacity:.55}
+.cxbadge{position:absolute;top:16px;left:16px;font-size:11.5px;font-weight:600;padding:4px 8px;border-radius:8px;background:rgba(0,0,0,.6);color:#eeece7;-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+.cxbadge.hot{background:#ff8a3d;color:#160b03}.cxbadge.ok{background:#8fe3b0;color:#06140c}
+.cxdinfo>.cxbadge{position:static;display:inline-block;margin-top:8px}
+.cxprice{font:600 16px var(--disp);color:var(--cxc);margin-top:2px}.cxprice s{color:var(--cxm);font-weight:400;font-size:12.5px;margin-left:4px}
+.cxbrandname{font-size:11.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--cxm)!important}
+.cxchg{font-size:12px;font-weight:600}.cxchg.up{color:#8fe3b0}.cxchg.down{color:#ff8a76}
+.cxspark{width:100%;height:28px;margin-top:4px}.cxspark polyline{fill:none;stroke-width:2;vector-effect:non-scaling-stroke}
+.cxspark.up polyline{stroke:#8fe3b0}.cxspark.down polyline{stroke:#ff8a76}.cxspark.big{height:70px;margin-top:12px}
+.cxgrid.lux .cxcard{background:linear-gradient(180deg,#17150f,#101010)}
+.cxs-revvo .cxgrid.lux .cxcard{background:linear-gradient(180deg,#1a0f0d,#100c0c)}
+.cxs-keyhaus .cxgrid.lux .cxcard{background:linear-gradient(180deg,#0f1520,#0c0f14)}
+.cxs-jetsetr .cxgrid.lux .cxcard{background:linear-gradient(180deg,#0e1716,#0b0f0f)}
+.cxdetail{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:28px;padding:22px 18px;align-items:start}
+@media(max-width:760px){.cxdetail{grid-template-columns:minmax(0,1fr);gap:16px}.cxdart{max-width:360px;width:100%;justify-self:center}}
+.cxdinfo{display:grid;gap:8px;align-content:start}
+.cxdinfo h1{font-size:clamp(24px,4vw,34px);line-height:1.1}
+.cxdinfo .btn{margin-top:10px}
+.cxcrumb{font-size:12.5px;color:var(--cxm)}
+.cxdesc{color:var(--cxm);margin:0}
+.cxkv{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:8px}
+.cxkv div{padding:11px 12px;border-radius:13px;background:#141416;border:1px solid var(--cxl);min-width:0}
+.cxkv span{display:block;font-size:11.5px;color:var(--cxm)}.cxkv b{display:block;font-weight:600;font-size:14px;margin-top:2px}
+.cxkv.sm b{font-size:13.5px}
+.cxpricebig{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 10px;margin-top:6px}.cxpricebig b{font:600 30px var(--disp);color:var(--cxc)}.cxpricebig small{width:100%;font-size:12px;color:var(--cxm)}
+.cxowned{margin-top:14px;display:grid;gap:8px}.cxowned h3{font-size:15px}
+.cxtr{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px;padding:10px 12px;border-radius:12px;background:#141416;border:1px solid var(--cxl);font-size:13.5px}
+.cxtr>span{flex:1 1 120px}.cxtr .hx-bar{min-width:60px}
+.cxsec{padding:0 18px}
+.cxtable{display:grid;gap:6px}
+.cxtable .cxtr b{flex:0 0 110px}
+.cxft{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 18px;padding:22px 18px 30px;margin-top:20px;border-top:1px solid var(--cxl);font-size:12.5px;color:var(--cxm)}
+.cxnw{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-top:16px}
+.cxnw div{padding:14px;border-radius:16px;background:#141416;border:1px solid var(--cxl);min-width:0}.cxnw span{display:block;font-size:12px;color:var(--cxm)}.cxnw b{display:block;font:600 18px var(--disp);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.cxnw small{font-size:12px}
+.cxnw div:first-child{grid-column:1/-1;background:linear-gradient(120deg,rgba(201,184,255,.14),transparent 70%),#141416}.cxnw div:first-child b{font-size:clamp(26px,5vw,36px)}
+@media(max-width:560px){.cxnw{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.cxrent{display:flex;align-items:center;gap:12px;margin-top:10px;padding:14px;border-radius:16px;background:#141416;border:1px solid var(--cxl)}.cxrent b{display:block}.cxrent small{color:var(--cxm);font-size:12.5px}
+.cxcities{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:12px;padding:14px 18px}
+.cxcity{padding:16px;border-radius:18px;background:#121512;border:1px solid var(--cxl);display:grid;gap:8px;align-content:start}
+.cxcity h2{margin:0;font-size:19px}.cxcity p{margin:0;color:var(--cxm);font-size:13.5px}
+.cxdem{display:grid;gap:5px}.cxdem span{display:grid;grid-template-columns:62px minmax(0,1fr) 34px;gap:8px;align-items:center}.cxdem small{font-size:12px;color:var(--cxm)}.cxdem em{font-style:normal;font-size:12px;text-align:right}
+.cxdem .hx-bar i{background:linear-gradient(90deg,#7ec46a,#c6f2a8)}
+.cxbest{color:#c6f2a8!important;font-size:13px!important}
+.cxowner{display:flex;align-items:center;flex-wrap:wrap;gap:8px 10px;padding:10px 14px;background:#141418;border-bottom:1px solid var(--cxl);font-size:13.5px;position:sticky;top:0;z-index:3}
+.cxowner .grow{min-width:0}
+.cx404{display:grid;justify-items:center;text-align:center;gap:12px;padding-top:70px}.cx404 h1{font-size:clamp(22px,4vw,30px)}
+.cxrow2{display:flex;gap:10px;flex-wrap:wrap}.cxrow2 .field{flex:1 1 90px;margin:0}
+.cx404 .cxrow2 .btn{width:auto;padding:0 18px}
+.cxsheetart{display:flex;align-items:center;gap:12px;margin-bottom:12px}.cxsheetart .cxart{width:64px;height:64px;flex:none}.cxsheetart small{display:block;font-size:12px;color:var(--mute);letter-spacing:.1em;text-transform:uppercase}.cxsheetart b{font:600 18px var(--disp)}
+/* logos */
+.cxlogo{--lb:#e9c77b;--lf:#0d0d10;width:36px;height:36px;display:inline-grid;place-items:center;flex:none;background:var(--lb);color:var(--lf);font:700 14px/1 var(--disp);letter-spacing:-.02em;border-radius:50%}
+.cxlogo[data-shape=square]{border-radius:9px}.cxlogo[data-shape=hex]{border-radius:0;clip-path:polygon(25% 4%,75% 4%,100% 50%,75% 96%,25% 96%,0 50%)}.cxlogo[data-shape=diamond]{border-radius:6px;transform:rotate(45deg) scale(.82)}
+.cxlogo[data-shape=diamond]::first-line{}
+.cxlogo[data-shape=none]{background:transparent;border:1px dashed currentColor;color:inherit}
+/* store website */
+.ss{--sb:#0d0d10;--sf:#f1efe9;--sa:#e9c77b;background:var(--sb);color:var(--sf);font-family:var(--sff);min-height:100%}
+.ss h1,.ss h2{font-family:var(--sff);letter-spacing:-.02em;margin:0}
+.ssbar{background:var(--sa);color:var(--sb);text-align:center;font-size:13px;font-weight:600;padding:8px 12px}
+.ssnav{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:16px 22px;border-bottom:1px solid color-mix(in srgb,var(--sf) 12%,transparent)}
+.ssbrand{display:flex;align-items:center;gap:10px;min-width:0}.ssbrand b{font-size:18px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.sslinks{display:flex;gap:16px;font-size:14px;opacity:.85;flex-wrap:wrap;justify-content:flex-end}
+@media(max-width:520px){.sslinks span:not(.sscart){display:none}}
+.sshero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:24px;align-items:center;padding:42px 22px}
+.sshero h1{font-size:clamp(30px,5vw,52px);line-height:1.02}.sshero p{opacity:.75;font-size:16px;margin:12px 0 18px;max-width:46ch;line-height:1.5}
+.ssheroart{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.ssheroart .cxart:first-child{grid-row:span 2;aspect-ratio:auto;height:100%}
+.ssbtn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 20px;background:var(--sa);color:var(--sb);font-weight:700;border-radius:10px;cursor:pointer;font-size:15px}
+.ssbtn.sm{min-height:36px;font-size:13.5px;padding:0 14px;margin-top:6px}
+.sstrust{display:flex;flex-wrap:wrap;gap:8px 22px;justify-content:center;padding:12px 22px;font-size:13px;border-block:1px solid color-mix(in srgb,var(--sf) 12%,transparent);opacity:.9}
+.sstrust span::before{content:"✓ ";color:var(--sa);font-weight:700}
+.ssgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:16px;padding:26px 22px}
+.ssgrid article{display:grid;gap:6px;align-content:start}.ssgrid b{font-size:15.5px}.ssprice{font-weight:700;color:var(--sa)}
+.ss .cxstars i{background:var(--sa)}
+.ssrev,.ssabout,.ssfaq{padding:26px 22px;border-top:1px solid color-mix(in srgb,var(--sf) 12%,transparent)}
+.ssrev h2,.ssabout h2,.ssfaq h2{font-size:24px;margin-bottom:14px}
+.ssrev>div{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
+.ssrev blockquote{margin:0;padding:16px;border-radius:12px;background:color-mix(in srgb,var(--sf) 6%,transparent)}.ssrev p{margin:8px 0;line-height:1.45}.ssrev cite{font-style:normal;opacity:.7;font-size:13px}
+.ssabout p{max-width:60ch;line-height:1.6;opacity:.85;margin:0;white-space:pre-line}
+.ssfaq details{border-bottom:1px solid color-mix(in srgb,var(--sf) 12%,transparent);padding:12px 0}.ssfaq summary{cursor:pointer;font-weight:600}.ssfaq p{opacity:.8;margin:8px 0 0}
+.ssft{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 16px;padding:22px;font-size:12.5px;opacity:.65;border-top:1px solid color-mix(in srgb,var(--sf) 12%,transparent)}
+.st-bold h1{text-transform:uppercase;font-weight:800;letter-spacing:-.03em}.st-bold .ssbtn{border-radius:0;text-transform:uppercase;letter-spacing:.06em}.st-bold .sshero{background:color-mix(in srgb,var(--sa) 14%,var(--sb))}.st-bold .cxart{border-radius:0}
+.st-luxury .sshero{grid-template-columns:minmax(0,1fr);text-align:center;justify-items:center}.st-luxury .sshero p{margin-inline:auto}.st-luxury .ssheroart{width:min(380px,100%)}.st-luxury h1{font-weight:400;letter-spacing:.02em}.st-luxury .ssbtn{border-radius:0;background:transparent;color:var(--sf);border:1px solid var(--sa);letter-spacing:.18em;text-transform:uppercase;font-size:12.5px;font-weight:500}.st-luxury .ssnav{justify-content:center;flex-direction:column}.st-luxury .ssbrand b{letter-spacing:.3em;text-transform:uppercase;font-size:15px;font-weight:500}.st-luxury .cxart{border-radius:2px}
+.st-playful .ssbtn{border-radius:999px}.st-playful .cxart{border-radius:28px}.st-playful .ssheroart .cxart:nth-child(2){transform:rotate(-6deg)}.st-playful .ssheroart .cxart:nth-child(3){transform:rotate(5deg)}.st-playful h1{font-weight:700}.st-playful .ssrev blockquote{border-radius:22px}
+.st-minimal .sshero{padding:54px 22px}.st-minimal h1{font-weight:500}
+@media(max-width:620px){.sshero{grid-template-columns:minmax(0,1fr);padding:28px 18px}.ssheroart{max-width:320px}}
+.cxstars{display:inline-flex;gap:2px}.cxstars i{width:13px;height:13px;background:#e9c77b;opacity:.25;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 3.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8L3.5 9.7l5.9-.9z'/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 3.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8L3.5 9.7l5.9-.9z'/%3E%3C/svg%3E") center/contain no-repeat}
+.cxstars i.on{opacity:1}.cxstars i.half{opacity:.6}
+/* site builder */
+.cxbuild{display:grid;grid-template-columns:minmax(300px,.8fr) minmax(0,1.2fr);gap:18px;padding:16px 18px 30px;align-items:start}
+.cxctl{display:grid;gap:4px}.cxctl section{padding:14px;border-radius:16px;background:#131118;border:1px solid var(--cxl)}
+.cxctl h2{margin:0 0 10px;font-size:15px}
+.cxctl .field{margin-top:8px}.cxctl .field>span{font-size:12.5px;color:var(--cxm)}
+.cxctl input[type=color]{width:100%;height:44px;padding:4px;border-radius:12px;background:var(--s2);border:1px solid var(--line);cursor:pointer}
+.cxctl textarea{width:100%;background:var(--s2);border:1px solid var(--line);border-radius:var(--r1);padding:12px 14px;color:var(--ink);font:inherit;resize:vertical}
+.cxslug{display:flex;align-items:center;background:var(--s2);border:1px solid var(--line);border-radius:var(--r1);padding-right:12px}.cxslug input{border:0!important;background:none!important}.cxslug em{font-style:normal;color:var(--cxm)}
+.cxhint{display:block;font-size:12.5px;color:var(--cxm);margin-top:6px}.cxhint.ok{color:#8fe3b0}.cxhint.bad{color:#ff8a76}
+.cxopts{display:flex;flex-wrap:wrap;gap:6px}
+.cxopt{min-height:40px;padding:0 12px;border-radius:11px;background:var(--s2);border:1px solid var(--line);color:var(--cxm);font-size:13.5px;display:inline-flex;align-items:center;gap:6px}
+.cxopt[aria-pressed=true]{border-color:#c9b8ff;color:#eeece7;background:rgba(201,184,255,.12)}
+.cxopt .cxlogo{width:24px;height:24px;font-size:11px}
+.cxsw{width:40px;height:40px;border-radius:12px;border:1px solid var(--line);background:linear-gradient(135deg,var(--a) 0 55%,var(--b) 55% 100%);position:relative}
+.cxsw i{position:absolute;left:8px;top:8px;width:10px;height:10px;border-radius:50%;background:var(--c)}
+.cxsw[aria-pressed=true]{box-shadow:0 0 0 2px #0e0b16,0 0 0 4px #c9b8ff}
+.cxtog{min-height:48px;padding:6px 0;border-top:1px solid var(--cxl)}.cxtog:first-of-type{border-top:0}
+.cxprev{position:sticky;top:72px;display:grid;gap:12px}
+.cxscore{padding:14px;border-radius:16px;background:#131118;border:1px solid var(--cxl);display:grid;gap:8px}
+.cxsh{display:flex;align-items:center;gap:10px}.cxsh>b{font:700 34px var(--disp)}.cxsh span{font-size:13px;color:var(--cxm)}.cxsh small{display:block;font-size:12.5px}
+.cxscore ul{list-style:none;margin:4px 0 0;padding:0;display:grid;gap:4px;font-size:13px}
+.cxscore li{display:flex;gap:8px;align-items:center;color:var(--cxm)}.cxscore li .i{width:15px;height:15px;flex:none}.cxscore li.ok{color:#eeece7}.cxscore li.ok .i{color:#8fe3b0}.cxscore li span{flex:1}.cxscore li em{font-style:normal;font-size:12px}
+.cxframe{border-radius:14px;overflow:hidden;border:1px solid var(--cxl);background:#0b0b0d}
+.cxframebar{display:flex;align-items:center;gap:6px;padding:8px 10px;background:#18181c;font-size:12px;color:var(--cxm)}.cxframebar i{width:9px;height:9px;border-radius:50%;background:#3a3a40}.cxframebar span{margin-left:8px}
+.cxframein{max-height:560px;overflow:auto}
+@media(max-width:860px){.cxbuild{grid-template-columns:minmax(0,1fr)}.cxprev{position:static;order:-1}.cxframein{max-height:420px}}
+/* hustle additions */
+.hx-item{padding:12px;border-radius:16px;background:var(--s1);border:1px solid var(--line);margin-bottom:10px;display:grid;gap:10px}
+.hx-item .note{margin:0}
+.hx-it{display:flex;align-items:center;gap:12px}.hx-it .grow{min-width:0}.hx-it b{display:block;font-weight:600}.hx-it small{display:block;font-size:12.5px;color:var(--mute)}
+.icon-btn.sm{width:36px;height:36px;flex:none}
+.hx-site{display:flex;align-items:center;gap:12px;padding:12px;border-radius:16px;background:var(--s1);border:1px solid var(--line)}.hx-site .grow{min-width:0;display:grid;gap:4px}.hx-site b{font-weight:600}.hx-site small{font-size:12.5px;color:var(--mute)}
+.hx-funds .btn .cxl.sm{margin-right:0}
+.cxpage a.btn{color:#0a0a0b}.cxpage a.btn.ghost{color:var(--ink)}
+.cxrow{flex-wrap:wrap}.cxrow .grow{flex:1 1 150px}
+.cxrow small{white-space:normal}
 </style>
 </head>
 <body>
@@ -609,7 +795,7 @@ nav.tabs .nb{position:absolute;top:7px;left:calc(50% + 7px);width:8px;height:8px
     <section class="view" id="v-ccard" aria-label="Crypto card"></section>
     <section class="view" id="v-cards" aria-label="Cards"></section>
     <section class="view" id="v-markets" aria-label="Markets"></section>
-    <section class="view" id="v-browse" aria-label="Browse"></section>
+    <section class="view" id="v-browse" aria-label="Crowex Web"></section>
     <section class="view" id="v-scan" aria-label="Scan"></section>
     <section class="view" id="v-studio" aria-label="Studio"></section>
     <section class="view" id="v-console" aria-label="Console"></section>
@@ -624,7 +810,7 @@ nav.tabs .nb{position:absolute;top:7px;left:calc(50% + 7px);width:8px;height:8px
     <button data-a="tab" data-v="hustle" data-sp="nocta"><svg class="i"><use href="#i-flame"/></svg><span>Hustle</span><i class="nb" hidden></i></button>
     <button data-a="tab" data-v="cards" data-sp="nocta"><svg class="i"><use href="#i-cards"/></svg><span>Cards</span></button>
     <button data-a="tab" data-v="markets" data-sp="nocta"><svg class="i"><use href="#i-mkt"/></svg><span>Markets</span></button>
-    <button data-a="tab" data-v="browse" data-sp="nocta"><svg class="i"><use href="#i-globe"/></svg><span>Browse</span></button>
+    <button data-a="tab" data-v="browse" data-sp="nocta"><svg class="i"><use href="#i-crow"/></svg><span>Crowex</span></button>
     <button data-a="tab" data-v="scan" data-sp="both"><svg class="i"><use href="#i-scan"/></svg><span>Scan</span></button>
     <button data-a="tab" data-v="studio" data-sp="nocta"><svg class="i"><use href="#i-studio"/></svg><span>Studio</span></button>
     <button data-a="tab" data-v="console" data-sp="both"><svg class="i"><use href="#i-term"/></svg><span>Console</span></button>
@@ -686,6 +872,7 @@ nav.tabs .nb{position:absolute;top:7px;left:calc(50% + 7px);width:8px;height:8px
   <symbol id="i-star" viewBox="0 0 24 24"><path d="M12 3.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8L3.5 9.7l5.9-.9z"/></symbol>
   <symbol id="i-flag" viewBox="0 0 24 24"><path d="M5.5 21V4M5.5 4.5h11.5l-2.4 4 2.4 4H5.5"/></symbol>
   <symbol id="i-term" viewBox="0 0 24 24"><rect x="2.5" y="4" width="19" height="16" rx="3"/><path d="M6.5 9l3.5 3-3.5 3M12 15.5h5.5"/></symbol>
+  <symbol id="i-crow" viewBox="0 0 24 24"><path d="M2.6 15.2c2.6-.2 4.8-1.3 6.5-3.3C10.8 9.6 12.9 7.6 15.7 7.3c1.3-.1 2.4.2 3.2.9l2.7-.6-1.9 1.7c.3.6.4 1.3.3 2-.4 3.4-3.5 5.7-7.1 6.2l1.7 3.4h-1.6l-1.6-3.2-1.5.1 1.1 3.1H9.6l-1.3-3.2c-2.4-.3-4.4-1.2-5.7-2.5z"/><circle cx="16.7" cy="9.6" r=".5"/></symbol>
   <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c2.4 2.4 3.6 5.2 3.6 8.5s-1.2 6.1-3.6 8.5c-2.4-2.4-3.6-5.2-3.6-8.5S9.6 5.9 12 3.5z"/></symbol>
   <symbol id="i-flame" viewBox="0 0 24 24"><path d="M12 21c-3.6 0-6-2.5-6-5.8 0-3.3 2.6-5.2 3.4-8.7 1.9 1.3 2.6 3 2.6 4.6 1-.8 1.6-2 1.7-3.4 2.4 2 4.3 4.5 4.3 7.5 0 3.3-2.4 5.8-6 5.8z"/></symbol>
   <symbol id="i-home" viewBox="0 0 24 24"><path d="M4 11l8-6.5 8 6.5M6.5 9.5V19h11V9.5"/></symbol>
@@ -724,7 +911,7 @@ const eurF=n=>fmtCur(n,'EUR');
 const totalEUR=()=>Object.keys(S.fiat||{}).reduce((t,c)=>t+conv(S.fiat[c],c,'EUR'),0);
 const curOpts=sel=>CURS.map(c=>`<option value="${c}" ${c===sel?'selected':''}>${c} · ${esc(curName(c))}</option>`).join('');
 const sleep=ms=>new Promise(r=>setTimeout(r,ms));
-const APP_VERSION='2.3.0',APP_BUILD=5;
+const APP_VERSION='2.4.0',APP_BUILD=6;
 const VKEY='nocta.vault.v1', ITER=310000, AAD=enc.encode('nocta/vault/v1');
 const mem={};
 const store={get:k=>{try{return localStorage.getItem(k)}catch(e){return mem[k]??null}},set:(k,v)=>{try{localStorage.setItem(k,v)}catch(e){mem[k]=v}},del:k=>{try{localStorage.removeItem(k)}catch(e){}delete mem[k]}};
@@ -918,7 +1105,7 @@ function go(v,push=true){if(!VIEWS.includes(v))v=S&&S.settings.space==='crypto'?
 addEventListener('hashchange',()=>K&&go(location.hash.slice(1),false));
 function applySpace(){const sp=S?S.settings.space:'nocta';document.documentElement.dataset.space=sp;$$('nav.tabs [data-sp]').forEach(b=>{if(b.dataset.a==='tab')b.hidden=!(b.dataset.sp==='both'||b.dataset.sp===sp)});$$('.spacesw [data-sp]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.sp===sp))}
 const spaceSw=()=>`<div class="spacesw top" role="group" aria-label="Switch between Nocta and Nocta Crypto"><button data-a="space" data-sp="nocta" aria-pressed="${S.settings.space==='nocta'}">Nocta</button><button data-a="space" data-sp="crypto" aria-pressed="${S.settings.space==='crypto'}">Crypto</button></div>`;
-function render(){if(!S)return;const vb=$('#v-browse');if(vb)vb.classList.toggle('desk',DESK);if(cur==='browse'&&DESK&&$('#bw')){bChrome();return}const el=$('#v-'+cur);el.innerHTML=R[cur]();after[cur]&&after[cur](el);bindTilt(el)}
+function render(){if(!S)return;const vb=$('#v-browse');if(vb)vb.classList.add('desk');if(cur==='browse'&&$('#bw')){if(DESK)bChrome();if(CX.mode==='crx')cxRefresh();return}const el=$('#v-'+cur);el.innerHTML=R[cur]();after[cur]&&after[cur](el);bindTilt(el)}
 const find=id=>S.cards.find(c=>c.id===id);
 
 /* ---------- views ---------- */
@@ -966,13 +1153,12 @@ studio(){const d=S.draft,ed=S.editId&&find(S.editId);
   <button class="btn ghost" style="margin-top:10px" data-a="savedesign">${ic('plus')}Save as a design</button>
   <h2>My designs</h2><div class="designs" id="designs"></div>
   ${ed?'':'<h2>Your orders</h2><div id="orders"></div>'}</div></div>`},
-browse(){if(!DESK)return browseWeb();return `<div class="bw" id="bw">
-  <div class="btool"><button class="bb" data-a="bback" aria-label="Back" disabled>${ic('back')}</button><button class="bb" data-a="bfwd" aria-label="Forward" disabled>${ic('chev')}</button><button class="bb" data-a="breload" id="brl" aria-label="Reload">${ic('reload')}</button><button class="bb" data-a="bhome" aria-label="Start page">${ic('home')}</button>
-   <form class="burl" id="bform"><span class="bsec" id="bsec" title="Secure connection">${ic('lock')}</span><input id="burl" type="text" placeholder="Search DuckDuckGo or type an address" autocomplete="off" autocapitalize="none" spellcheck="false" aria-label="Address and search"></form>
-   <span class="pill ok torpill" ${TOR.on?'':'hidden'}>Tor</span>
-   <button class="bb" data-a="bshield" aria-label="Privacy protections">${ic('shield')}<span class="bcount" id="bcount" data-n="0">0</span></button><button class="bb" data-a="bburn" aria-label="Burn: erase all browsing data" title="Burn: erase everything">${ic('flame')}</button></div>
+browse(){return `<div class="bw" id="bw">
+  <div class="btool"><button class="bb" data-a="bback" aria-label="Back" disabled>${ic('back')}</button><button class="bb" data-a="bfwd" aria-label="Forward" disabled>${ic('chev')}</button><button class="bb hide-s" data-a="breload" id="brl" aria-label="Reload">${ic('reload')}</button><button class="bb" data-a="bhome" aria-label="Crowex home">${ic('home')}</button>
+   <form class="burl" id="bform"><span class="bsec crx" id="bsec" title="Crowex site">${ic('crow')}</span><input id="burl" type="text" placeholder="Search Crowex or type an address" autocomplete="off" autocapitalize="none" spellcheck="false" enterkeyhint="go" aria-label="Address and search"></form>
+   ${DESK?`<span class="pill ok torpill" ${TOR.on?'':'hidden'}>Tor</span><button class="bb" data-a="bshield" aria-label="Privacy protections">${ic('shield')}<span class="bcount" id="bcount" data-n="0">0</span></button><button class="bb" data-a="bburn" aria-label="Burn: erase all browsing data" title="Burn: erase everything">${ic('flame')}</button>`:''}</div>
   <div class="bprog" id="bprog"></div>
-  <div class="bview" id="bview">${bHomeHTML()}<div class="berr" id="berr" hidden></div></div></div>`},
+  <div class="bview" id="bview"><div class="cxp" id="cxp"></div><div class="berr" id="berr" hidden></div></div></div>`},
 console(){return `<header class="top"><div><p class="sub">Commands for people who know what they’re doing</p><h1>Console</h1></div></header>
   <div class="term" id="term"><div class="term-out" id="tout" role="log" aria-live="polite"></div><form class="term-in" id="tform" autocomplete="off"><label for="tin" id="tps"></label><input id="tin" autocomplete="off" autocapitalize="none" autocorrect="off" spellcheck="false" enterkeyhint="go" aria-label="Command"></form></div>`},
 control(){const s=S.settings;const opt=(k,vals,unit)=>`<select data-s="${k}" aria-label="${k}">${vals.map(v=>`<option value="${v}" ${s[k]==v?'selected':''}>${v} ${unit}</option>`).join('')}</select>`;
@@ -1033,7 +1219,7 @@ studio(el){drawStage();drawEditor();drawDesigns();drawOrders()},
 console(el){termMount(el)},
 exchange(el){exMount($('.ex',el))},
 ccard(el){bindTilt(el)},
-browse(el){if(DESK)bMount(el);else bWebMount(el)},
+browse(el){bMount(el)},
 control(el){fingerprint();$('#basecur',el).addEventListener('change',e=>{const c=e.target.value;if(!CURS.includes(c))return;S.base=c;if(!(c in S.fiat))S.fiat[c]=0;logEv('Main currency set to '+c);save();render();toast(`Main currency: ${curName(c)}`)});$('#holder',el).addEventListener('change',e=>{S.holder=e.target.value.trim().slice(0,22)||'Card holder';save();toast('Name updated')})}
 };
 function drawLib(){const el=$('#lib');if(!el)return;const q=ui.q.toLowerCase(),f=ui.filter==='Crypto'?'All':ui.filter;
@@ -1475,16 +1661,12 @@ function toURL(v){v=String(v||'').trim();if(!v)return null;if(/^https?:\/\//i.te
   if(!/\s/.test(v)&&/^[a-z0-9-]+(\.[a-z0-9-]+)+(:\d+)?([/?#].*)?$/i.test(v))return 'https://'+v;return DDG(v)}
 const BSHORT=[['DuckDuckGo','https://duckduckgo.com/'],['Wikipedia','https://www.wikipedia.org/'],['OpenStreetMap','https://www.openstreetmap.org/'],['Tor check','https://check.torproject.org/']];
 const BCHIPS=['HTTPS only','Trackers blocked','No history kept','Encrypted DNS','Tor when on'];
-function bHomeHTML(){return `<div class="bhome" id="bhome"><h2>Private search</h2><form class="bsearch" id="bhs"><svg class="i" style="color:var(--mute)"><use href="#i-search"/></svg><input id="bhq" type="search" placeholder="Search with DuckDuckGo" autocomplete="off" aria-label="Search with DuckDuckGo"><button class="btn" type="submit">Search</button></form>
-  <div class="bchips">${BCHIPS.map(c=>`<span>${ic('check')}${c}</span>`).join('')}</div>
-  <div class="bshort">${BSHORT.map(([n,u])=>`<button data-a="bgo" data-u="${u}"><span class="av">${esc(n.slice(0,2))}</span>${esc(n)}</button>`).join('')}</div>
-  <p class="note" style="max-width:520px;margin:0">Pages open in a sealed session: no history, cookies or cache are kept, and all of it is erased when you lock Nocta or press Burn.</p></div>`}
-function bMount(el){$('#bform',el).addEventListener('submit',e=>{e.preventDefault();const u=toURL($('#burl').value);if(u){$('#burl').blur();bNav(u)}});
-  $('#bhs',el).addEventListener('submit',e=>{e.preventDefault();const u=toURL($('#bhq').value);if(u)bNav(u)});
+function bMount(el){$('#bform',el).addEventListener('submit',e=>{e.preventDefault();const v=$('#burl').value.trim();if(!v)return;$('#burl').blur();cxGo(v)});
   {const u=$('#burl',el);let fresh=false;u.addEventListener('mousedown',()=>{fresh=document.activeElement!==u});u.addEventListener('mouseup',e=>{if(fresh&&u.selectionStart===u.selectionEnd){e.preventDefault();u.select()}fresh=false})}
-  $('#burl',el).addEventListener('keydown',e=>{if(e.key==='Escape'){e.target.value=BR.url;e.target.blur()}});
-  bChrome();if(matchMedia('(pointer:fine)').matches)setTimeout(()=>{const q=$('#bhq');if(q&&!BR.wv)q.focus({preventScroll:true})},350)}
-function bNav(u){if(!/^https?:\/\//i.test(u))return;$('#berr').hidden=true;$('#bhome')&&($('#bhome').hidden=true);BR.url=u;
+  $('#burl',el).addEventListener('keydown',e=>{if(e.key==='Escape'){e.target.value=CX.mode==='web'?BR.url:CX.url;e.target.blur()}});
+  if(BR.wv){$('#bview',el).appendChild(BR.wv)}
+  if(!CX.url)cxGo('crowex.crx');else if(CX.mode==='web'&&BR.wv){$('#cxp',el).hidden=true;BR.wv.style.visibility='';cxRender(true);$('#cxp',el).hidden=true;bChrome()}else cxShow(),cxRender(true)}
+function bNav(u){if(!/^https?:\/\//i.test(u)||!DESK)return;$('#berr').hidden=true;CX.mode='web';{const p=$('#cxp');if(p)p.hidden=true}BR.url=u;if(BR.wv)BR.wv.style.visibility='';
   if(!BR.wv){const wv=document.createElement('webview');wv.setAttribute('partition','nocta-browser');wv.setAttribute('allowpopups','');wv.setAttribute('webpreferences','contextIsolation=yes,sandbox=yes');wv.setAttribute('src',u);BR.wv=wv;bBind(wv);$('#bview').appendChild(wv)}
   else if(BR.ready){BR.wv.loadURL(u).catch(()=>{})}else BR.wv.setAttribute('src',u);
   bChrome()}
@@ -1511,16 +1693,16 @@ function bError(code,url,desc){const el=$('#berr');if(!el)return;let host='';try
   el.innerHTML=`<div style="display:grid;gap:12px;justify-items:center"><span class="av" style="width:56px;height:56px;color:var(--bad);background:rgba(255,111,89,.1)">${ic('shield')}</span><h2 style="margin:0">${esc(m[0])}</h2><p class="sub" style="max-width:440px;margin:0">${esc(m[1])}</p>${host?`<p class="note" style="margin:0">${esc(host)}</p>`:''}<div class="btns" style="width:min(360px,100%)"><button class="btn ghost" data-a="bhome">Start page</button><button class="btn" data-a="breload">Try again</button></div></div>`;
   el.hidden=false;BR.loading=false;bChrome()}
 function bChrome(){if(!$('#bw'))return;const u=$('#burl'),wv=BR.wv,ok=BR.ready&&wv;
-  const home=$('#bhome'),atHome=!BR.wv||(home&&!home.hidden);if(u&&document.activeElement!==u)u.value=atHome?'':BR.url;
-  const sec=$('#bsec');if(sec){const https=!BR.url||/^https:/i.test(BR.url)||/^http:\/\/(localhost|127\.0\.0\.1)/.test(BR.url);sec.className='bsec'+(https?'':' warn');sec.title=https?'Secure connection (HTTPS)':'Not secure'}
-  const b=$('#bw [data-a=bback]'),f=$('#bw [data-a=bfwd]');try{if(b)b.disabled=!(ok&&(wv.canGoBack()||atHome));if(f)f.disabled=!(ok&&wv.canGoForward())}catch(e){}
-  const rl=$('#brl');if(rl){rl.innerHTML=BR.loading?ic('x'):ic('reload');rl.setAttribute('aria-label',BR.loading?'Stop':'Reload');rl.disabled=!BR.wv}
+  const atHome=CX.mode!=='web'||!BR.wv;if(u&&document.activeElement!==u)u.value=atHome?CX.url:BR.url;
+  const sec=$('#bsec');if(sec){if(atHome){sec.className='bsec crx';sec.title='Crowex site';sec.innerHTML=ic('crow')}else{const https=!BR.url||/^https:/i.test(BR.url)||/^http:\/\/(localhost|127\.0\.0\.1)/.test(BR.url);sec.className='bsec'+(https?'':' warn');sec.title=https?'Secure connection (HTTPS)':'Not secure';sec.innerHTML=ic('lock')}}
+  const b=$('#bw [data-a=bback]'),f=$('#bw [data-a=bfwd]');if(atHome){if(b)b.disabled=CX.i<=0;if(f)f.disabled=CX.i>=CX.hist.length-1}else try{if(b)b.disabled=false;if(f)f.disabled=!(ok&&wv.canGoForward())}catch(e){}
+  const rl=$('#brl');if(rl){const ld=!atHome&&BR.loading;rl.innerHTML=ld?ic('x'):ic('reload');rl.setAttribute('aria-label',ld?'Stop':'Reload');rl.disabled=false}
   const pr=$('#bprog');if(pr){if(BR.loading){pr.className='bprog on'}else if(pr.classList.contains('on'))pr.className='bprog done'}
   const c=$('#bcount');if(c){c.textContent=BR.blocked.length>99?'99+':BR.blocked.length;c.dataset.n=BR.blocked.length}
-  $$('.torpill').forEach(p=>p.hidden=!TOR.on);document.title=BR.title&&cur==='browse'?BR.title+' · Nocta':'Nocta Wallet'}
+  $$('.torpill').forEach(p=>p.hidden=!TOR.on);document.title=cur==='browse'?(atHome?(CX.title||'Crowex'):(BR.title||'Crowex'))+' · Nocta':'Nocta Wallet'}
 async function bBurn(quiet){const had=!!BR.wv;if(BR.wv){try{BR.wv.remove()}catch(e){}}Object.assign(BR,{wv:null,ready:false,id:0,url:'',title:'',loading:false,blocked:[],cleaned:0,buf:{}});
   if(DESK&&window.nocta.browserBurn){try{await window.nocta.browserBurn()}catch(e){}}
-  const h=$('#bhome');if(h)h.hidden=false;const er=$('#berr');if(er)er.hidden=true;
+  const er=$('#berr');if(er)er.hidden=true;if(CX.mode==='web'){CX.mode='crx';const p=$('#cxp');if(p)p.hidden=false}
   bChrome();if(!quiet){if(S)logEv('Burned private browsing data');save();toast(had?'Burned: pages, cookies and cache erased':'Nothing to burn: the session was already clean')}}
 function bShield(){const counts={};BR.blocked.forEach(h=>counts[h]=(counts[h]||0)+1);const hosts=Object.keys(counts).sort((a,b)=>counts[b]-counts[a]);const doh=S.settings.doh!==false;
   openSheet('Privacy protections',`<div class="group">
@@ -1543,15 +1725,6 @@ if(DESK&&window.nocta.onBrowser){
   window.nocta.onBrowser('download',x=>toast('Downloads are blocked in private browsing'));
   window.nocta.onBrowser('activity',()=>{lastActive=Date.now()})}
 /* phone and web: a private search launcher (other sites can't be shown inside this page) */
-function browseWeb(){return `<header class="top"><div><p class="sub">Private search with DuckDuckGo</p><h1>Browse</h1></div></header>
-  <div class="bweb"><form class="bsearch" id="bwf"><svg class="i" style="color:var(--mute)"><use href="#i-search"/></svg><input id="bwq" type="search" placeholder="Search privately" autocomplete="off" enterkeyhint="search" aria-label="Search with DuckDuckGo"></form>
-  <a class="btn" id="bwgo" href="https://duckduckgo.com/" target="_blank" rel="noopener noreferrer">${ic('search')}Open DuckDuckGo</a>
-  <div class="bshort">${BSHORT.map(([n,u])=>`<a href="${u}" target="_blank" rel="noopener noreferrer"><span class="av">${esc(n.slice(0,2))}</span>${esc(n)}</a>`).join('')}</div></div>
-  <div class="group"><div class="kv"><span>Search engine</span><b>DuckDuckGo · no tracking, no search history</b></div><div class="kv"><span>What Nocta keeps</span><b>Nothing. Searches go straight to DuckDuckGo.</b></div><div class="kv"><span>Referrer</span><b>Not sent</b></div></div>
-  <p class="note">On a phone, pages open in your browser. The full private browser, with tracker blocking, HTTPS-only, encrypted DNS and Tor, is built into the Nocta desktop app.</p>`}
-function bWebMount(el){const q=$('#bwq',el),a=$('#bwgo',el);const upd=()=>{const v=q.value.trim();const u=v?toURL(v):'https://duckduckgo.com/';a.href=u;a.lastChild.textContent=v?(u.startsWith(DDG(''))?'Search DuckDuckGo':'Open '+(()=>{try{return new URL(u).host}catch(e){return 'site'}})()):'Open DuckDuckGo'};
-  q.addEventListener('input',upd);$('#bwf',el).addEventListener('submit',e=>{e.preventDefault();upd();a.click()})}
-
 /* ---------- console ---------- */
 const TERM={lines:[],hist:[],hi:-1,t0:Date.now()};
 let termRO=null;
@@ -1609,7 +1782,9 @@ const CMDS={
  phrase:{d:'Recovery phrase status',f:()=>{tout(WR&&WR.phr?'Recovery phrase: on. View the words in Settings › Recovery phrase.':'Recovery phrase: not set. Create one in Settings › Recovery phrase.',WR&&WR.phr?'ok':'err')}},
  log:{u:'[n]',d:'Security log',f:a=>{const n=Math.min(80,Math.max(1,parseInt(a[0])||10));const L=(S.log||[]).slice(0,n);if(!L.length)return tout('Nothing logged yet','dim');L.forEach(l=>tout(pad(new Date(l.t).toLocaleString('en-GB',{day:'2-digit',month:'short',hour:'2-digit',minute:'2-digit'}),19)+l.txt))}},
  go:{u:'<tab>',d:'Open a tab (wallet, cards, markets…)',f:a=>{const v=String(a[0]||'').toLowerCase().replace('settings','control');if(!VIEWS.includes(v))return tout('Tabs: wallet cards markets browse scan studio console settings portfolio exchange ccard','err');go(v)}},
- browse:{u:'<search or address>',d:'Open the private browser',f:a=>{const u=toURL(a.join(' '));go('browse');if(u&&DESK)setTimeout(()=>bNav(u),60);else if(u){const q=$('#bwq');if(q){q.value=a.join(' ');q.dispatchEvent(new Event('input'))}}}},
+ browse:{u:'<site.crx, search or address>',d:'Open Crowex Web (normal addresses open the real web)',f:a=>{const v=a.join(' ').trim();go('browse');if(v)setTimeout(()=>cxGo(v),60)}},
+ crowex:{u:'<site.crx or search>',d:'Same as browse',f:a=>{const v=a.join(' ').trim();go('browse');setTimeout(()=>cxGo(v||'crowex.crx'),60)}},
+ vault:{d:'Your net worth and assets',f:()=>{tout('Net worth '+eurF(hNet()),'ok');S.biz.assets.forEach(o=>{const A=hAsset(o.k);if(A)tout('  '+pad(A.b+' '+A.n,36)+eurF(hSellVal(o)))});if(!S.biz.assets.length)tout('  No assets yet. Shop on vaultique.crx, revvo.crx, keyhaus.crx or jetsetr.crx.')}},
  space:{u:'<nocta|crypto>',d:'Switch between Nocta and Nocta Crypto',f:a=>{const sp=String(a[0]||'').toLowerCase();if(!['nocta','crypto'].includes(sp))return tout('Usage: space crypto','err');S.settings.space=sp;save();applySpace();tout('Now in '+(sp==='crypto'?'Nocta Crypto':'Nocta'),'ok');setTimeout(()=>go('console'),0)}},
  portfolio:{d:'Crypto holdings',f:()=>{Object.keys(COINS).filter(k=>S.crypto.hold[k]>0).forEach(k=>tout(pad(k,6)+pad(fmtAmt(S.crypto.hold[k],k),22)+money(S.crypto.hold[k]*PRICE[k])));tout('Total '+money(cryptoTot()),'ok')}},
  sim:{d:'Play Scam Spotter',f:()=>{simStart()}},
@@ -1706,7 +1881,8 @@ const TOUR=[{v:'wallet',q:'#v-wallet .balance',t:'Your money',d:'Your total acro
  {v:'wallet',q:'#v-wallet .quick',t:'Quick actions',d:'Pay, send, request, exchange, ghost or freeze in one tap.'},
  {v:'wallet',q:'SPACE',t:'Nocta and Nocta Crypto',d:'Switch between your money and your crypto. Each side has its own tabs.'},
  {v:'hustle',q:'#v-hustle .hx-gigs',t:'Earn your money',d:'You start with nothing. Work gigs for your first euros, then open stores, launch a brand and build an app. Businesses keep earning while you’re away.'},
- {v:'wallet',q:'nav.tabs',t:'Everything else',d:'Hustle, Cards, Markets, private Browse, Scan, Studio, Console and Settings.'},
+ {v:'browse',q:'#bform',t:'Crowex Web',d:'A whole fictional internet. Find products on wholesail.crx, buy watches, cars, homes and jets, and build your stores’ websites.'},
+ {v:'wallet',q:'nav.tabs',t:'Everything else',d:'Hustle, Cards, Markets, Crowex, Scan, Studio, Console and Settings.'},
  {v:'control',q:'#v-control .group',t:'Settings',d:'Your recovery phrase, Tor mode, main currency and Delete account live in Settings.'}];
 let TI=-1;
 function tourTarget(st){if(st.q==='SPACE')return $$('.spacesw').find(e=>e.offsetParent!==null&&(e.closest('.view.on')||e.closest('nav')));const e=$(st.q);return e&&e.offsetParent!==null?e:null}
@@ -1822,10 +1998,11 @@ const A={
  coin:t=>coinSheet(t.dataset.k),buy:t=>{EXP={from:base(),to:t.dataset.k||'BTC'};closeSheet(true);go('exchange')},sell:t=>{EXP={from:t.dataset.k||'BTC',to:base()};closeSheet(true);go('exchange')},
  recv:t=>depositSheet(t.dataset.k||S.crypto.fund),getccard:()=>{S.draft.kind='crypto';save();go('studio')},
  setbase:t=>{},
- bback:()=>{const h=$('#bhome');if(BR.wv&&h&&!h.hidden){h.hidden=true;bChrome();return}try{BR.wv&&BR.wv.canGoBack()&&BR.wv.goBack()}catch(e){}},bfwd:()=>{try{BR.wv&&BR.wv.canGoForward()&&BR.wv.goForward()}catch(e){}},
- breload:()=>{if(!BR.wv)return;$('#berr').hidden=true;try{if(BR.loading)BR.wv.stop();else BR.wv.reload()}catch(e){BR.wv.setAttribute('src',BR.url)}},
- bhome:()=>{closeSheet(true);const h=$('#bhome');if(h)h.hidden=false;const er=$('#berr');if(er)er.hidden=true;bChrome();const q=$('#bhq');if(q){q.value='';q.focus()}},
- bgo:t=>bNav(t.dataset.u),bshield:()=>bShield(),bburn:()=>{closeSheet(true);bBurn()},
+ bback:()=>{if(CX.mode==='web'){try{if(BR.wv&&BR.wv.canGoBack()){BR.wv.goBack();return}}catch(e){}cxShow();cxRender(false);return}if(CX.i>0){CX.scroll[CX.url]=$('#cxp').scrollTop;CX.i--;CX.url=CX.hist[CX.i];cxRender(true)}},
+ bfwd:()=>{if(CX.mode==='web'){try{BR.wv&&BR.wv.canGoForward()&&BR.wv.goForward()}catch(e){}return}if(CX.i<CX.hist.length-1){CX.scroll[CX.url]=$('#cxp').scrollTop;CX.i++;CX.url=CX.hist[CX.i];cxRender(true)}},
+ breload:()=>{if(CX.mode!=='web'||!BR.wv){cxRender(false);return}$('#berr').hidden=true;try{if(BR.loading)BR.wv.stop();else BR.wv.reload()}catch(e){BR.wv.setAttribute('src',BR.url)}},
+ bhome:()=>{closeSheet(true);cxGo('crowex.crx')},
+ bgo:t=>cxGo(t.dataset.u),bshield:()=>bShield(),bburn:()=>{closeSheet(true);bBurn()},
  slide:t=>{if(CAR)slideTo(CAR.nearest()+(+t.dataset.d))},slideto:t=>slideTo(+t.dataset.i),
  sim:simStart,simagain:simStart,simclose:simClose,
  simnext:()=>simNext(),
@@ -1907,14 +2084,123 @@ const HG=[
  {id:'edit',n:'Edit a short video',d:'Cut, caption and color a reel',l:4,e:3,s:120,p:[45,65],x:18},
  {id:'site',n:'Build a landing page',d:'One page, fast, on brand',l:6,e:4,s:180,p:[95,140],x:30},
  {id:'consult',n:'E-commerce consulting call',d:'Fix someone else’s store for an hour',l:9,e:5,s:240,p:[220,320],x:55}];
+/* supplier catalog (found on wholesail.crx). cat: demand category, from: supplier city. r: orders/min at the usual price */
 const HP=[
- {id:'mount',n:'Magnetic phone mount',c:3.1,s:14.9,r:.9,l:2},{id:'brush',n:'Self-cleaning pet brush',c:4.2,s:17.9,r:.8,l:2},
- {id:'posture',n:'Posture corrector',c:6.5,s:24.9,r:.66,l:2},{id:'lamp',n:'Sunset lamp',c:8,s:29.9,r:.58,l:3},
- {id:'bottle',n:'Smart water bottle',c:9.5,s:32,r:.52,l:3},{id:'ring',n:'LED ring light',c:11,s:39,r:.46,l:4},
- {id:'galaxy',n:'Galaxy projector',c:14,s:44.9,r:.42,l:4},{id:'gun',n:'Mini massage gun',c:22,s:69,r:.31,l:5}];
+ {id:'mount',n:'Magnetic phone mount',cat:'tech',c:3.1,s:14.9,r:1.1,l:2,from:'kaido'},{id:'charger',n:'3-in-1 wireless charger',cat:'tech',c:6,s:27,r:.85,l:2,from:'ostberg'},
+ {id:'brush',n:'Self-cleaning pet brush',cat:'pets',c:4.2,s:17.9,r:1,l:2,from:'saltmere'},{id:'posture',n:'Posture corrector',cat:'fitness',c:6.5,s:24.9,r:.82,l:2,from:'ostberg'},
+ {id:'roller',n:'Ice face roller',cat:'beauty',c:2.4,s:16.9,r:1.1,l:2,from:'sanvaro'},{id:'bands',n:'Resistance bands set',cat:'fitness',c:3.5,s:19.9,r:1,l:2,from:'duskreach'},
+ {id:'tote',n:'Oversized canvas tote',cat:'fashion',c:3.9,s:24,r:.85,l:2,from:'vellmore'},{id:'diffuser',n:'Aroma diffuser',cat:'home',c:5.2,s:22,r:.9,l:2,from:'saltmere'},
+ {id:'lamp',n:'Sunset lamp',cat:'home',c:8,s:29.9,r:.72,l:3,from:'ostberg'},{id:'bottle',n:'Smart water bottle',cat:'outdoor',c:9.5,s:32,r:.65,l:3,from:'duskreach'},
+ {id:'buds2',n:'Bass-boosted earbuds',cat:'tech',c:7.5,s:29.9,r:.75,l:3,from:'kaido'},{id:'brushset',n:'Makeup brush set',cat:'beauty',c:4.8,s:24,r:.78,l:3,from:'vellmore'},
+ {id:'fountain',n:'Cat water fountain',cat:'pets',c:9,s:34,r:.68,l:3,from:'saltmere'},{id:'shades',n:'Polarized shades',cat:'fashion',c:2.8,s:19.9,r:1,l:3,from:'sanvaro'},
+ {id:'ring',n:'LED ring light',cat:'tech',c:11,s:39,r:.58,l:4,from:'kaido'},{id:'galaxy',n:'Galaxy projector',cat:'home',c:14,s:44.9,r:.52,l:4,from:'kaido'},
+ {id:'feeder',n:'Automatic pet feeder',cat:'pets',c:16,s:59,r:.5,l:4,from:'ostberg'},{id:'rope',n:'Smart jump rope',cat:'fitness',c:7,s:29,r:.62,l:4,from:'sanvaro'},
+ {id:'hammock',n:'Camping hammock',cat:'outdoor',c:8,s:34,r:.6,l:4,from:'duskreach'},{id:'gun',n:'Mini massage gun',cat:'fitness',c:22,s:69,r:.39,l:5,from:'kaido'},
+ {id:'blanket',n:'Weighted blanket',cat:'home',c:24,s:79,r:.37,l:5,from:'ostberg'},{id:'kbd',n:'Mechanical mini keyboard',cat:'tech',c:19,s:69,r:.44,l:5,from:'corvane'},
+ {id:'silk',n:'Silk pillowcase',cat:'luxury',c:6,s:39,r:.56,l:5,from:'vellmore'},{id:'ledmask',n:'LED face mask',cat:'beauty',c:29,s:99,r:.35,l:6,from:'corvane'},
+ {id:'drone',n:'Pocket selfie drone',cat:'tech',c:34,s:119,r:.31,l:7,from:'kaido'}];
 const HBP=[
- {id:'serum',n:'Vitamin C serum',c:3.2,s:39,r:.9,l:6},{id:'coffee',n:'Coffee subscription box',c:6,s:24,r:1.6,l:7},
- {id:'set',n:'Athleisure set',c:14,s:79,r:.5,l:8},{id:'buds',n:'Wireless earbuds',c:18,s:89,r:.45,l:9}];
+ {id:'serum',n:'Vitamin C serum',cat:'beauty',c:3.2,s:39,r:.9,l:6,from:'vellmore'},{id:'coffee',n:'Coffee subscription box',cat:'home',c:6,s:24,r:1.6,l:7,from:'sanvaro'},
+ {id:'set',n:'Athleisure set',cat:'fitness',c:14,s:79,r:.5,l:8,from:'corvane'},{id:'buds',n:'Wireless earbuds',cat:'tech',c:18,s:89,r:.45,l:9,from:'kaido'}];
+const HCATS={tech:'Tech',home:'Home',beauty:'Beauty',fashion:'Fashion',fitness:'Fitness',pets:'Pets',outdoor:'Outdoor',luxury:'Luxury'};
+/* cities: where a business is based. tax: cut of every sale. ship: € per order. days: delivery time. op: € per minute to operate. dem: demand by category */
+const HCITY=[
+ {id:'halden',n:'Port Halden',r:'north',d:'Harbour city. Average at everything, which is its whole personality.',tax:.12,ship:2.4,days:3,op:.2,dem:{tech:1,home:1.1,beauty:1,fashion:.9,fitness:1,pets:1.1,outdoor:1,luxury:.9}},
+ {id:'vellmore',n:'Vellmore',r:'west',d:'Old money. Buys anything with a long name.',tax:.18,ship:3.1,days:2,op:.6,dem:{tech:.9,home:1,beauty:1.3,fashion:1.3,fitness:1,pets:.9,outdoor:.7,luxury:1.5}},
+ {id:'sanvaro',n:'San Varo',r:'south',d:'Sunshine, gyms and people filming themselves in both.',tax:.1,ship:2.8,days:3,op:.4,dem:{tech:.9,home:.8,beauty:1.3,fashion:1.2,fitness:1.4,pets:1,outdoor:1.2,luxury:1.1}},
+ {id:'corvane',n:'New Corvane',r:'east',d:'Megacity. Next-day delivery, next-level rent.',tax:.2,ship:3.4,days:1,op:.9,dem:{tech:1.4,home:.9,beauty:1.1,fashion:1.2,fitness:1.1,pets:.8,outdoor:.6,luxury:1.3}},
+ {id:'ostberg',n:'Ostberg',r:'north',d:'Warehouses as far as the eye can see. Cheap, grey, efficient.',tax:.08,ship:1.6,days:4,op:.1,dem:{tech:1.1,home:1.2,beauty:.8,fashion:.7,fitness:.9,pets:1,outdoor:1.1,luxury:.6}},
+ {id:'saltmere',n:'Saltmere',r:'west',d:'Seaside town of cottages, cats and very loyal customers.',tax:.11,ship:2.2,days:3,op:.15,dem:{tech:.7,home:1.3,beauty:.9,fashion:.8,fitness:.8,pets:1.4,outdoor:1.2,luxury:.8}},
+ {id:'kaido',n:'Kaido Bay',r:'east',d:'Port and tech hub. Gadgets arrive here first.',tax:.14,ship:1.9,days:2,op:.5,dem:{tech:1.5,home:1,beauty:1.2,fashion:1.1,fitness:1.1,pets:.9,outdoor:.9,luxury:1}},
+ {id:'duskreach',n:'Duskreach',r:'south',d:'Desert boomtown with almost no taxes and almost no roads.',tax:.05,ship:3.8,days:5,op:.05,dem:{tech:1,home:.9,beauty:.8,fashion:.9,fitness:1.1,pets:1,outdoor:1.4,luxury:.9}}];
+const hCity=id=>HCITY.find(c=>c.id===id)||HCITY[0];
+const hProdById=id=>HP.find(p=>p.id===id)||HBP.find(p=>p.id===id);
+/* shipping from the supplier's city to the store's city */
+const hShip=(b,P)=>{const C=hCity(b.loc),F=hCity(P.from);return{cost:C.ship+(F.r===C.r?.4:1.4),days:C.days+(F.r===C.r?0:1)}};
+const hBestCities=P=>HCITY.map(C=>({C,v:C.dem[P.cat]*(1-C.tax)})).sort((a,b)=>b.v-a.v).slice(0,2).map(x=>x.C);
+const hSlots=l=>l>=5?3:l>=3?2:1;
+
+/* ---------- store websites (built on storefront.crx, live at <slug>.crx) ---------- */
+const HSTYLE={minimal:'Minimal',bold:'Bold',luxury:'Luxury',playful:'Playful'};
+const HSTYLEFIT={minimal:['tech','home','beauty','fashion'],bold:['fitness','tech','outdoor'],luxury:['luxury','beauty','fashion'],playful:['pets','home','outdoor']};
+const HSHAPES=['circle','square','hex','diamond','none'];
+const HTHEMES=[{n:'Night',bg:'#0d0d10',fg:'#f1efe9',ac:'#e9c77b'},{n:'Paper',bg:'#f6f2ea',fg:'#1b1a17',ac:'#c2543a'},{n:'Ocean',bg:'#0b1d2a',fg:'#e8f3f8',ac:'#5fd3c6'},{n:'Candy',bg:'#fff0f5',fg:'#2b1530',ac:'#e0367f'},
+ {n:'Forest',bg:'#0f1a14',fg:'#e9f2ea',ac:'#9be37a'},{n:'Concrete',bg:'#e9e9e6',fg:'#151515',ac:'#e2470f'},{n:'Royal',bg:'#140f24',fg:'#f2ecff',ac:'#b89bff'},{n:'Sand',bg:'#efe6d6',fg:'#2a2118',ac:'#8a5a2b'}];
+const CX_RESERVED=['crowex','wholesail','vaultique','revvo','keyhaus','jetsetr','atlas','storefront','www','nocta','vault'];
+const hSlugify=v=>String(v||'').toLowerCase().normalize('NFKD').replace(/[̀-ͯ]/g,'').replace(/[^a-z0-9]+/g,'-').replace(/^-+|-+$/g,'').slice(0,24).replace(/-+$/,'');
+const hInitials=n=>(String(n||'').match(/[A-Za-z0-9]+/g)||['N']).slice(0,2).map(w=>w[0].toUpperCase()).join('');
+function hLum(h){const c=[1,3,5].map(i=>parseInt(h.slice(i,i+2),16)/255).map(v=>v<=.03928?v/12.92:Math.pow((v+.055)/1.055,2.4));return .2126*c[0]+.7152*c[1]+.0722*c[2]}
+const hContrast=(a,b)=>{const x=hLum(hexOk(a,'#000000')),y=hLum(hexOk(b,'#ffffff'));return (Math.max(x,y)+.05)/(Math.min(x,y)+.05)};
+function hSiteDefault(b){const T=HTHEMES[0];return{slug:hSlugify(b.name)||'store',logo:{shape:'circle',text:hInitials(b.name),fg:T.bg,bg:T.ac},theme:{bg:T.bg,fg:T.fg,ac:T.ac},font:'tight',style:'minimal',hero:'',sub:'',bar:'',about:'',sec:{reviews:true,faq:false,trust:false,about:false}}}
+function hSiteClean(x,b){const d=hSiteDefault(b),C=clean;if(!x||typeof x!=='object')return d;const L=x.logo&&typeof x.logo==='object'?x.logo:{},T=x.theme&&typeof x.theme==='object'?x.theme:{},Sx=x.sec&&typeof x.sec==='object'?x.sec:{};
+  return{slug:hSlugify(x.slug)||d.slug,logo:{shape:C.pick(L.shape,HSHAPES,'circle'),text:C.txt(L.text,2).replace(/[^A-Za-z0-9&]/g,'').toUpperCase(),fg:hexOk(L.fg,d.logo.fg),bg:hexOk(L.bg,d.logo.bg)},
+   theme:{bg:hexOk(T.bg,d.theme.bg),fg:hexOk(T.fg,d.theme.fg),ac:hexOk(T.ac,d.theme.ac)},font:C.pick(x.font,FONTS.map(f=>f.k),'tight'),style:C.pick(x.style,Object.keys(HSTYLE),'minimal'),
+   hero:C.txt(x.hero,60),sub:C.txt(x.sub,120),bar:C.txt(x.bar,60),about:C.txt(x.about,400),sec:{reviews:Sx.reviews!==false,faq:!!Sx.faq,trust:!!Sx.trust,about:!!Sx.about}}}
+/* give every store a unique address that doesn't clash with Crowex's own sites */
+function hFixSlugs(list){const used=new Set(CX_RESERVED);for(const b of list){if(!b.site)continue;let base=b.site.slug.length>=3?b.site.slug:(b.site.slug+'-store').replace(/^-/,''),s=base,i=2;while(used.has(s)){s=(base.slice(0,21)+'-'+i++)}b.site.slug=s;used.add(s)}}
+const hCats=b=>b.type==='drop'?b.items.map(it=>(HP.find(p=>p.id===it.p)||HP[0]).cat):b.type==='brand'?[(HBP.find(p=>p.id===b.prod)||HBP[0]).cat]:['tech'];
+function hSiteScore(b){const s=b.site;if(!s)return{score:50,tips:[]};const tips=[],add=(ok,pts,t)=>tips.push({ok:!!ok,pts,t});
+  const ct=hContrast(s.theme.fg,s.theme.bg),cats=hCats(b),fit=cats.filter(c=>HSTYLEFIT[s.style].includes(c)).length>=cats.length/2;
+  add(s.logo.shape!=='none'&&s.logo.text&&hContrast(s.logo.fg,s.logo.bg)>=3,10,'A logo people can read');
+  add(s.hero.trim().length>=8,10,'A headline on the front page');
+  add(s.sub.trim().length>=12,5,'A line under the headline');
+  add(s.sec.about&&s.about.trim().length>=40,10,'An about section with a real story');
+  add(s.sec.reviews,10,'Customer reviews');
+  add(s.sec.faq,5,'A questions section');
+  add(s.sec.trust,5,'Shipping and returns badges');
+  add(s.bar.trim().length>=6,5,'An announcement bar');
+  add(ct>=4.5,10,'Readable text colors');
+  add(hContrast(s.theme.ac,s.theme.bg)>=3,5,'A button color that stands out');
+  add(fit,10,`A ${HSTYLE[s.style].toLowerCase()} style that fits ${cats.map(c=>HCATS[c].toLowerCase()).filter((v,i,a)=>a.indexOf(v)===i).join(' and ')}`);
+  let score=20+tips.filter(t=>t.ok).reduce((a,t)=>a+t.pts,0);if(ct<3)score-=15;return{score:Math.max(0,Math.min(100,score)),tips}}
+const hSiteMult=b=>b.site?.8+.45*hSiteScore(b).score/100:1;
+
+/* ---------- physical assets (bought on vaultique, revvo, keyhaus and jetsetr .crx) ----------
+   Prices swing in long, smooth cycles. rent and up are % of value per hour; dep is % of condition lost per hour owned. */
+const HAS=[
+ {k:'w1',site:'vaultique',cat:'watch',b:'Wristocrat',n:'Daily Driver 36',base:4200,vol:.08,P:30,hue:210,d:'Steel, sapphire, and a strap that says “I have a meeting”.'},
+ {k:'w2',site:'vaultique',cat:'watch',b:'Tempus Fugazi',n:'Submerged Ego',base:12800,vol:.12,P:40,hue:150,d:'Water-resistant to 300 m. You will never go below 2.'},
+ {k:'w3',site:'vaultique',cat:'watch',b:'Chronoir',n:'Perpetual Flex',base:48000,vol:.15,P:60,hue:40,d:'Knows the date until 2400. Doesn’t know you.'},
+ {k:'w4',site:'vaultique',cat:'watch',b:'Overpriced & Sons',n:'Grand Complication No. 9',base:460000,vol:.2,P:90,hue:45,d:'Nine complications, including the price.'},
+ {k:'c1',site:'vaultique',cat:'card',b:'Mythmon',n:'Blazewing, 1st Edition (graded 9)',base:2400,vol:.3,P:18,hue:15,d:'Childhood, sealed in a plastic slab.'},
+ {k:'c2',site:'vaultique',cat:'card',b:'Grimoire Duel',n:'Void Dragon, misprint',base:9500,vol:.35,P:24,hue:270,d:'Printed upside down. Worth more because of it.'},
+ {k:'c3',site:'vaultique',cat:'card',b:'Mythmon',n:'Sealed booster box, first print',base:38000,vol:.25,P:36,hue:200,d:'Opening it is the only way to lose money faster.'},
+ {k:'c4',site:'vaultique',cat:'card',b:'Holo Holdings',n:'The Gold Crowcard, 1 of 1',base:245000,vol:.4,P:48,hue:48,d:'There is one. You could have it.'},
+ {k:'s1',site:'vaultique',cat:'sneaker',b:'Stride Theory',n:'Air Ego Low',base:210,vol:.2,P:12,hue:0,d:'Everyone has them. That’s the point.'},
+ {k:'s2',site:'vaultique',cat:'sneaker',b:'Flexx',n:'Retro 4 Clout',base:780,vol:.3,P:16,hue:330,d:'Never worn. Never will be.'},
+ {k:'s3',site:'vaultique',cat:'sneaker',b:'Hype Beast Co.',n:'Cloudstomper × Nobody',base:3600,vol:.4,P:20,hue:190,d:'A collaboration with no one in particular.'},
+ {k:'s4',site:'vaultique',cat:'sneaker',b:'Stride Theory',n:'Moonwalk, 1 of 50',base:28000,vol:.45,P:30,hue:260,d:'Made for walking on the moon. Or a shelf.'},
+ {k:'f1',site:'vaultique',cat:'fashion',b:'Overstitch',n:'Logo Hoodie (bigger logo)',base:140,vol:.1,P:20,dep:.3,fl:.4,hue:0,d:'The logo is the outfit.'},
+ {k:'f2',site:'vaultique',cat:'fashion',b:'Drip & Daughter',n:'Puffer, Arctic Unnecessary',base:1850,vol:.12,P:28,dep:.25,fl:.4,hue:200,d:'Rated for −40°. Worn in a heated car.'},
+ {k:'f3',site:'vaultique',cat:'fashion',b:'Maison Vain',n:'The Bag You Can’t Fit Anything In',base:6900,vol:.15,P:40,dep:.15,fl:.5,hue:20,d:'Holds a lip balm, sideways.'},
+ {k:'f4',site:'vaultique',cat:'fashion',b:'Maison Vain',n:'Runway Gown, Worn Once',base:24000,vol:.2,P:50,dep:.12,fl:.5,hue:340,d:'Once was enough.'},
+ {k:'a1',site:'revvo',cat:'car',b:'Mule Utility',n:'Mule 1.2 Hatch',base:18500,vol:.05,P:40,dep:.25,fl:.55,hue:100,d:'It starts. Most days.'},
+ {k:'a2',site:'revvo',cat:'car',b:'Electrique',n:'Model Smug',base:52000,vol:.1,P:36,dep:.35,fl:.5,hue:200,d:'Silent, quick and very sure of itself.'},
+ {k:'a3',site:'revvo',cat:'car',b:'Bayern Bolt',n:'Executive 7',base:96000,vol:.08,P:44,dep:.25,fl:.55,hue:220,d:'Indicators sold separately.'},
+ {k:'a4',site:'revvo',cat:'car',b:'Krona Motors',n:'Kestrel GT',base:240000,vol:.12,P:50,dep:.2,fl:.6,hue:5,d:'Twin turbos, one personality.'},
+ {k:'a5',site:'revvo',cat:'car',b:'Ventura',n:'Spettro V12',base:690000,vol:.15,P:60,dep:.18,fl:.6,hue:50,d:'Loud enough to be heard from the next city.'},
+ {k:'a6',site:'revvo',cat:'car',b:'Duchess',n:'Phantasm Limousine',base:1250000,vol:.1,P:70,dep:.15,fl:.6,hue:280,d:'Comes with a hat you’ll never wear.'},
+ {k:'a7',site:'revvo',cat:'car',b:'Ventura',n:'Spettro 1967, classic',base:3200000,vol:.22,P:90,hue:30,d:'Older than your parents. Worth more than their house.'},
+ {k:'h1',site:'keyhaus',cat:'home',b:'Saltmere',n:'Studio above a laundromat',base:185000,vol:.06,P:60,rent:.55,where:'saltmere',hue:190,d:'Always warm. Always smells clean.'},
+ {k:'h2',site:'keyhaus',cat:'home',b:'Port Halden',n:'Canal loft',base:640000,vol:.08,P:70,rent:.5,where:'halden',hue:210,d:'Exposed brick, exposed pipes, exposed to the canal.'},
+ {k:'h3',site:'keyhaus',cat:'home',b:'San Varo',n:'Hillside villa, view of a worse villa',base:2400000,vol:.1,P:80,rent:.45,where:'sanvaro',hue:35,d:'Infinity pool. Finite neighbours.'},
+ {k:'h4',site:'keyhaus',cat:'home',b:'New Corvane',n:'Glass penthouse, 61st floor',base:9800000,vol:.12,P:90,rent:.4,where:'corvane',hue:230,d:'You can see your other properties from here.'},
+ {k:'h5',site:'keyhaus',cat:'home',b:'Kaido Bay',n:'Private island (some sharks)',base:38000000,vol:.15,P:110,rent:.35,where:'kaido',hue:170,d:'The sharks pay no rent.'},
+ {k:'j1',site:'jetsetr',cat:'jet',b:'Skyvain',n:'Citadel Light',base:4600000,vol:.08,P:70,dep:.1,fl:.7,up:.08,hue:210,d:'Seats six. Fits your ego.'},
+ {k:'j2',site:'jetsetr',cat:'jet',b:'Gulfsnob',n:'G-Ego 650',base:28000000,vol:.1,P:80,dep:.1,fl:.7,up:.07,hue:220,d:'Coast to coast without seeing a single airport queue.'},
+ {k:'j3',site:'jetsetr',cat:'jet',b:'Bombastic',n:'Global 8000 Insecurity',base:72000000,vol:.12,P:90,dep:.1,fl:.7,up:.06,hue:40,d:'Bedroom, shower and a quiet fear of being ordinary.'},
+ {k:'y1',site:'jetsetr',cat:'yacht',b:'Seavain',n:'Overcompensator 60',base:2100000,vol:.1,P:60,dep:.1,fl:.65,up:.1,hue:195,d:'Sixty feet of not talking about it.'},
+ {k:'y2',site:'jetsetr',cat:'yacht',b:'Seavain',n:'Overcompensator 120',base:18500000,vol:.12,P:75,dep:.1,fl:.65,up:.09,hue:200,d:'Twice the boat, twice the overcompensation.'},
+ {k:'y3',site:'jetsetr',cat:'yacht',b:'Ego Marine',n:'Mega 190, Helipad Edition',base:120000000,vol:.14,P:95,dep:.08,fl:.7,up:.08,hue:45,d:'Comes with a smaller yacht to reach the bigger yacht.'}];
+const H_BUYFEE=.02,H_SELLFEE=.06;
+const hAsset=k=>HAS.find(a=>a.k===k);
+const hSeed=k=>{let h=2166136261;for(const c of k){h^=c.charCodeAt(0);h=Math.imul(h,16777619)}return (h>>>0)/4294967296};
+function hVal(A,t=Date.now()){const hr=t/36e5,f=hSeed(A.k),g=hSeed(A.k+'x');return A.base*(1+A.vol*(.65*Math.sin(2*Math.PI*(hr/A.P+f))+.35*Math.sin(2*Math.PI*(hr/(A.P*.27)+g))))}
+const hCond=(o,A,t=Date.now())=>Math.max(A.fl||1,1-(A.dep||0)/100*Math.max(0,(t-o.t)/36e5));
+const hSellVal=(o,t=Date.now())=>{const A=hAsset(o.k);return A?hVal(A,t)*hCond(o,A,t)*(1-H_SELLFEE):0};
+const hBuyPrice=(A,t=Date.now())=>hVal(A,t)*(1+H_BUYFEE);
+const hAssetsVal=()=>S.biz.assets.reduce((t,o)=>t+hSellVal(o),0);
+function hNet(){return totalEUR()+S.biz.list.reduce((t,b)=>t+b.bal,0)+hAssetsVal()+Object.keys(S.crypto.hold||{}).reduce((t,k)=>t+(S.crypto.hold[k]||0)*(PRICE[k]||0),0)}
 const HAPP=[{id:'habit',n:'Habit tracker'},{id:'invoice',n:'Invoicing tool'},{id:'notes',n:'AI note taker'},{id:'fit',n:'Workout planner'}];
 const HADS=[{n:'Off',m:0},{n:'Starter',m:.6},{n:'Growth',m:1.8},{n:'Scale',m:4.5}],HADE=[0,1,.85,.7];
 const HMKT=[{n:'Off',m:0},{n:'Starter',m:3},{n:'Growth',m:9},{n:'Scale',m:25}];
@@ -1940,6 +2226,11 @@ const HACH=[
  {id:'saas',n:'Founder',d:'Launch a subscription app',x:250,t:h=>h.list.some(b=>b.type==='saas')},
  {id:'u1k',n:'Thousand users',d:'Reach 1,000 app users',x:250,t:h=>h.list.some(b=>b.type==='saas'&&b.users>=1000)},
  {id:'e100k',n:'Six figures',d:'Earn €100,000 in total',x:400,t:h=>h.earned>=100000},
+ {id:'asset1',n:'First flex',d:'Buy something on a Crowex marketplace',x:40,t:h=>h.assets.length>0},
+ {id:'home',n:'Landlord',d:'Own a home that pays rent',x:120,t:h=>h.assets.some(a=>(hAsset(a.k)||{}).cat==='home')},
+ {id:'site',n:'Webmaster',d:'Get a store website to a score of 90',x:80,t:h=>h.list.some(b=>b.site&&hSiteScore(b).score>=90)},
+ {id:'jet',n:'Wheels up',d:'Own a private jet',x:300,t:h=>h.assets.some(a=>(hAsset(a.k)||{}).cat==='jet')},
+ {id:'nw1m',n:'Millionaire',d:'Reach a net worth of €1,000,000',x:300,t:()=>hNet()>=1e6},
  {id:'l20',n:'Tycoon',d:'Reach level 20',x:0,t:h=>hLvl(h.xp)>=20}];
 const H_ENREG=60,H_EXP=180,H_QMAX=40,H_OFFMAX=8*3600,H_FIX=25;
 const hNeed=l=>Math.round(40*Math.pow(l,1.6));
@@ -1950,8 +2241,8 @@ const hEnMax=l=>Math.min(24,12+Math.floor(l/2));
 const hDay=()=>{const d=new Date();return d.getFullYear()+'-'+(d.getMonth()+1)+'-'+d.getDate()};
 const hFee=p=>p*.029+.3;
 const hDraw=x=>{const f=Math.floor(x);return f+(Math.random()<x-f?1:0)};
-const hProd=b=>(b.type==='drop'?HP:HBP).find(p=>p.id===b.prod)||(b.type==='drop'?HP:HBP)[0];
-function hNew(){return{v:1,xp:0,en:12,t:Date.now(),gig:[],gigs:0,ship:0,earned:0,today:{d:hDay(),e:0},list:[],ach:[],tr:null,streak:{d:'',n:0},seen:0}}
+const hProd=b=>b.type==='drop'?(HP.find(p=>p.id===(b.items[0]||{}).p)||HP[0]):(HBP.find(p=>p.id===b.prod)||HBP[0]);
+function hNew(){return{v:1,xp:0,en:12,t:Date.now(),gig:[],gigs:0,ship:0,earned:0,today:{d:hDay(),e:0},list:[],ach:[],tr:null,streak:{d:'',n:0},seen:0,src:[],assets:[],rent:0}}
 function hClean(x){const C=clean,o=hNew();if(!x||typeof x!=='object')return o;const N=(v,lo,hi,d=0)=>Math.min(hi,Math.max(lo,C.num(v,d)));
   o.xp=N(x.xp,0,1e9);o.en=N(x.en,0,24,12);o.t=N(x.t,0,Date.now()+6e4,Date.now());o.gigs=N(x.gigs,0,1e9)|0;o.ship=N(x.ship,0,1e9)|0;o.earned=N(x.earned,-1e12,1e12);o.seen=N(x.seen,0,1e9)|0;
   o.today=x.today&&typeof x.today==='object'?{d:C.txt(x.today.d,12),e:N(x.today.e,-1e12,1e12)}:o.today;
@@ -1965,22 +2256,34 @@ function hClean(x){const C=clean,o=hNew();if(!x||typeof x!=='object')return o;co
     const r={id,type:ty,name:C.txt(b.name,24)||HTYPE[ty].def,bal:N(b.bal,0,1e12),u:Object.fromEntries(HUPG[ty].filter(g=>u[g.id]).map(g=>[g.id,true])),
       st:{rev:N((b.st||{}).rev,0,1e12),prof:N((b.st||{}).prof,-1e12,1e12),sold:N((b.st||{}).sold,0,1e9)|0,lost:N((b.st||{}).lost,0,1e9)|0},at:N(b.at,0,Date.now()+6e4,Date.now())};
     if(ty==='saas'){r.app=C.pick(b.app,HAPP.map(a=>a.id),'habit');r.price=N(b.price,3,99,12);r.mkt=N(b.mkt,0,3)|0;r.users=N(b.users,0,1e7);r.out=N(b.out,0,Date.now()+6e5)}
-    else{r.prod=C.pick(b.prod,cat.map(p=>p.id),cat[0].id);const P=cat.find(p=>p.id===r.prod);r.price=N(b.price,P.c*1.05,P.s*3,P.s);r.ads=N(b.ads,0,3)|0}
-    if(ty==='drop'){r.rep=N(b.rep,0,100,50);const P=cat.find(p=>p.id===r.prod);r.q=(Array.isArray(b.q)?b.q:[]).slice(0,H_QMAX).map(q=>({t:N(q&&q.t,0,Date.now()+6e4,Date.now()),p:N(q&&q.p,P.c*1.05,P.s*3,P.s),c:P.c}))}
-    if(ty==='brand'){r.stock=N(b.stock,0,1e6)|0;r.aw=N(b.aw,1,2.5,1)}
+    else r.ads=N(b.ads,0,3)|0;
+    if(ty==='brand'){r.prod=C.pick(b.prod,HBP.map(p=>p.id),HBP[0].id);const P=HBP.find(p=>p.id===r.prod);r.price=N(b.price,P.c*1.05,P.s*3,P.s);r.stock=N(b.stock,0,1e6)|0;r.aw=N(b.aw,1,2.5,1)}
+    if(ty==='drop'){r.rep=N(b.rep,0,100,50);
+      const raw=Array.isArray(b.items)?b.items:b.prod?[{p:b.prod,price:b.price}]:[];const seen=new Set();
+      r.items=raw.filter(it=>it&&HP.some(p=>p.id===it.p)&&!seen.has(it.p)&&seen.add(it.p)).slice(0,3).map(it=>{const P=HP.find(p=>p.id===it.p);return{p:P.id,price:N(it.price,P.c*1.05,P.s*3,P.s)}});
+      if(!r.items.length)r.items=[{p:HP[0].id,price:HP[0].s}];
+      r.q=(Array.isArray(b.q)?b.q:[]).slice(0,H_QMAX).map(q=>{const P=HP.find(p=>p.id===(q&&q.pr))||HP.find(p=>p.id===r.items[0].p);return{t:N(q&&q.t,0,Date.now()+6e4,Date.now()),pr:P.id,p:N(q&&q.p,P.c*1.05,P.s*3,P.s),c:N(q&&q.c,P.c,P.c+P.s,P.c)}})}
+    r.loc=C.pick(b.loc,HCITY.map(c=>c.id),'halden');
+    if(ty!=='saas')r.site=hSiteClean(b.site,r,ids);
     return r});
+  o.src=(Array.isArray(x.src)?x.src:[]).filter(id=>HP.some(p=>p.id===id)).filter((v,i,a)=>a.indexOf(v)===i);
+  o.assets=(Array.isArray(x.assets)?x.assets:[]).filter(a=>a&&HAS.some(z=>z.k===a.k)).slice(0,200).map(a=>({id:C.id(a.id),k:a.k,paid:N(a.paid,0,1e10),t:N(a.t,0,Date.now()+6e4,Date.now())}));
+  o.rent=N(x.rent,-1e10,1e10);hFixSlugs(o.list);
   return o}
 const hCap=b=>2000+(b.u.wh?3000:0);
 /* expected orders (or sign-ups) per minute, split into organic and paid */
-function hRates(b,now){const H=S.biz,tr=H.tr&&H.tr.until>now;
-  if(b.type==='saas'){const pf=12/b.price,spend=HMKT[b.mkt].m,cac=4+b.users*.003,out=b.out>now;
-    const sign=(b.bal>0||!spend?spend:0)/cac*Math.pow(pf,.8)*(b.u.integ?1.25:1)+b.users*.0015*Math.pow(pf,.5);
-    const churn=b.users*.0035*(b.u.onb?.65:1)*Math.pow(b.price/12,.7)*(out?4:1);
-    return{sign,churn,rev:out?0:b.users*b.price/60,srv:b.users*.004,spend,out}}
-  const P=hProd(b),pf=Math.min(2.2,Math.pow(P.s/b.price,2.2)),tm=tr&&H.tr.p===P.id?2.5:1;
-  if(b.type==='drop'){const rf=.4+b.rep/83,up=(b.u.theme?1.15:1)*(b.u.email?1.2:1),spend=HADS[b.ads].m;
-    return{org:P.r*pf*rf*up*tm,ad:spend/(.3*P.s)*Math.min(pf,1.5)*Math.sqrt(rf)*HADE[b.ads]*tm,spend,margin:b.price-P.c-hFee(b.price),wage:b.u.va?.4:0,trend:tm>1}}
-  const spend=HADS[b.ads].m;return{org:P.r*pf*b.aw*(b.u.retail?1.3:1)*tm,ad:spend/(.25*P.s)*Math.min(pf,1.5)*HADE[b.ads]*tm,spend,margin:b.price-P.c-hFee(b.price)-1.2,cash:b.price-hFee(b.price)-1.2,trend:tm>1}}
+function hRates(b,now){const H=S.biz,tr=H.tr&&H.tr.until>now,C=hCity(b.loc);
+  if(b.type==='saas'){const pf=12/b.price,spend=HMKT[b.mkt].m,cac=4+b.users*.003,out=b.out>now,dm=C.dem.tech;
+    const sign=((b.bal>0||!spend?spend:0)/cac*Math.pow(pf,.8)*(b.u.integ?1.25:1)+b.users*.0015*Math.pow(pf,.5))*dm;
+    const churn=b.users*.0035*(b.u.onb?.65:1)*Math.pow(b.price/12,.7)*(out?4:1);const gross=out?0:b.users*b.price/60;
+    return{sign,churn,rev:gross*(1-C.tax),gross,srv:b.users*.004,spend,out,op:C.op}}
+  const site=hSiteMult(b);
+  if(b.type==='drop'){const rf=.4+b.rep/83,up=(b.u.theme?1.15:1)*(b.u.email?1.2:1),spend=HADS[b.ads].m,n=b.items.length,mix=n===1?1:n===2?.9:.8;
+    const items=b.items.map(it=>{const P=HP.find(p=>p.id===it.p)||HP[0],pf=Math.min(2.2,Math.pow(P.s/it.price,2.2)),tm=tr&&H.tr.p===P.id?2.5:1,sh=hShip(b,P),dm=C.dem[P.cat]*(1-.04*sh.days)*site*tm*mix;
+      return{P,price:it.price,org:P.r*pf*rf*up*dm,ad:spend/n/(.3*P.s)*Math.min(pf,1.5)*Math.sqrt(rf)*HADE[b.ads]*dm,ship:sh.cost,days:sh.days,tax:it.price*C.tax,margin:it.price-P.c-hFee(it.price)-sh.cost-it.price*C.tax,trend:tm>1}});
+    return{items,org:items.reduce((t,x)=>t+x.org,0),ad:items.reduce((t,x)=>t+x.ad,0),spend,margin:items.reduce((t,x)=>t+x.margin*(x.org+x.ad),0)/Math.max(1e-9,items.reduce((t,x)=>t+x.org+x.ad,0)),wage:b.u.va?.4:0,op:C.op,trend:items.some(x=>x.trend)}}
+  const P=hProd(b),pf=Math.min(2.2,Math.pow(P.s/b.price,2.2)),tm=tr&&H.tr.p===P.id?2.5:1,sh=hShip(b,P),dm=C.dem[P.cat]*(1-.04*sh.days)*site*tm,spend=HADS[b.ads].m,cut=b.price*C.tax+hFee(b.price)+sh.cost;
+  return{org:P.r*pf*b.aw*(b.u.retail?1.3:1)*dm,ad:spend/(.25*P.s)*Math.min(pf,1.5)*HADE[b.ads]*dm,spend,margin:b.price-P.c-cut,cash:b.price-cut,ship:sh.cost,days:sh.days,tax:b.price*C.tax,op:C.op,trend:tm>1}}
 function hEarn(e){const H=S.biz;H.earned+=e;if(H.today.d!==hDay())H.today={d:hDay(),e:0};H.today.e+=e}
 function hFulfil(b,o,auto){const m=o.p-o.c-hFee(o.p);b.bal+=m;b.st.rev+=o.p;b.st.prof+=m;b.st.sold++;hEarn(m);S.biz.ship++;
   b.rep=Math.min(100,b.rep+(b.u.reviews?.7:.35)*(auto?.8:1));hXP(auto?1:2,true)}
@@ -1993,20 +2296,22 @@ function hStep(dt,now,off,sum){const H=S.biz;
   for(const b of H.list){const R=hRates(b,now);
     if(b.type==='drop'){
       const pay=Math.min(b.bal,R.spend*dt/60);const adOn=R.spend>0&&b.bal>=R.spend*dt/60;if(adOn){b.bal-=pay;b.st.prof-=pay;hEarn(-pay)}
-      const n=hDraw((R.org+(adOn?R.ad:0))*dt/60);for(let i=0;i<n;i++){if(b.q.length>=H_QMAX){b.st.lost++;sum.lost++;continue}b.q.push({t:now-Math.random()*dt*1000,p:b.price,c:hProd(b).c});sum.orders++}
+      for(const it of R.items){const n=hDraw((it.org+(adOn?it.ad:0))*dt/60);for(let i=0;i<n;i++){if(b.q.length>=H_QMAX){b.st.lost++;sum.lost++;continue}b.q.push({t:now-Math.random()*dt*1000,pr:it.P.id,p:it.price,c:it.P.c+it.ship+it.tax});sum.orders++}}
+      {const o=Math.min(b.bal,R.op*dt/60);b.bal-=o;b.st.prof-=o;hEarn(-o)}
       if(b.u.va){const w=Math.min(b.bal,R.wage*dt/60);b.bal-=w;b.st.prof-=w;hEarn(-w);while(b.q.length){const o=b.q.shift();hFulfil(b,o,true);sum.shipped++}}
       const keep=[];for(const o of b.q){if(now-o.t>H_EXP*1000){b.st.lost++;sum.lost++;const hit=off?Math.min(1,Math.max(0,12-(sum.rep[b.id]||0))):3;sum.rep[b.id]=(sum.rep[b.id]||0)+hit;b.rep=Math.max(0,b.rep-hit)}else keep.push(o)}b.q=keep}
     else if(b.type==='brand'){
       const adOn=R.spend>0&&b.bal>=R.spend*dt/60;if(adOn){const pay=R.spend*dt/60;b.bal-=pay;b.st.prof-=pay;hEarn(-pay);b.aw=Math.min(2.5,b.aw+pay*.0006*(b.u.infl?2:1)*(2.5-b.aw)/1.5)}
-      b.aw=Math.max(1,b.aw-.0015*(b.aw-1)*dt/60);
+      b.aw=Math.max(1,b.aw-.0015*(b.aw-1)*dt/60);{const o=Math.min(b.bal,R.op*dt/60);b.bal-=o;b.st.prof-=o;hEarn(-o)}
       let n=Math.min(b.stock,hDraw((R.org+(adOn?R.ad:0))*dt/60));if(n>0){const m=n*R.margin;b.stock-=n;b.bal+=n*R.cash;b.st.rev+=n*b.price;b.st.prof+=m;b.st.sold+=n;hEarn(m);sum.sold+=n;hXP(n*.6,true)}
       if(!b.stock&&R.org>0)sum.out=true}
     else{const k=dt/60;
       const pay=Math.min(b.bal,R.spend*k);if(R.spend>0){b.bal-=pay;b.st.prof-=pay;hEarn(-pay)}
-      const srv=Math.min(b.bal+R.rev*k,R.srv*k);const inc=R.rev*k-srv;b.bal=Math.max(0,b.bal+inc);b.st.rev+=R.rev*k;b.st.prof+=inc;hEarn(inc);
+      const srv=Math.min(b.bal+R.rev*k,(R.srv+R.op)*k);const inc=R.rev*k-srv;b.bal=Math.max(0,b.bal+inc);b.st.rev+=R.rev*k;b.st.prof+=inc;hEarn(inc);
       b.users=Math.max(0,b.users+(R.sign-R.churn)*k);sum.users+=(R.sign-R.churn)*k;
       if(R.out&&b.u.team&&now-(b.out-15*60e3)>3*60e3)b.out=0;
       if(!R.out&&b.users>30&&Math.random()<k/40){b.out=now+15*60e3;sum.outage=true;if(!off)toast(`${b.name}: servers are down. Fix them in the app`)}}}
+  if(H.assets.length){let net=0;for(const o of H.assets){const A=hAsset(o.k);if(!A||!(A.rent||A.up))continue;net+=hVal(A,now)*((A.rent||0)-(A.up||0))/100/3600*dt}H.rent+=net;if(sum)sum.rent=(sum.rent||0)+net}
   hAch(off)}
 function hXP(x,quiet){const H=S.biz,l0=hLvl(H.xp);H.xp+=x;const l1=hLvl(H.xp);if(l1>l0){H.en=Math.max(H.en,hEnMax(l1));const un=hUnlocks(l1);logEv('Hustle level '+l1);hCelebrate(`Level ${l1} · ${hTitle(l1)}${un?'. Unlocked: '+un:''}`)}}
 function hUnlocks(l){const u=[...HG.filter(g=>g.l===l).map(g=>g.n),...Object.values(HTYPE).filter(t=>t.l===l).map(t=>t.n),...HP.filter(p=>p.l===l).map(p=>p.n)];return u.slice(0,3).join(', ')}
@@ -2025,7 +2330,7 @@ function hTick(){if(!S||!K||!S.biz)return;const now=Date.now(),H=S.biz,dt=(now-H
   else{H.t=now;const sum={orders:0,shipped:0,lost:0,sold:0,users:0,rep:{}};hStep(dt,now,false,sum);if(sum.orders||sum.shipped||sum.lost||sum.sold)HX.dirty++}
   if(hLvl(H.xp)!==l0)HX.dirty+=9;
   if(now-HX.last>10000||HX.dirty>3){HX.last=now;HX.dirty=0;save()}
-  hBadge();if(cur==='hustle')hLive();if(HX.sheet)hSheetLive()}
+  hBadge();if(cur==='hustle')hLive();if(HX.sheet)hSheetLive();cxTick()}
 setInterval(hTick,1000);
 function hBadge(){const b=$('nav.tabs [data-v="hustle"] .nb');if(!b||!S||!S.biz)return;const n=S.biz.list.reduce((t,x)=>t+(x.q?x.q.length:0),0)+S.biz.gig.filter(g=>!g.left).length+S.biz.list.filter(x=>x.out>Date.now()).length;b.hidden=!n}
 
@@ -2039,7 +2344,7 @@ const hWallet=()=>conv(S.fiat[base()]||0,base(),'EUR');
 const hBar=(p,cls='')=>`<span class="hx-bar ${cls}"><i style="width:${Math.max(0,Math.min(100,p*100)).toFixed(1)}%"></i></span>`;
 const hSecs=s=>{s=Math.ceil(s);if(s<60)return s+' s';const m=Math.floor(s/60),r=s%60;return r?`${m} min ${r} s`:`${m} min`};
 const hShort=e=>{const B=base(),v=conv(e,'EUR',B);if(Math.abs(v)<1000)return fmtCur(v,B);if(Math.abs(v)<10000)return fmtCur(Math.round(v),B).replace(/[.,]00(?=\D*$)/,'');try{return new Intl.NumberFormat('en',{style:'currency',currency:B,notation:'compact',maximumFractionDigits:1}).format(v)}catch(x){return fmtCur(v,B)}};
-const hPerMin=b=>{const now=Date.now(),R=hRates(b,now);if(b.type==='saas')return R.rev-R.srv-R.spend;if(b.type==='brand')return (b.stock?(R.org+R.ad)*R.margin:0)-R.spend;return (R.org+R.ad)*R.margin-R.spend-R.wage};
+const hPerMin=b=>{const now=Date.now(),R=hRates(b,now);if(b.type==='saas')return R.rev-R.srv-R.spend-R.op;if(b.type==='brand')return (b.stock?(R.org+R.ad)*R.margin:0)-R.spend-R.op;return R.items.reduce((t,x)=>t+(x.org+x.ad)*x.margin,0)-R.spend-R.wage-R.op};
 function hSig(){const H=S.biz,l=hLvl(H.xp),now=Date.now();return [l,H.gig.map(g=>g.id+(g.left?1:0)).join(),H.list.map(b=>b.id+(b.q?b.q.length>0:'')+(b.out>now)+(b.type==='brand'?b.stock>0:'')).join(),H.ach.length,!!(H.tr&&H.tr.until>now)].join('|')}
 const hGigState=(G,H,L)=>{const busy=H.gig.length>=(L>=5?2:1),noE=H.en<G.e;return{dis:busy||noE,txt:busy?'Busy':noE?'No energy':'Start'}};
 function hustleView(){const H=S.biz,I=hLvlInfo(H.xp),L=I.l,em=hEnMax(L),now=Date.now();HX.sig=hSig();
@@ -2048,7 +2353,7 @@ function hustleView(){const H=S.biz,I=hLvlInfo(H.xp),L=I.l,em=hEnMax(L),now=Date
     ${done?`<button class="btn" data-a="hcollect" data-i="${i}">${ic('check')}Collect ${money(g.pay)}</button>`:`<button class="btn ghost hx-tap" data-a="htap" data-i="${i}">${ic('flame')}Hustle <small>tap to work faster</small></button>`}</div>`}).join('');
   const gigs=HG.map(G=>{const lock=G.l>L,gs=hGigState(G,H,L);return `<li class="${lock?'lock':''}"><span class="grow"><b>${esc(G.n)}</b><small>${lock?`Unlocks at level ${G.l}`:`${money(G.p[0])}–${money(G.p[1])} · ${hSecs(G.s)} · ${G.e} energy · ${G.x} XP`}</small></span>${lock?`<span class="pill">${ic('lock')}L${G.l}</span>`:`<button class="btn sm" data-a="hgig" data-id="${G.id}" ${gs.dis?'disabled':''} aria-label="Start ${esc(G.n)}">${gs.txt}</button>`}</li>`}).join('');
   const biz=H.list.map(b=>{const R=hRates(b,now),pm=hPerMin(b);const warn=b.type==='drop'&&b.q.length?`<span class="hx-alert" data-h="bq${b.id}">${b.q.length} to ship</span>`:b.type==='saas'&&R.out?'<span class="hx-alert">Servers down</span>':b.type==='brand'&&!b.stock?'<span class="hx-alert">Out of stock</span>':'';
-    return `<button class="hx-biz" data-a="hbiz" data-id="${b.id}"><span class="av">${ic(b.type==='drop'?'cards':b.type==='brand'?'star':'term')}</span><span class="grow"><b>${esc(b.name)}</b><small>${HTYPE[b.type].n}${b.type==='saas'?` · <span data-h="bu${b.id}">${Math.floor(b.users).toLocaleString('en')}</span> users`:` · ${esc(hProd(b).n)}`}</small><small class="hx-num">Balance <span data-h="bb${b.id}">${money(b.bal)}</span> · <span data-h="bp${b.id}">${pm>=0?'+':'−'}${money(Math.abs(pm))}</span>/min</small></span>${warn}${ic('chev')}</button>`}).join('');
+    return `<button class="hx-biz" data-a="hbiz" data-id="${b.id}"><span class="av">${ic(b.type==='drop'?'cards':b.type==='brand'?'star':'term')}</span><span class="grow"><b>${esc(b.name)}</b><small>${HTYPE[b.type].n} · ${esc(hCity(b.loc).n)}${b.type==='saas'?` · <span data-h="bu${b.id}">${Math.floor(b.users).toLocaleString('en')}</span> users`:b.type==='drop'?` · ${esc((HP.find(p=>p.id===b.items[0].p)||HP[0]).n)}${b.items.length>1?' +'+(b.items.length-1):''}`:` · ${esc(hProd(b).n)}`}</small><small class="hx-num">Balance <span data-h="bb${b.id}">${money(b.bal)}</span> · <span data-h="bp${b.id}">${pm>=0?'+':'−'}${money(Math.abs(pm))}</span>/min</small></span>${warn}${ic('chev')}</button>`}).join('');
   const opens=Object.entries(HTYPE).map(([k,T])=>{const n=H.list.filter(b=>b.type===k).length,max=T.max(L);if(L>=T.l&&n>=max)return '';const lock=L<T.l;return `<button class="hx-open${lock?' lock':''}" data-a="hopen" data-t="${k}" ${lock?'disabled':''}><span class="av">${ic(lock?'lock':'plus')}</span><span class="grow"><b>${n?'Another '+T.n.toLowerCase():T.n}</b><small>${lock?`Unlocks at level ${T.l}`:esc(T.d)}</small></span><span class="pill">${money(T.cost)}</span></button>`}).join('');
   const tot=H.list.reduce((t,b)=>t+b.bal,0);
   return `<header class="top"><div><p class="sub" data-h="lvl">Level ${L} · ${hTitle(L)}</p><h1>Hustle</h1></div><span class="hx-en" title="Energy. Refills one point a minute"><span>${ic('flame')}</span><b data-h="en">${Math.floor(H.en)}/${em}</b><small data-h="ent">${H.en>=em?'Full':'+1 in '+Math.ceil((1-H.en%1)*H_ENREG)+' s'}</small></span></header>
@@ -2085,43 +2390,66 @@ function hBizHTML(b){const now=Date.now(),R=hRates(b,now),L=hLvl(S.biz.xp);
   if(b.type==='brand'){const cap=hCap(b);mid=`<h2>Stock</h2><div class="group"><div class="kv"><span>Warehouse</span><b><span data-h="stk">${b.stock.toLocaleString('en')}</span> / ${cap.toLocaleString('en')}</b></div><div class="kv"><span>Brand awareness</span><b data-h="aw">${b.aw.toFixed(2)}×</b></div></div>
    <div class="hx-buy">${[[100,1],[500,.8],[2000,.65]].map(([q,f])=>{const c=q*hProd(b).c*f;return `<button class="opt" data-a="hstock" data-id="${b.id}" data-q="${q}"><b>${q.toLocaleString('en')} units</b><small>${money(c)}${f<1?` · ${Math.round((1-f)*100)}% off`:''}</small></button>`}).join('')}</div><p class="note">Paid from the business balance. A warehouse ships every order for ${money(1.2)} each.</p>`}
   if(b.type==='saas'){mid=`${R.out?`<button class="banner hx-down" data-a="hfix" data-id="${b.id}">${ic('flame')}<span class="grow">Servers are down. Users can’t pay and more of them cancel. Fix now for ${money(H_FIX)}</span>${ic('chev')}</button>`:''}<h2>Growth</h2><div class="group"><div class="kv"><span>Monthly revenue</span><b data-h="mrr">${money(b.users*b.price)}</b></div><div class="kv"><span>New users / min</span><b data-h="sg">${R.sign.toFixed(2)}</b></div><div class="kv"><span>Cancellations / min</span><b data-h="ch">${R.churn.toFixed(2)}</b></div><div class="kv"><span>Server costs / min</span><b data-h="sv">${money(R.srv)}</b></div></div><p class="note">One hour in the game is one billing month.</p>`}
-  const prodRow=b.type==='saas'?'':`<h2>Product</h2><${b.type==='drop'?'button':'div'} class="item hx-prod" ${b.type==='drop'?`data-a="hprodpick" data-id="${b.id}"`:''}><span class="grow">${esc(hProd(b).n)}<br><small class="sub">Costs ${money(hProd(b).c)} · usually sells for ${money(hProd(b).s)}${R.trend?' · trending now':''}</small></span>${b.type==='drop'?`<span class="val">Change · ${money(40)}</span>`:''}${b.type==='drop'?ic('chev')+'</button>':'</div>'}`;
-  const lo=b.type==='saas'?3:hProd(b).c*1.05,hi=b.type==='saas'?99:hProd(b).s*3;
-  const price=`<h2>${b.type==='saas'?'Price per month':'Price'}</h2><div class="hx-price"><button class="icon-btn" data-a="hprice" data-id="${b.id}" data-d="-1" aria-label="Lower price">−</button><label class="field"><span class="sr">Price</span><input type="number" inputmode="decimal" id="hpi" min="${lo.toFixed(2)}" max="${hi.toFixed(2)}" step="0.5" value="${conv(b.price,'EUR',base()).toFixed(2)}"></label><button class="icon-btn" data-a="hprice" data-id="${b.id}" data-d="1" aria-label="Raise price">+</button></div>
-   <p class="note" data-h="pn">${hPriceNote(b)}</p>`;
+  const priceCtl=(i,val,lo,hi,label)=>`<div class="hx-price"><button class="icon-btn" data-a="hprice" data-id="${b.id}" data-i="${i}" data-d="-1" aria-label="Lower the price of ${esc(label)}">−</button><label class="field"><span class="sr">Price of ${esc(label)}</span><input type="number" inputmode="decimal" class="hpi" data-i="${i}" min="${conv(lo,'EUR',base()).toFixed(2)}" max="${conv(hi,'EUR',base()).toFixed(2)}" step="0.5" value="${conv(val,'EUR',base()).toFixed(2)}"></label><button class="icon-btn" data-a="hprice" data-id="${b.id}" data-i="${i}" data-d="1" aria-label="Raise the price of ${esc(label)}">+</button></div>`;
+  let prods='';
+  if(b.type==='drop'){const slots=hSlots(L);prods=`<div class="h2row"><h2>Products</h2><span class="pill">${b.items.length} of ${slots}</span></div>`+R.items.map((x,i)=>`<div class="hx-item"><div class="hx-it"><span class="cxart sm" style="--h:${hHue(x.P.id)}">${cxArt(x.P.cat)}</span><span class="grow"><b>${esc(x.P.n)}</b><small>${HCATS[x.P.cat]} · costs ${money(x.P.c)} · usually ${money(x.P.s)}${x.trend?' · <span class="hot">trending</span>':''}</small></span>${b.items.length>1?`<button class="icon-btn sm" data-a="hitemdel" data-id="${b.id}" data-i="${i}" aria-label="Stop selling ${esc(x.P.n)}">${ic('x')}</button>`:''}</div>${priceCtl(i,x.price,x.P.c*1.05,x.P.s*3,x.P.n)}<p class="note" data-h="pn${i}">${hItemNote(x)}</p></div>`).join('')
+    +`<div class="hx-funds">${b.items.length<slots?`<button class="btn ghost" data-a="hprodpick" data-id="${b.id}">${ic('plus')}Add a product</button>`:`<button class="btn ghost" data-a="hprodpick" data-id="${b.id}">${ic('swap')}Swap a product</button>`}<button class="btn ghost" data-a="cxopen" data-u="wholesail.crx">${cxLogoSm('wholesail')}Find products</button></div>${b.items.length>=slots&&slots<3?`<p class="note">You can sell ${slots+1} products at level ${slots===1?3:5}.</p>`:''}`}
+  else if(b.type==='brand'){const P=hProd(b);prods=`<h2>Product line</h2><div class="hx-item"><div class="hx-it"><span class="cxart sm" style="--h:${hHue(P.id)}">${cxArt(P.cat)}</span><span class="grow"><b>${esc(P.n)}</b><small>${HCATS[P.cat]} · costs ${money(P.c)} · usually ${money(P.s)}${R.trend?' · <span class="hot">trending</span>':''}</small></span></div>${priceCtl(0,b.price,P.c*1.05,P.s*3,P.n)}<p class="note" data-h="pn0">${hPriceNote(b)}</p></div>`}
+  else prods=`<h2>Price per month</h2>${priceCtl(0,b.price,3,99,'the app')}<p class="note" data-h="pn0">${hPriceNote(b)}</p>`;
+  const C=hCity(b.loc),fitCats=hCats(b).filter((v,i,a)=>a.indexOf(v)===i);
+  const loc=`<h2>Location</h2><button class="item hx-prod" data-a="hmove" data-id="${b.id}"><span class="grow">${esc(C.n)}<br><small class="sub">${Math.round(C.tax*100)}% tax · ${b.type==='saas'?'':`${money(C.ship)} shipping · ${C.days}-day delivery · `}${money(C.op)}/min to operate${b.type==='saas'?` · tech demand ${C.dem.tech.toFixed(1)}×`:` · demand ${fitCats.map(c=>HCATS[c].toLowerCase()+' '+C.dem[c].toFixed(1)+'×').join(', ')}`}</small></span><span class="val">Move</span>${ic('chev')}</button>`;
+  let site='';if(b.site){const sc=hSiteScore(b),L2=b.site.logo;site=`<h2>Website</h2><div class="hx-site"><span class="cxlogo" style="--lb:${L2.bg};--lf:${L2.fg}" data-shape="${L2.shape}">${esc(L2.text)}</span><span class="grow"><b>${esc(b.site.slug)}.crx</b><small>Site score ${sc.score}/100 · ${sc.score>=80?'converts well':sc.score>=55?'could sell more':'costing you sales'}</small>${hBar(sc.score/100,sc.score<55?'warn':'')}</span></div>
+   <div class="hx-funds"><button class="btn ghost" data-a="cxopen" data-u="storefront.crx/edit/${b.id}">${ic('studio')}Edit website</button><button class="btn ghost" data-a="cxopen" data-u="${b.site.slug}.crx">${ic('globe')}Visit</button></div>`}
   const adList=b.type==='saas'?HMKT:HADS,adK=b.type==='saas'?'mkt':'ads';
   const ads=`<h2>${b.type==='saas'?'Marketing':'Ads'}</h2><div class="seg hx-seg" role="group" aria-label="${b.type==='saas'?'Marketing':'Ad'} budget">${adList.map((a,i)=>`<button data-a="hads" data-id="${b.id}" data-i="${i}" aria-pressed="${b[adK]===i}">${a.n}<small>${a.m?money(a.m)+'/min':'Free'}</small></button>`).join('')}</div><p class="note">${b.type==='saas'?'Paid from the business balance. Each new user costs more as you grow.':'Paid from the business balance. Ads pause when it runs out.'}</p>`;
   const up=`<h2>Upgrades</h2><div class="group">${HUPG[b.type].map(g=>`<div class="item"><span class="grow">${esc(g.n)}<br><small class="sub">${esc(g.d)}</small></span>${b.u[g.id]?`<span class="pill ok">${ic('check')}Owned</span>`:L<g.l?`<span class="pill">${ic('lock')}L${g.l}</span>`:`<button class="btn sm" data-a="hupg" data-id="${b.id}" data-u="${g.id}">${money(g.c)}</button>`}</div>`).join('')}</div><p class="note">Upgrades are paid from your wallet.</p>`;
   const st=`<h2>All time</h2><div class="group"><div class="kv"><span>Sales</span><b>${money(b.st.rev)}</b></div><div class="kv"><span>Profit</span><b>${money(b.st.prof)}</b></div><div class="kv"><span>${b.type==='saas'?'Opened':'Orders'}</span><b>${b.type==='saas'?new Date(b.at).toLocaleDateString('en-GB'):b.st.sold.toLocaleString('en')}</b></div>${b.type==='drop'?`<div class="kv"><span>Refunded, not shipped in time</span><b>${b.st.lost.toLocaleString('en')}</b></div>`:''}</div>
    <button class="item danger hx-close" data-a="hsell" data-id="${b.id}"><span class="grow">Close ${esc(HTYPE[b.type].n.toLowerCase())}</span>${ic('chev')}</button>`;
-  return top+mid+prodRow+price+ads+up+st}
-function hPriceNote(b){const R=hRates(b,Date.now());if(b.type==='saas')return `${money(b.price)} a month. Higher prices bring fewer sign-ups and more cancellations.`;
-  const per=R.org+R.ad;return `You make ${money(R.margin)} per order${R.margin<0?' (a loss)':''}. About ${per.toFixed(2)} orders a minute at this price.`}
-function hQueue(b){const now=Date.now();return b.q.slice(0,6).map(o=>{const left=Math.max(0,H_EXP-(now-o.t)/1000);return `<li><span class="grow">${money(o.p)} · ${esc(hProd(b).n)}</span>${hBar(left/H_EXP,left<45?'warn':'')}<small>${Math.ceil(left)} s</small></li>`}).join('')+(b.q.length>6?`<li class="more">and ${b.q.length-6} more</li>`:'')}
-function hSheetLive(){const b=hFind(HX.sheet),el=$('#sh-body');if(!b||!$('#sheet').classList.contains('on')){HX.sheet=null;return}if(el.querySelector('#hpi')===document.activeElement)return;
+  return top+mid+prods+loc+site+ads+up+st}
+function hPriceNote(b){const R=hRates(b,Date.now());if(b.type==='saas')return `${money(b.price)} a month, ${Math.round(hCity(b.loc).tax*100)}% goes to tax. Higher prices bring fewer sign-ups and more cancellations.`;
+  const per=R.org+R.ad;return `You make ${money(R.margin)} per sale after product, ${money(R.ship)} shipping, ${money(R.tax)} tax and fees${R.margin<0?' (a loss)':''}. About ${per.toFixed(2)} sales a minute.`}
+const hItemNote=x=>`You make ${money(x.margin)} per order after product, ${money(x.ship)} shipping, ${money(x.tax)} tax and fees${x.margin<0?' (a loss)':''}. About ${(x.org+x.ad).toFixed(2)} orders a minute, ${x.days}-day delivery.`;
+const hHue=id=>Math.round(hSeed(id)*360);
+function hQueue(b){const now=Date.now();return b.q.slice(0,6).map(o=>{const left=Math.max(0,H_EXP-(now-o.t)/1000);return `<li><span class="grow">${money(o.p)} · ${esc((HP.find(p=>p.id===o.pr)||hProd(b)).n)}</span>${hBar(left/H_EXP,left<45?'warn':'')}<small>${Math.ceil(left)} s</small></li>`}).join('')+(b.q.length>6?`<li class="more">and ${b.q.length-6} more</li>`:'')}
+function hSheetLive(){const b=hFind(HX.sheet),el=$('#sh-body');if(!b||!$('#sheet').classList.contains('on')){HX.sheet=null;return}const ae=document.activeElement;if(ae&&ae.classList&&ae.classList.contains('hpi')&&el.contains(ae))return;
   const R=hRates(b,Date.now()),sig=hSheetSig(b);if(el.dataset.sig!==sig){if(Date.now()-lastActive>900)hBizSheet(b.id,true);return}
   hSet(el,'sbal',hShort(b.bal));hSet(el,'spm',money(hPerMin(b)));hSet(el,'s3',b.type==='saas'?Math.floor(b.users).toLocaleString('en'):b.type==='brand'?b.stock.toLocaleString('en'):Math.round(b.rep)+'/100');
-  if(b.type==='drop'){hSet(el,'sq',String(b.q.length));hSet(el,'sqb',b.q.length?`Ship ${b.q.length} order${b.q.length>1?'s':''}`:'No orders waiting');const ql=el.querySelector('[data-h="ql"]');if(ql)ql.innerHTML=hQueue(b);hSet(el,'pn',hPriceNote(b))}
+  if(b.type==='drop'){hSet(el,'sq',String(b.q.length));hSet(el,'sqb',b.q.length?`Ship ${b.q.length} order${b.q.length>1?'s':''}`:'No orders waiting');const ql=el.querySelector('[data-h="ql"]');if(ql)ql.innerHTML=hQueue(b);R.items.forEach((x,i)=>hSet(el,'pn'+i,hItemNote(x)))}
+  else hSet(el,'pn0',hPriceNote(b));
   if(b.type==='brand'){hSet(el,'stk',b.stock.toLocaleString('en'));hSet(el,'aw',b.aw.toFixed(2)+'×')}
   if(b.type==='saas'){hSet(el,'mrr',money(b.users*b.price));hSet(el,'sg',R.sign.toFixed(2));hSet(el,'ch',R.churn.toFixed(2));hSet(el,'sv',money(R.srv))}}
-const hSheetSig=b=>[b.q?b.q.length>0:'',b.out>Date.now(),b.bal>=.01,b.type==='brand'?b.stock>0:''].join();
-function hBizMount(el,b){el.dataset.sig=hSheetSig(b);const i=$('#hpi',el);if(i){const set=()=>{const v=parseFloat(i.value);if(!isFinite(v))return;hSetPrice(b,conv(v,base(),'EUR'))};i.addEventListener('change',set);i.addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();set();i.blur()}})}}
-function hSetPrice(b,eur){const lo=b.type==='saas'?3:hProd(b).c*1.05,hi=b.type==='saas'?99:hProd(b).s*3;b.price=Math.round(Math.min(hi,Math.max(lo,eur))*100)/100;save();
-  const i=$('#hpi');if(i)i.value=conv(b.price,'EUR',base()).toFixed(2);hSet($('#sh-body'),'pn',hPriceNote(b));hSet($('#sh-body'),'spm',money(hPerMin(b)))}
+const hSheetSig=b=>[b.q?b.q.length>0:'',b.out>Date.now(),b.bal>=.01,b.type==='brand'?b.stock>0:'',b.items?b.items.map(x=>x.p).join():'',b.loc].join();
+function hBizMount(el,b){el.dataset.sig=hSheetSig(b);$$('.hpi',el).forEach(i=>{const set=()=>{const v=parseFloat(i.value);if(!isFinite(v))return;hSetPrice(b,conv(v,base(),'EUR'),+i.dataset.i)};i.addEventListener('change',set);i.addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();set();i.blur()}})})}
+function hPriceBounds(b,i){if(b.type==='saas')return[3,99];const P=b.type==='drop'?(HP.find(p=>p.id===(b.items[i]||{}).p)||HP[0]):hProd(b);return[P.c*1.05,P.s*3]}
+const hGetPrice=(b,i)=>b.type==='drop'?(b.items[i]||b.items[0]).price:b.price;
+function hSetPrice(b,eur,i=0){const[lo,hi]=hPriceBounds(b,i),v=Math.round(Math.min(hi,Math.max(lo,eur))*100)/100;if(b.type==='drop'){if(!b.items[i])return;b.items[i].price=v}else b.price=v;save();
+  const el=$('#sh-body'),inp=el.querySelector(`.hpi[data-i="${i}"]`);if(inp)inp.value=conv(v,'EUR',base()).toFixed(2);
+  if(b.type==='drop'){const R=hRates(b,Date.now());hSet(el,'pn'+i,hItemNote(R.items[i]))}else hSet(el,'pn0',hPriceNote(b));hSet(el,'spm',money(hPerMin(b)))}
 function hOpenSheet(type){const T=HTYPE[type],L=hLvl(S.biz.xp);if(!T||L<T.l)return;const n=S.biz.list.filter(b=>b.type===type).length;if(n>=T.max(L))return toast('No free slot for another one yet');
-  const cat=type==='drop'?HP:type==='brand'?HBP:HAPP;let pick=(cat.find(p=>!p.l||p.l<=L)||cat[0]).id;
+  const cat=type==='drop'?hSourced():type==='brand'?HBP:HAPP;let pick=(cat.find(p=>!p.l||p.l<=L)||cat[0]).id;
   openSheet(T.n,`<p class="note" style="margin-top:0">${esc(T.d)}</p><label class="field"><span>Name</span><input id="hon" type="text" maxlength="24" value="${esc(n?T.def+' '+(n+1):T.def)}" autocomplete="off"></label>
    <span class="lbl">${type==='saas'?'What does the app do?':'What will you sell?'}</span><div class="group hx-pick">${cat.map(p=>{const lock=p.l&&p.l>L;return `<button class="item" data-a="hpick" data-id="${p.id}" ${lock?'disabled':''} aria-pressed="${p.id===pick}"><span class="grow">${esc(p.n)}${p.c?`<br><small class="sub">${lock?'Unlocks at level '+p.l:`Costs ${money(p.c)} · sells for about ${money(p.s)}`}</small>`:''}</span><span class="hx-radio"></span></button>`}).join('')}</div>
+   ${type==='drop'?`<p class="note">These are the products you’ve sourced. Find more on <button class="linkbtn" data-a="cxopen" data-u="wholesail.crx">wholesail.crx</button>.</p>`:''}
+   <label class="field"><span>Based in</span><select id="hloc">${HCITY.map(C=>`<option value="${C.id}">${esc(C.n)} · ${Math.round(C.tax*100)}% tax${type==='saas'?'':' · '+money(C.ship)+' shipping'} · ${money(C.op)}/min</option>`).join('')}</select></label>
    <button class="btn" id="hgo" style="margin-top:18px">Open for ${money(T.cost)}</button><p class="note">Paid from your wallet. You have ${money(hWallet())}.</p>`,el=>{
    el.addEventListener('click',e=>{const t=e.target.closest('[data-a="hpick"]');if(!t)return;e.stopPropagation();pick=t.dataset.id;$$('[data-a="hpick"]',el).forEach(x=>x.setAttribute('aria-pressed',x.dataset.id===pick))},true);
    $('#hgo',el).addEventListener('click',()=>{const nm=$('#hon',el).value.trim().slice(0,24)||T.def;if(S.biz.list.length>=6)return toast('You run as many businesses as you can');if(!hPay(T.cost,'Opened '+nm,'Business'))return;
      const b={id:uid(),type,name:nm,bal:0,u:{},st:{rev:0,prof:0,sold:0,lost:0},at:Date.now()};
-     if(type==='saas'){Object.assign(b,{app:pick,price:12,mkt:1,users:0,out:0})}else{const P=cat.find(p=>p.id===pick);Object.assign(b,{prod:P.id,price:P.s,ads:0})}
-     if(type==='drop')Object.assign(b,{rep:50,q:[]});if(type==='brand')Object.assign(b,{stock:0,aw:1});
-     S.biz.list.push(b);logEv('Opened '+nm);hAch();save();closeSheet(true);render();hBizSheet(b.id);toast(type==='brand'?'Open! Buy stock to start selling':type==='saas'?'Launched! Add funds for marketing':'Open! Orders will start coming in')})})}
-function hProdSheet(id){const b=hFind(id);if(!b)return;const L=hLvl(S.biz.xp),cat=b.type==='drop'?HP:HBP;
-  if(b.type==='brand')return toast('A brand keeps its product line. Open another brand to sell something else');
-  openSheet('Change product',`<p class="note" style="margin-top:0">A new product page costs ${money(40)} from your wallet. Orders waiting to ship keep their old product.</p><div class="group">${cat.map(p=>{const lock=p.l>L;return `<button class="item" data-a="hprodset" data-id="${b.id}" data-p="${p.id}" ${lock||p.id===b.prod?'disabled':''}><span class="grow">${esc(p.n)}<br><small class="sub">${lock?'Unlocks at level '+p.l:`Costs ${money(p.c)} · sells for about ${money(p.s)}`}${S.biz.tr&&S.biz.tr.p===p.id&&S.biz.tr.until>Date.now()?' · trending now':''}</small></span>${p.id===b.prod?'<span class="pill ok">Selling</span>':lock?`<span class="pill">${ic('lock')}L${p.l}</span>`:ic('chev')}</button>`}).join('')}</div>`)}
+     b.loc=HCITY.some(c=>c.id===$('#hloc',el).value)?$('#hloc',el).value:'halden';
+     if(type==='saas')Object.assign(b,{app:pick,price:12,mkt:1,users:0,out:0});else{const P=cat.find(p=>p.id===pick)||cat[0];if(type==='drop')Object.assign(b,{items:[{p:P.id,price:P.s}],ads:0,rep:50,q:[]});else Object.assign(b,{prod:P.id,price:P.s,ads:0,stock:0,aw:1})}
+     if(type!=='saas')b.site=hSiteDefault(b);
+     S.biz.list.push(b);hFixSlugs(S.biz.list);logEv('Opened '+nm);hAch();save();closeSheet(true);render();hBizSheet(b.id);toast(type==='brand'?'Open! Buy stock to start selling':type==='saas'?'Launched! Add funds for marketing':'Open! Orders will start coming in')})})}
+const hSourced=()=>HP.filter(p=>p.l<=2||S.biz.src.includes(p.id));
+function hProdSheet(id){const b=hFind(id);if(!b||b.type!=='drop')return;const L=hLvl(S.biz.xp),slots=hSlots(L),add=b.items.length<slots,have=b.items.map(x=>x.p);
+  const list=hSourced().filter(p=>!have.includes(p.id));
+  openSheet(add?'Add a product':'Swap a product',`<p class="note" style="margin-top:0">${add?'Adding':'Swapping in'} a product page costs ${money(40)} from your wallet. You can only sell products you’ve sourced on <button class="linkbtn" data-a="cxopen" data-u="wholesail.crx">wholesail.crx</button>.</p>
+   ${add?'':`<span class="lbl">Replace</span><div class="seg hx-seg" role="group" aria-label="Product to replace">${b.items.map((x,i)=>`<button data-swap="${i}" aria-pressed="${i===b.items.length-1}">${esc((HP.find(p=>p.id===x.p)||HP[0]).n)}</button>`).join('')}</div>`}
+   <span class="lbl">With</span><div class="group">${list.map(p=>{const tr=S.biz.tr&&S.biz.tr.p===p.id&&S.biz.tr.until>Date.now(),best=hBestCities(p);return `<button class="item" data-a="hprodset" data-id="${b.id}" data-p="${p.id}"><span class="cxart sm" style="--h:${hHue(p.id)}">${cxArt(p.cat)}</span><span class="grow">${esc(p.n)}<br><small class="sub">${HCATS[p.cat]} · costs ${money(p.c)} · sells for about ${money(p.s)}${tr?' · trending now':''} · best in ${best.map(c=>c.n).join(', ')}</small></span>${ic('chev')}</button>`}).join('')||'<div class="item"><span class="grow sub">No other sourced products yet.</span></div>'}</div>
+   <button class="btn ghost" style="margin-top:12px" data-a="cxopen" data-u="wholesail.crx">${cxLogoSm('wholesail')}Find more on Wholesail</button>`,el=>{let sw=b.items.length-1;el.addEventListener('click',e=>{const t=e.target.closest('[data-swap]');if(!t)return;sw=+t.dataset.swap;$$('[data-swap]',el).forEach(x=>x.setAttribute('aria-pressed',x===t))});HX.swap=()=>add?-1:sw;return()=>{HX.swap=null}})}
+function hMoveSheet(id){const b=hFind(id);if(!b)return;const fee={drop:150,brand:1000,saas:3000}[b.type],cats=hCats(b).filter((v,i,a)=>a.indexOf(v)===i);
+  const fit=C=>b.type==='saas'?C.dem.tech*(1-C.tax):cats.reduce((t,c)=>t+C.dem[c],0)/cats.length*(1-C.tax)*(1-.04*C.days);
+  const ranked=HCITY.map(C=>({C,f:fit(C)})).sort((x,y)=>y.f-x.f),top=ranked[0].f;
+  openSheet('Move '+b.name,`<p class="note" style="margin-top:0">Moving costs ${money(fee)} from your wallet. Taxes, shipping, running costs and demand change with the city. Compare every city on <button class="linkbtn" data-a="cxopen" data-u="atlas.crx">atlas.crx</button>.</p><div class="group">${ranked.map(({C,f})=>`<button class="item" data-a="hmoveto" data-id="${b.id}" data-c="${C.id}" ${C.id===b.loc?'disabled':''}><span class="grow">${esc(C.n)}${f>=top-1e-9?' <span class="pill ok">Best fit</span>':''}<br><small class="sub">${Math.round(C.tax*100)}% tax · ${b.type==='saas'?'':`${money(C.ship)} shipping · ${C.days} days · `}${money(C.op)}/min · ${b.type==='saas'?'tech '+C.dem.tech.toFixed(1)+'×':cats.map(c=>HCATS[c].toLowerCase()+' '+C.dem[c].toFixed(1)+'×').join(', ')}</small></span>${C.id===b.loc?'<span class="pill">Here now</span>':hBar(f/top)}</button>`).join('')}</div>`)}
 function hAmountSheet(id,mode){const b=hFind(id);if(!b)return;const max=mode==='wd'?b.bal:hWallet();const B=base();
   openSheet(mode==='wd'?'Withdraw to wallet':'Add funds',`<p class="note" style="margin-top:0">${mode==='wd'?`${esc(b.name)} has ${money(b.bal)}.`:`Move money from your wallet into ${esc(b.name)} for ${b.type==='saas'?'marketing':b.type==='brand'?'stock and ads':'ads and wages'}. You have ${money(hWallet())}.`}</p>
    <label class="field"><span>Amount (${B})</span><input id="hamt" type="number" inputmode="decimal" min="0.01" step="0.01" value="${conv(Math.floor(max*100)/100,'EUR',B).toFixed(2)}"></label>
@@ -2145,13 +2473,18 @@ Object.assign(A,{
  hship:t=>{const b=hFind(t.dataset.id);if(!b||!b.q.length)return;const n=b.q.length;while(b.q.length)hFulfil(b,b.q.shift(),false);hAch();save();toast(`Shipped ${n} order${n>1?'s':''}`);hBizSheet(b.id,true)},
  hwd:t=>hAmountSheet(t.dataset.id,'wd'),hadd:t=>hAmountSheet(t.dataset.id,'add'),
  hads:t=>{const b=hFind(t.dataset.id);if(!b)return;b[b.type==='saas'?'mkt':'ads']=Math.max(0,Math.min(3,+t.dataset.i|0));save();hBizSheet(b.id,true)},
- hprice:t=>{const b=hFind(t.dataset.id);if(!b)return;const step=b.type==='saas'?1:b.price<20?.5:1;hSetPrice(b,b.price+step*(+t.dataset.d))},
+ hprice:t=>{const b=hFind(t.dataset.id);if(!b)return;const i=+t.dataset.i||0,cur=hGetPrice(b,i),step=b.type==='saas'?1:cur<20?.5:1;hSetPrice(b,cur+step*(+t.dataset.d),i)},
  hupg:t=>{const b=hFind(t.dataset.id),g=b&&HUPG[b.type].find(x=>x.id===t.dataset.u);if(!g||b.u[g.id]||hLvl(S.biz.xp)<g.l)return;if(!hPay(g.c,g.n+' · '+b.name,'Business'))return;b.u[g.id]=true;logEv(`Bought ${g.n} for ${b.name}`);hAch();save();toast(g.n+' bought');hBizSheet(b.id,true)},
  hstock:t=>{const b=hFind(t.dataset.id);if(!b)return;const q=+t.dataset.q,f={100:1,500:.8,2000:.65}[q];if(!f)return;const c=q*hProd(b).c*f;if(b.stock+q>hCap(b))return toast('Not enough room in the warehouse');
    if(b.bal+1e-9<c)return toast(`${b.name} needs ${money(c)}. Add funds first`);b.bal-=c;b.stock+=q;save();toast(`${q.toLocaleString('en')} units on the way to the warehouse`);hBizSheet(b.id,true)},
  hfix:t=>{const b=hFind(t.dataset.id);if(!b||!(b.out>Date.now()))return;if(!hPay(H_FIX,'Server fix · '+b.name,'Business'))return;b.out=0;save();toast('Servers are back up');hBizSheet(b.id,true)},
  hprodpick:t=>hProdSheet(t.dataset.id),
- hprodset:t=>{const b=hFind(t.dataset.id),P=HP.find(p=>p.id===t.dataset.p);if(!b||!P||P.l>hLvl(S.biz.xp)||P.id===b.prod)return;if(!hPay(40,'Product page · '+b.name,'Business'))return;b.prod=P.id;b.price=P.s;logEv(`${b.name} now sells ${P.n}`);save();toast('Now selling '+P.n);hBizSheet(b.id)},
+ hprodset:t=>{const b=hFind(t.dataset.id),P=HP.find(p=>p.id===t.dataset.p);if(!b||b.type!=='drop'||!P||!hSourced().includes(P)||b.items.some(x=>x.p===P.id))return;const L=hLvl(S.biz.xp),i=HX.swap?HX.swap():-1;
+   if(i<0&&b.items.length>=hSlots(L))return toast('No free product slot');if(!hPay(40,'Product page · '+b.name,'Business'))return;
+   if(i<0)b.items.push({p:P.id,price:P.s});else b.items[Math.min(i,b.items.length-1)]={p:P.id,price:P.s};logEv(`${b.name} now sells ${P.n}`);save();toast('Now selling '+P.n);hBizSheet(b.id)},
+ hitemdel:t=>{const b=hFind(t.dataset.id),i=+t.dataset.i;if(!b||b.type!=='drop'||b.items.length<2||!b.items[i])return;const P=HP.find(p=>p.id===b.items[i].p);b.items.splice(i,1);save();toast('Stopped selling '+(P?P.n:'it'));hBizSheet(b.id,true)},
+ hmove:t=>hMoveSheet(t.dataset.id),
+ hmoveto:t=>{const b=hFind(t.dataset.id),C=HCITY.find(c=>c.id===t.dataset.c);if(!b||!C||C.id===b.loc)return;const fee={drop:150,brand:1000,saas:3000}[b.type];if(!hPay(fee,`Moved ${b.name} to ${C.n}`,'Business'))return;b.loc=C.id;logEv(`Moved ${b.name} to ${C.n}`);save();toast(`${b.name} is now based in ${C.n}`);hBizSheet(b.id)},
  hsell:t=>{const b=hFind(t.dataset.id);if(!b)return;const back=HTYPE[b.type].cost*.3+b.bal;
    openSheet('Close '+b.name+'?',`<p class="note" style="margin-top:0">You get back ${money(back)}: its balance plus 30% of what it cost to open. ${b.q&&b.q.length?'Orders waiting to ship are refunded. ':''}This can’t be undone.</p><button class="btn bad" id="hsx" style="margin-top:12px">Close it</button><button class="btn ghost" style="margin-top:10px" data-a="hbiz" data-id="${b.id}">Keep it</button>`,el=>{
      $('#hsx',el).addEventListener('click',()=>{S.biz.list=S.biz.list.filter(x=>x!==b);hCredit(back,'Closed '+b.name,'Income');logEv('Closed '+b.name);save();closeSheet();render();toast(`${b.name} closed. ${money(back)} is in your wallet`)})})}
@@ -2166,6 +2499,228 @@ function hBoot(){if(!S.biz||typeof S.biz!=='object')S.biz=hNew();const away=hCat
   HX.celebrate.splice(0).forEach((c,i)=>setTimeout(()=>toast(c),2600*(i+1)));
   if(rows.length&&S.biz.list.length+S.biz.gigs>0)setTimeout(()=>{if(S&&!$('#sheet').classList.contains('on')&&$('#onb').hidden&&!$('#tour')&&$('#lock').classList.contains('off'))openSheet('While you were away',`<div class="group">${rows.join('')}</div>${what?`<p class="hx-what">${esc(what)}</p>`:''}<button class="btn" style="margin-top:16px" data-a="tab" data-v="hustle">Open Hustle</button>`)},700)}
 /* HUSTLE END */
+/* CROWEX START */
+/* ---------- Crowex Web: a fictional internet inside Nocta ----------
+   Addresses end in .crx. Pages are drawn here, not loaded from anywhere. On desktop, a normal address
+   (duckduckgo.com) still opens the real private browser; on phones it opens in the phone's browser. */
+const CX={hist:[],i:-1,url:'',mode:'crx',scroll:{},last:0};
+const CXS={
+ crowex:{n:'Crowex',tag:'Search the fictional web',c:'#e9e6df',bg:'#0b0b0d'},
+ wholesail:{n:'Wholesail',tag:'Wholesale for the rest of us',c:'#ff8a3d',bg:'#14100c'},
+ vaultique:{n:'Vaultique',tag:'Rare things for people with rare money',c:'#d8b56a',bg:'#0f0d09',cats:['watch','card','sneaker','fashion']},
+ revvo:{n:'Revvo',tag:'Cars you can’t park anywhere',c:'#ff4d3d',bg:'#120808',cats:['car']},
+ keyhaus:{n:'Keyhaus',tag:'Homes, lofts and one island',c:'#6fb7ff',bg:'#0a0f16',cats:['home']},
+ jetsetr:{n:'Jetsetr',tag:'Above it all, literally',c:'#9fd8d0',bg:'#08100f',cats:['jet','yacht']},
+ atlas:{n:'Atlas',tag:'Every city, honestly rated',c:'#a7e07b',bg:'#0b110a'},
+ storefront:{n:'Storefront',tag:'Your store, your site',c:'#c9b8ff',bg:'#0e0b16'}};
+const CXCAT={watch:'Watches',card:'Collector cards',sneaker:'Sneakers',fashion:'Fashion',car:'Cars',home:'Homes',jet:'Jets',yacht:'Yachts'};
+const CROW='<svg class="crow" viewBox="0 0 24 24" aria-hidden="true"><path d="M2.6 15.2c2.6-.2 4.8-1.3 6.5-3.3C10.8 9.6 12.9 7.6 15.7 7.3c1.3-.1 2.4.2 3.2.9l2.7-.6-1.9 1.7c.3.6.4 1.3.3 2-.4 3.4-3.5 5.7-7.1 6.2l1.7 3.4h-1.6l-1.6-3.2-1.5.1 1.1 3.1H9.6l-1.3-3.2c-2.4-.3-4.4-1.2-5.7-2.5z"/><circle cx="16.7" cy="9.6" r=".85" class="eye"/></svg>';
+/* line art for categories, drawn on a hue tile */
+const CXART={
+ tech:'<rect x="15" y="8" width="18" height="32" rx="4"/><path d="M21 34h6"/>',
+ home:'<path d="M10 24l14-12 14 12M14 21v16h20V21"/><path d="M21 37v-8h6v8"/>',
+ beauty:'<rect x="19" y="18" width="10" height="21" rx="3"/><path d="M21 18v-5a3 3 0 0 1 6 0v5"/>',
+ fashion:'<path d="M17 10l-7 5 3 6 4-2v19h14V19l4 2 3-6-7-5c-1 3-3.5 4.5-7 4.5S18 13 17 10z"/>',
+ fitness:'<path d="M8 20v8M13 16v16M35 16v16M40 20v8M13 24h22"/>',
+ pets:'<circle cx="17" cy="17" r="3"/><circle cx="31" cy="17" r="3"/><circle cx="12" cy="25" r="2.6"/><circle cx="36" cy="25" r="2.6"/><path d="M24 23c-5 0-9 6-9 10 0 3 3 4 9 2 6 2 9 1 9-2 0-4-4-10-9-10z"/>',
+ outdoor:'<path d="M6 38l14-24 8 13 5-7 9 18z"/><circle cx="35" cy="12" r="3"/>',
+ luxury:'<path d="M12 18l6-7h12l6 7-12 19z"/><path d="M12 18h24M20 11l4 7 4-7M24 18v19"/>',
+ watch:'<circle cx="24" cy="24" r="10"/><path d="M19 15l1.5-7h7l1.5 7M19 33l1.5 7h7l1.5-7M24 18v6l4 3"/>',
+ card:'<rect x="13" y="8" width="22" height="32" rx="3"/><path d="M24 16l3 5 5 .8-3.6 3.6.9 5.3L24 28l-4.3 2.7.9-5.3L17 21.8l5-.8z"/>',
+ sneaker:'<path d="M6 32c0-4 1-9 3-12l6 4c2-3 4-5 6-6 2 4 7 8 14 9 5 1 7 3 7 5v2H6z"/><path d="M6 34h36"/>',
+ car:'<path d="M6 30v-5l4-1 5-6c1-1 2-2 4-2h10c2 0 3 1 4 2l5 6 4 1v5z"/><circle cx="14" cy="31" r="3.5"/><circle cx="34" cy="31" r="3.5"/>',
+ house:'<path d="M8 22L24 9l16 13M12 19v19h24V19"/><rect x="20" y="27" width="8" height="11"/><path d="M15 24h4v4h-4zM29 24h4v4h-4z"/>',
+ jet:'<path d="M6 26l10-1 6-11h4l-3 10 13-1 4-5h3l-2 7 2 7h-3l-4-5-13-1 3 10h-4l-6-11-10-1z"/>',
+ yacht:'<path d="M6 30h36l-5 7H11z"/><path d="M12 30l4-8h18l4 8M18 22l3-6h8l3 6M24 16v-6"/>'};
+const cxArt=cat=>`<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${CXART[cat==='home'&&false?'house':cat]||CXART.tech}</svg>`;
+const cxAssetArt=A=>`<span class="cxart" style="--h:${A.hue}">${cxArt(A.cat==='home'?'house':A.cat)}</span>`;
+const cxLogo=k=>`<span class="cxl cxl-${k}" aria-hidden="true">${k==='crowex'?CROW:esc(CXS[k].n[0])}</span>`;
+const cxLogoSm=k=>`<span class="cxl sm cxl-${k}" aria-hidden="true">${k==='crowex'?CROW:esc(CXS[k].n[0])}</span>`;
+const cxA=(u,html,cls='')=>`<a href="#" class="${cls}" data-cx="${esc(u)}">${html}</a>`;
+const cxStars=v=>{const n=Math.max(0,Math.min(5,v));return `<span class="cxstars" aria-label="${n.toFixed(1)} out of 5">${[1,2,3,4,5].map(i=>`<i class="${n>=i-.25?'on':n>=i-.75?'half':''}"></i>`).join('')}</span>`};
+const cxPct=v=>`<span class="cxchg ${v>=0?'up':'down'}">${v>=0?'▲':'▼'} ${Math.abs(v*100).toFixed(1)}%</span>`;
+const cxChg=(A,h=6)=>{const t=Date.now();return hVal(A,t)/hVal(A,t-h*36e5)-1};
+function cxSpark(A){const t=Date.now(),pts=[];for(let i=24;i>=0;i--)pts.push(hVal(A,t-i*1800e3));const lo=Math.min(...pts),hi=Math.max(...pts),r=hi-lo||1;
+  const d=pts.map((v,i)=>`${(i/24*100).toFixed(1)},${(36-(v-lo)/r*32).toFixed(1)}`).join(' ');return `<svg class="cxspark ${pts[24]>=pts[0]?'up':'down'}" viewBox="0 0 100 40" preserveAspectRatio="none" aria-hidden="true"><polyline points="${d}"/></svg>`}
+
+/* ---------- addresses ---------- */
+function cxNorm(v){v=String(v||'').trim();if(!v)return 'crowex.crx';const s=v.replace(/^crowex:\/\//i,'').replace(/^https?:\/\//i,'');
+  const host=s.split(/[/?#]/)[0].toLowerCase();
+  if(/\.crx$/.test(host))return s.replace(/^[^/?#]+/,host);
+  if(!/[\s.]/.test(s)&&(CXS[host]||S.biz.list.some(b=>b.site&&b.site.slug===host)))return host+'.crx'+s.slice(host.length);
+  return null}
+const cxIsReal=v=>{v=String(v||'').trim();return !cxNorm(v)&&!/\s/.test(v)&&(/^(https?:\/\/)?[a-z0-9-]+(\.[a-z0-9-]+)+(:\d+)?([/?#].*)?$/i.test(v)||/^(https?:\/\/)?(localhost|127\.0\.0\.1)(:\d+)?([/?#].*)?$/i.test(v))&&!/\.crx(\/|$)/i.test(v)};
+function cxGo(v,push=true){if(!S)return;const n=cxNorm(v);
+  if(!n){if(cxIsReal(v)||/^https?:\/\//i.test(v)){const u=toURL(v);if(DESK){CX.mode='web';bNav(u);return}try{window.open(u,'_blank','noopener,noreferrer')}catch(e){}toast('Opened in your browser');return}
+    return cxGo('crowex.crx/search?q='+encodeURIComponent(String(v).trim()),push)}
+  if(CX.url)CX.scroll[CX.url]=($('#cxp')||{}).scrollTop||0;
+  if(push){CX.hist=CX.hist.slice(0,CX.i+1);if(CX.hist[CX.i]!==n){CX.hist.push(n);if(CX.hist.length>60)CX.hist.shift();CX.i=CX.hist.length-1}}
+  CX.url=n;CX.mode='crx';cxShow();cxRender(true)}
+function cxShow(){const p=$('#cxp');if(p)p.hidden=false;if(BR.wv)BR.wv.style.visibility='hidden';const er=$('#berr');if(er)er.hidden=true;CX.mode='crx';if(DESK)bChrome();else cxChrome()}
+function cxParse(u){const m=/^([^/?#]+)([^?#]*)(\?[^#]*)?/.exec(u)||[];const host=(m[1]||'').replace(/\.crx$/,''),path=(m[2]||'').split('/').filter(Boolean).map(x=>{try{return decodeURIComponent(x)}catch(e){return x}}),q=new URLSearchParams((m[3]||'').slice(1));return{host,path,q}}
+function cxRoute(u){const {host,path,q}=cxParse(u);
+  if(host==='crowex')return path[0]==='search'?cxSearch(q.get('q')||''):path[0]==='vault'?cxVault():cxHome();
+  if(host==='wholesail')return path[0]==='p'&&HP.some(p=>p.id===path[1])?cxProduct(path[1]):cxWholesail(q.get('cat')||'');
+  if(CXS[host]&&CXS[host].cats)return path[0]==='i'&&HAS.some(a=>a.k===path[1]&&a.site===host)?cxItem(path[1]):cxShop(host,q.get('cat')||'');
+  if(host==='atlas')return cxAtlas();
+  if(host==='storefront')return path[0]==='edit'&&hFind(path[1])?cxBuilder(path[1]):cxStorefront();
+  const b=S.biz.list.find(x=>x.site&&x.site.slug===host);if(b)return cxStoreSite(b);
+  return cx404(host)}
+function cxRender(fresh){const p=$('#cxp');if(!p||!S)return;const pg=cxRoute(CX.url);CX.live=!!pg.live;
+  p.innerHTML=`<div class="cxpage cxs-${pg.site||'none'}" style="--cxc:${(CXS[pg.site]||{}).c||'#e9e6df'};--cxbg:${(CXS[pg.site]||{}).bg||'#0b0b0d'}">${pg.html}</div>`;
+  p.scrollTop=fresh?(CX.scroll[CX.url]||0):p.scrollTop;if(fresh&&!CX.scroll[CX.url])p.scrollTop=0;
+  pg.mount&&pg.mount(p);CX.title=pg.title||'Crowex';if(DESK)bChrome();else cxChrome()}
+function cxRefresh(){const p=$('#cxp');if(!p||CX.mode!=='crx')return;const ae=document.activeElement;if(ae&&p.contains(ae)&&/^(INPUT|TEXTAREA|SELECT)$/.test(ae.tagName))return;const y=p.scrollTop;cxRender(false);p.scrollTop=y}
+function cxTick(){if(cur!=='browse'||CX.mode!=='crx'||!CX.live)return;const now=Date.now();if(now-CX.last<8000||now-lastActive<2500)return;CX.last=now;cxRefresh()}
+/* phone/web chrome (desktop uses bChrome) */
+function cxChrome(){const u=$('#burl');if(u&&document.activeElement!==u)u.value=CX.url;const b=$('#bw [data-a=bback]'),f=$('#bw [data-a=bfwd]');if(b)b.disabled=CX.i<=0;if(f)f.disabled=CX.i>=CX.hist.length-1;const sec=$('#bsec');if(sec){sec.className='bsec crx';sec.title='Crowex site'}if(cur==='browse')document.title=(CX.title||'Crowex')+' · Nocta'}
+
+/* ---------- pages ---------- */
+const cxHead=(k,extra='')=>`<header class="cxhd">${cxA(k+'.crx',`${cxLogo(k)}<span><b>${esc(CXS[k].n)}</b><small>${esc(CXS[k].tag)}</small></span>`,'cxbrand')}${extra}</header>`;
+const cxFoot=k=>`<footer class="cxft"><span>${cxLogoSm(k)}${esc(CXS[k].n)} · ${esc(k)}.crx</span><span>A fictional site on Crowex Web. Sample money only.</span></footer>`;
+function cxHome(){const H=S.biz,now=Date.now(),L=hLvl(H.xp);const tr=H.tr&&H.tr.until>now?hProdById(H.tr.p):null;
+  const movers=HAS.map(A=>({A,c:cxChg(A)})).sort((a,b)=>Math.abs(b.c)-Math.abs(a.c)).slice(0,4);
+  const mine=H.list.filter(b=>b.site);
+  return{site:'crowex',title:'Crowex',live:true,html:`<div class="cxhome">
+   <div class="cxhero"><span class="cxbig">${CROW}</span><h1>crowex</h1><form class="cxsearch" id="cxsf" role="search"><svg class="i"><use href="#i-search"/></svg><input id="cxq" type="search" placeholder="Search products, watches, homes, sites…" autocomplete="off" enterkeyhint="search" aria-label="Search Crowex"></form></div>
+   <div class="cxtiles">${Object.keys(CXS).filter(k=>k!=='crowex').map(k=>cxA(k+'.crx',`${cxLogo(k)}<b>${esc(CXS[k].n)}</b><small>${esc(CXS[k].tag)}</small>`,'cxtile')).join('')}${cxA('crowex.crx/vault',`<span class="cxl cxl-vault">${ic('lock')}</span><b>My vault</b><small>Net worth ${hShort(hNet())}</small>`,'cxtile')}</div>
+   <div class="cxcols"><section><h2>Trending on Wholesail</h2><div class="cxlist">${(tr?[tr]:[]).concat(HP.filter(p=>p.l<=L&&(!tr||p.id!==tr.id)).sort((a,b)=>b.r*b.s-a.r*a.s).slice(0,tr?3:4)).map(P=>cxA('wholesail.crx/p/'+P.id,`<span class="cxart sm" style="--h:${hHue(P.id)}">${cxArt(P.cat)}</span><span class="grow"><b>${esc(P.n)}</b><small>${HCATS[P.cat]} · from ${money(P.c)}${tr&&P.id===tr.id?' · <span class="hot">trending now</span>':''}</small></span>${ic('chev')}`,'cxrow')).join('')}</div></section>
+   <section><h2>Market movers · 6 h</h2><div class="cxlist">${movers.map(({A,c})=>cxA(A.site+'.crx/i/'+A.k,`${cxAssetArt(A)}<span class="grow"><b>${esc(A.b)} ${esc(A.n)}</b><small>${CXCAT[A.cat]} · ${hShort(hVal(A))}</small></span>${cxPct(c)}`,'cxrow')).join('')}</div></section></div>
+   ${mine.length?`<section><h2>Your sites</h2><div class="cxlist">${mine.map(b=>{const sc=hSiteScore(b).score;return cxA(b.site.slug+'.crx',`<span class="cxlogo" style="--lb:${b.site.logo.bg};--lf:${b.site.logo.fg}" data-shape="${b.site.logo.shape}">${esc(b.site.logo.text)}</span><span class="grow"><b>${esc(b.site.slug)}.crx</b><small>${esc(b.name)} · score ${sc}/100</small></span>${ic('chev')}`,'cxrow')}).join('')}</div></section>`:''}
+   <p class="cxnote">Crowex is a fictional web. Everything here is part of the Nocta game and uses sample money.${DESK?' Type a normal address, like duckduckgo.com, to open the real private browser.':' Normal addresses open in your phone’s browser.'}</p></div>`,
+   mount:el=>{const f=$('#cxsf',el);if(f)f.addEventListener('submit',e=>{e.preventDefault();const v=$('#cxq',el).value.trim();if(v)cxGo(cxNorm(v)?v:'crowex.crx/search?q='+encodeURIComponent(v))})}}}
+function cxSearch(q){const t=q.toLowerCase().trim(),m=x=>x.toLowerCase().includes(t);const L=hLvl(S.biz.xp);
+  const sites=Object.keys(CXS).filter(k=>m(k)||m(CXS[k].n)||m(CXS[k].tag)),prods=HP.filter(p=>m(p.n)||m(HCATS[p.cat])),assets=HAS.filter(A=>m(A.b)||m(A.n)||m(CXCAT[A.cat])),cities=HCITY.filter(C=>m(C.n)),stores=S.biz.list.filter(b=>b.site&&(m(b.site.slug)||m(b.name)));
+  const n=sites.length+prods.length+assets.length+cities.length+stores.length;
+  const sec=(h,arr,f)=>arr.length?`<section><h2>${h}</h2><div class="cxlist">${arr.map(f).join('')}</div></section>`:'';
+  return{site:'crowex',title:`${q} · Crowex search`,html:`<div class="cxhome"><div class="cxbar">${cxA('crowex.crx',`<span class="cxbig sm">${CROW}</span><b>crowex</b>`,'cxbrand')}<form class="cxsearch sm" id="cxsf" role="search"><svg class="i"><use href="#i-search"/></svg><input id="cxq" type="search" value="${esc(q)}" autocomplete="off" aria-label="Search Crowex"></form></div>
+   <p class="cxnote">${n?`${n} result${n>1?'s':''} for “${esc(q)}”`:`Nothing on Crowex matches “${esc(q)}”. Try “watch”, “lamp”, “villa” or a city.`}</p>
+   ${sec('Sites',sites,k=>cxA(k+'.crx',`${cxLogo(k)}<span class="grow"><b>${esc(CXS[k].n)}</b><small>${k}.crx · ${esc(CXS[k].tag)}</small></span>${ic('chev')}`,'cxrow'))}
+   ${sec('Your sites',stores,b=>cxA(b.site.slug+'.crx',`<span class="cxlogo" style="--lb:${b.site.logo.bg};--lf:${b.site.logo.fg}" data-shape="${b.site.logo.shape}">${esc(b.site.logo.text)}</span><span class="grow"><b>${esc(b.site.slug)}.crx</b><small>${esc(b.name)}</small></span>${ic('chev')}`,'cxrow'))}
+   ${sec('Products on Wholesail',prods,P=>cxA('wholesail.crx/p/'+P.id,`<span class="cxart sm" style="--h:${hHue(P.id)}">${cxArt(P.cat)}</span><span class="grow"><b>${esc(P.n)}</b><small>${HCATS[P.cat]} · ${P.l>L?'unlocks at level '+P.l:'costs '+money(P.c)}</small></span>${ic('chev')}`,'cxrow'))}
+   ${sec('For sale',assets,A=>cxA(A.site+'.crx/i/'+A.k,`${cxAssetArt(A)}<span class="grow"><b>${esc(A.b)} ${esc(A.n)}</b><small>${CXCAT[A.cat]} on ${CXS[A.site].n} · ${hShort(hVal(A))}</small></span>${ic('chev')}`,'cxrow'))}
+   ${sec('Cities',cities,C=>cxA('atlas.crx',`<span class="cxl cxl-atlas">${esc(C.n[0])}</span><span class="grow"><b>${esc(C.n)}</b><small>${Math.round(C.tax*100)}% tax · ${esc(C.d)}</small></span>${ic('chev')}`,'cxrow'))}</div>`,
+   mount:el=>{const f=$('#cxsf',el);if(f)f.addEventListener('submit',e=>{e.preventDefault();const v=$('#cxq',el).value.trim();if(v)cxGo(cxNorm(v)?v:'crowex.crx/search?q='+encodeURIComponent(v))})}}}
+
+/* Wholesail: the supplier you find products on */
+const cxSrcFee=P=>P.l<=2?0:20*P.l;
+function cxWholesail(cat){const L=hLvl(S.biz.xp),tr=S.biz.tr&&S.biz.tr.until>Date.now()?S.biz.tr.p:'';
+  const list=HP.filter(p=>!cat||p.cat===cat).sort((a,b)=>(a.l>L)-(b.l>L)||(b.id===tr)-(a.id===tr)||a.l-b.l||b.r*b.s-a.r*a.s);
+  return{site:'wholesail',title:'Wholesail · '+(cat?HCATS[cat]:'All products'),live:true,html:`${cxHead('wholesail',`<span class="cxpill">${S.biz.src.length+HP.filter(p=>p.l<=2).length} sourced</span>`)}
+   <div class="cxbanner ws"><b>Find it here. Sell it anywhere.</b><span>Source a product once, then list it in any of your stores. Starter products are free to source.</span></div>
+   <nav class="cxchips" aria-label="Categories">${cxA('wholesail.crx','All',!cat?'on':'')}${Object.keys(HCATS).map(c=>cxA('wholesail.crx?cat='+c,HCATS[c],cat===c?'on':'')).join('')}</nav>
+   <div class="cxgrid">${list.map(P=>{const lock=P.l>L,src=hSourced().includes(P),best=hBestCities(P)[0];return cxA('wholesail.crx/p/'+P.id,`<span class="cxart" style="--h:${hHue(P.id)}">${cxArt(P.cat)}</span>${P.id===tr?'<span class="cxbadge hot">Trending</span>':src?'<span class="cxbadge ok">Sourced</span>':lock?`<span class="cxbadge">Level ${P.l}</span>`:''}<b>${esc(P.n)}</b><small>${HCATS[P.cat]} · ships from ${esc(hCity(P.from).n)}</small><span class="cxprice">${money(P.c)} <s>${money(P.s)}</s></span><small>Sells best in ${esc(best.n)}</small>`,'cxcard'+(lock?' lock':''))}).join('')}</div>${cxFoot('wholesail')}`}}
+function cxProduct(id){const P=HP.find(p=>p.id===id),L=hLvl(S.biz.xp),lock=P.l>L,src=hSourced().includes(P),fee=cxSrcFee(P),tr=S.biz.tr&&S.biz.tr.p===P.id&&S.biz.tr.until>Date.now();
+  const rows=HCITY.map(C=>({C,v:C.dem[P.cat]*(1-C.tax),sh:hShip({loc:C.id},P)})).sort((a,b)=>b.v-a.v),top=rows[0].v;
+  const stores=S.biz.list.filter(b=>b.type==='drop');
+  return{site:'wholesail',title:P.n+' · Wholesail',html:`${cxHead('wholesail')}<div class="cxdetail">
+   <div class="cxdart"><span class="cxart xl" style="--h:${hHue(P.id)}">${cxArt(P.cat)}</span></div>
+   <div class="cxdinfo"><small class="cxcrumb">${cxA('wholesail.crx','Wholesail')} › ${cxA('wholesail.crx?cat='+P.cat,HCATS[P.cat])}</small><h1>${esc(P.n)}</h1>${tr?'<span class="cxbadge hot">Trending: 2.5× demand right now</span>':''}
+    <div class="cxkv"><div><span>Supplier price</span><b>${money(P.c)}</b></div><div><span>Usually sells for</span><b>${money(P.s)}</b></div><div><span>Ships from</span><b>${esc(hCity(P.from).n)}</b></div><div><span>Demand</span><b>${(P.r*60).toFixed(0)} orders/h at full reputation</b></div></div>
+    ${lock?`<button class="btn" disabled>${ic('lock')}Unlocks at level ${P.l}</button>`:src?(stores.length?`<button class="btn" data-a="cxlist" data-p="${P.id}">${ic('plus')}Sell it in a store</button>`:`<button class="btn" data-a="tab" data-v="hustle">${ic('flame')}Open a store in Hustle first</button>`):`<button class="btn" data-a="cxsource" data-p="${P.id}">${ic('check')}Source it · ${money(fee)} sample order</button>`}
+    ${src&&!lock?'<p class="cxnote">Sourced. You can list it in any of your dropshipping stores.</p>':''}</div></div>
+   <section class="cxsec"><h2>Where it sells best</h2><p class="cxnote">Demand for ${HCATS[P.cat].toLowerCase()} after tax, with shipping from ${esc(hCity(P.from).n)}.</p><div class="cxtable">${rows.map(({C,v,sh})=>`<div class="cxtr"><b>${esc(C.n)}</b><span>${hBar(v/top)}</span><span>${C.dem[P.cat].toFixed(1)}× demand</span><span>${Math.round(C.tax*100)}% tax</span><span>${money(sh.cost)} · ${sh.days} days</span></div>`).join('')}</div></section>${cxFoot('wholesail')}`}}
+
+/* luxury marketplaces: vaultique, revvo, keyhaus, jetsetr */
+function cxShop(k,cat){const X=CXS[k],items=HAS.filter(A=>A.site===k&&(!cat||A.cat===cat)).sort((a,b)=>a.base-b.base);const own=S.biz.assets;
+  return{site:k,title:X.n+(cat?' · '+CXCAT[cat]:''),live:true,html:`${cxHead(k,cxA('crowex.crx/vault',`${ic('lock')}My vault`,'cxpill'))}
+   <div class="cxbanner lux"><b>${esc(X.tag)}.</b><span>Prices move in cycles. Buy low, sell high. We charge ${H_BUYFEE*100}% when you buy and ${H_SELLFEE*100}% when you sell.</span></div>
+   ${X.cats.length>1?`<nav class="cxchips" aria-label="Categories">${cxA(k+'.crx','Everything',!cat?'on':'')}${X.cats.map(c=>cxA(k+'.crx?cat='+c,CXCAT[c],cat===c?'on':'')).join('')}</nav>`:''}
+   <div class="cxgrid lux">${items.map(A=>{const n=own.filter(o=>o.k===A.k).length;return cxA(k+'.crx/i/'+A.k,`${cxAssetArt(A)}${n?`<span class="cxbadge ok">You own ${n}</span>`:''}<small class="cxbrandname">${esc(A.b)}</small><b>${esc(A.n)}</b><span class="cxprice">${hShort(hBuyPrice(A))}</span>${cxPct(cxChg(A))}${cxSpark(A)}`,'cxcard')}).join('')}</div>${cxFoot(k)}`}}
+function cxItem(key){const A=hAsset(key),k=A.site,X=CXS[k],v=hVal(A),own=S.biz.assets.filter(o=>o.k===A.k),w=hWallet();
+  const per=x=>money(v*x/100/60);
+  const facts=[A.rent?`<div><span>Rent</span><b>${per(A.rent)}/min</b></div>`:'',A.up?`<div><span>Upkeep</span><b>−${per(A.up)}/min</b></div>`:'',A.dep?`<div><span>Wear</span><b>−${A.dep}% condition/hour, down to ${Math.round((A.fl||0)*100)}%</b></div>`:`<div><span>Wear</span><b>Keeps its condition</b></div>`,`<div><span>Price cycle</span><b>about ${Math.round(A.P)} h, ±${Math.round(A.vol*100)}%</b></div>`,A.where?`<div><span>Location</span><b>${esc(hCity(A.where).n)}</b></div>`:''].join('');
+  return{site:k,title:`${A.b} ${A.n} · ${X.n}`,live:true,html:`${cxHead(k,cxA('crowex.crx/vault',`${ic('lock')}My vault`,'cxpill'))}<div class="cxdetail">
+   <div class="cxdart">${cxAssetArt(A).replace('class="cxart"','class="cxart xl"')}</div>
+   <div class="cxdinfo"><small class="cxcrumb">${cxA(k+'.crx',X.n)} › ${cxA(k+'.crx'+(X.cats.length>1?'?cat='+A.cat:''),CXCAT[A.cat])}</small><small class="cxbrandname">${esc(A.b)}</small><h1>${esc(A.n)}</h1><p class="cxdesc">${esc(A.d)}</p>
+    <div class="cxpricebig"><b>${money(hBuyPrice(A))}</b>${cxPct(cxChg(A))}<small>incl. ${H_BUYFEE*100}% buyer fee · 6 h change</small></div>${cxSpark(A).replace('class="cxspark','class="cxspark big')}<small class="cxnote">Last 12 hours</small>
+    <div class="cxkv">${facts}</div>
+    <button class="btn" data-a="cxbuy" data-k="${A.k}" ${w+1e-9<hBuyPrice(A)?'disabled':''}>${w+1e-9<hBuyPrice(A)?`You need ${money(hBuyPrice(A))} in your wallet`:`Buy for ${money(hBuyPrice(A))}`}</button>
+    ${own.length?`<div class="cxowned"><h3>You own ${own.length}</h3>${own.map(o=>{const sv=hSellVal(o),pl=sv-o.paid;return `<div class="cxtr"><span>Bought ${ago(o.t)} for ${money(o.paid)}</span><span>Worth ${money(sv)} <small class="${pl>=0?'up':'down'}">${pl>=0?'+':'−'}${money(Math.abs(pl))}</small></span><button class="btn sm ghost" data-a="cxsell" data-id="${o.id}">Sell</button></div>`}).join('')}</div>`:''}</div></div>${cxFoot(k)}`}}
+function cxVault(){const H=S.biz,own=H.assets.map(o=>({o,A:hAsset(o.k)})).filter(x=>x.A).sort((a,b)=>hSellVal(b.o)-hSellVal(a.o));const tot=hAssetsVal(),paid=H.assets.reduce((t,o)=>t+o.paid,0);
+  const flow=H.assets.reduce((t,o)=>{const A=hAsset(o.k);return A?t+hVal(A)*((A.rent||0)-(A.up||0))/100/60:t},0);
+  return{site:'crowex',title:'My vault · Crowex',live:true,html:`<div class="cxhome"><div class="cxbar">${cxA('crowex.crx',`<span class="cxbig sm">${CROW}</span><b>crowex</b>`,'cxbrand')}<span class="cxpill">${ic('lock')}My vault</span></div>
+   <div class="cxnw"><div><span>Net worth</span><b>${money(hNet())}</b></div><div><span>Wallet</span><b>${money(totalEUR())}</b></div><div><span>Businesses</span><b>${money(H.list.reduce((t,b)=>t+b.bal,0))}</b></div><div><span>Assets</span><b>${money(tot)}</b><small class="${tot>=paid?'up':'down'}">${tot>=paid?'+':'−'}${money(Math.abs(tot-paid))} vs paid</small></div></div>
+   <div class="cxrent"><span class="grow"><b>Rent and upkeep</b><small>${flow>=0?'+':'−'}${money(Math.abs(flow))} a minute · ${H.rent>=0?money(H.rent)+' to collect':money(-H.rent)+' in unpaid bills'}</small></span><button class="btn sm" data-a="cxrent" ${Math.abs(H.rent)<.01?'disabled':''}>${H.rent>=0?'Collect':'Pay bills'}</button></div>
+   <section><h2>Your assets</h2>${own.length?`<div class="cxlist">${own.map(({o,A})=>{const sv=hSellVal(o),pl=sv-o.paid,c=hCond(o,A);return `<div class="cxrow">${cxAssetArt(A)}<span class="grow"><b>${esc(A.b)} ${esc(A.n)}</b><small>${CXCAT[A.cat]} · paid ${money(o.paid)}${A.dep?` · condition ${Math.round(c*100)}%`:''}${A.rent?` · rent ${money(hVal(A)*A.rent/100/60)}/min`:''}${A.up?` · upkeep ${money(hVal(A)*A.up/100/60)}/min`:''}</small></span><span class="cxval"><b>${money(sv)}</b><small class="${pl>=0?'up':'down'}">${pl>=0?'+':'−'}${money(Math.abs(pl))}</small></span><button class="btn sm ghost" data-a="cxsell" data-id="${o.id}">Sell</button></div>`}).join('')}</div>`:`<p class="cxnote">Nothing yet. Shop on ${['vaultique','revvo','keyhaus','jetsetr'].map(k=>cxA(k+'.crx',CXS[k].n)).join(', ')}.</p>`}</section>
+   <p class="cxnote">Values are what you’d get if you sold now, after the ${H_SELLFEE*100}% seller fee and any wear.</p></div>`}}
+function cxAtlas(){const cats=Object.keys(HCATS);
+  return{site:'atlas',title:'Atlas · City guide',html:`${cxHead('atlas')}<div class="cxbanner at"><b>Where should your business live?</b><span>Taxes come off every sale. Shipping is per order. Running costs are per minute. Demand changes what sells.</span></div>
+   <div class="cxcities">${HCITY.map(C=>{const best=cats.slice().sort((a,b)=>C.dem[b]-C.dem[a]).slice(0,2);return `<article class="cxcity"><h2>${esc(C.n)}</h2><p>${esc(C.d)}</p><div class="cxkv sm"><div><span>Tax</span><b>${Math.round(C.tax*100)}%</b></div><div><span>Shipping</span><b>${money(C.ship)}</b></div><div><span>Delivery</span><b>${C.days} days</b></div><div><span>Running cost</span><b>${money(C.op)}/min</b></div></div>
+    <div class="cxdem">${cats.map(c=>`<span><small>${HCATS[c]}</small>${hBar(C.dem[c]/1.5)}<em>${C.dem[c].toFixed(1)}×</em></span>`).join('')}</div><p class="cxbest">Best for ${best.map(c=>HCATS[c].toLowerCase()).join(' and ')}</p></article>`}).join('')}</div>${cxFoot('atlas')}`}}
+
+/* ---------- store websites ---------- */
+const cxFontOf=k=>(FONTS.find(f=>f.k===k)||FONTS[0]).f;
+function cxReviews(b){const names=['Mira K.','Jonah P.','Ines V.','Tomas R.','Priya S.','Leo M.','Hana O.','Sam D.'],lines=['Arrived faster than expected and works exactly as shown.','Bought one for me and one as a gift. No regrets.','Good quality for the price. Would order again.','Packaging was nicer than it needed to be.','It does what it says. My cat agrees.','Customer service answered in minutes.'];
+  const f=hSeed(b.site.slug),stars=b.type==='drop'?Math.max(2.5,Math.min(5,1.5+b.rep/28)):Math.min(5,3.6+(b.aw-1));
+  return{stars,list:[0,1,2].map(i=>({n:names[Math.floor((f*7+i*3)%names.length)],t:lines[Math.floor((f*11+i*2)%lines.length)],s:Math.max(1,Math.min(5,Math.round(stars+(i===2?-1:0))))}))}}
+function cxStoreHTML(b,s){const items=b.type==='drop'?b.items.map(it=>({P:HP.find(p=>p.id===it.p)||HP[0],price:it.price})):[{P:hProd(b),price:b.price}];const C=hCity(b.loc),sh=hShip(b,items[0].P),rv=cxReviews({...b,site:s});
+  const hero=s.hero||b.name,sub=s.sub||`${items.map(x=>x.P.n).join(', ')}, shipped from ${C.n}.`;
+  const logo=s.logo.shape==='none'?'':`<span class="cxlogo" style="--lb:${s.logo.bg};--lf:${s.logo.fg}" data-shape="${s.logo.shape}">${esc(s.logo.text)}</span>`;
+  return `<div class="ss st-${s.style}" style="--sb:${s.theme.bg};--sf:${s.theme.fg};--sa:${s.theme.ac};--sff:${cxFontOf(s.font)}">
+   ${s.bar?`<div class="ssbar">${esc(s.bar)}</div>`:''}
+   <nav class="ssnav"><span class="ssbrand">${logo}<b>${esc(b.name)}</b></span><span class="sslinks"><span>Shop</span>${s.sec.about&&s.about?'<span>About</span>':''}${s.sec.faq?'<span>Help</span>':''}<span class="sscart">Cart (0)</span></span></nav>
+   <header class="sshero"><div><h1>${esc(hero)}</h1><p>${esc(sub)}</p><span class="ssbtn">Shop now</span></div><div class="ssheroart">${items.slice(0,3).map(x=>`<span class="cxart" style="--h:${hHue(x.P.id)}">${cxArt(x.P.cat)}</span>`).join('')}</div></header>
+   ${s.sec.trust?`<div class="sstrust"><span>Ships in ${sh.days} days from ${esc(C.n)}</span><span>30-day returns</span><span>Secure checkout with Crowex Pay</span></div>`:''}
+   <section class="ssgrid">${items.map(x=>`<article><span class="cxart" style="--h:${hHue(x.P.id)}">${cxArt(x.P.cat)}</span><b>${esc(x.P.n)}</b><span class="ssprice">${money(x.price)}</span>${s.sec.reviews?cxStars(rv.stars):''}<span class="ssbtn sm" data-a="cxcart">Add to cart</span></article>`).join('')}</section>
+   ${s.sec.reviews?`<section class="ssrev"><h2>What customers say</h2><div>${rv.list.map(r=>`<blockquote>${cxStars(r.s)}<p>“${esc(r.t)}”</p><cite>${esc(r.n)}</cite></blockquote>`).join('')}</div></section>`:''}
+   ${s.sec.about&&s.about?`<section class="ssabout"><h2>About ${esc(b.name)}</h2><p>${esc(s.about)}</p></section>`:''}
+   ${s.sec.faq?`<section class="ssfaq"><h2>Questions</h2><details><summary>How long does shipping take?</summary><p>About ${sh.days} days. Orders leave ${esc(C.n)} within a day.</p></details><details><summary>Can I return it?</summary><p>Yes, within 30 days, no questions asked.</p></details><details><summary>Where are you based?</summary><p>${esc(C.n)}. ${esc(C.d)}</p></details></section>`:''}
+   <footer class="ssft"><span>© ${new Date().getFullYear()} ${esc(b.name)}</span><span>${esc(s.slug)}.crx · hosted on Crowex</span></footer></div>`}
+function cxStoreSite(b){const sc=hSiteScore(b);return{site:'store',title:b.name,html:`<div class="cxowner"><span class="grow"><b>Your store</b> · site score ${sc.score}/100 · ${esc(hCity(b.loc).n)}</span><button class="btn sm" data-a="cxopen" data-u="storefront.crx/edit/${b.id}">${ic('studio')}Edit site</button><button class="btn sm ghost" data-a="hbiz" data-id="${b.id}">Manage</button></div>${cxStoreHTML(b,b.site)}`}}
+function cxStorefront(){const stores=S.biz.list.filter(b=>b.site);
+  return{site:'storefront',title:'Storefront',html:`${cxHead('storefront')}<div class="cxbanner sf"><b>Your store deserves a real website.</b><span>Logo, colors, fonts, words, sections. A better site score sells more, up to 25% more than average.</span></div>
+   ${stores.length?`<div class="cxlist">${stores.map(b=>{const sc=hSiteScore(b).score;return `<div class="cxrow"><span class="cxlogo" style="--lb:${b.site.logo.bg};--lf:${b.site.logo.fg}" data-shape="${b.site.logo.shape}">${esc(b.site.logo.text)}</span><span class="grow"><b>${esc(b.name)}</b><small>${esc(b.site.slug)}.crx · score ${sc}/100</small>${hBar(sc/100,sc<55?'warn':'')}</span><button class="btn sm" data-a="cxopen" data-u="storefront.crx/edit/${b.id}">Edit</button><button class="btn sm ghost" data-a="cxopen" data-u="${b.site.slug}.crx">Visit</button></div>`}).join('')}</div>`:`<p class="cxnote">You don’t have a store yet. Open one in ${cxA('crowex.crx','Hustle')} at level 2, then build its site here.</p>`}${cxFoot('storefront')}`}}
+function cxBuilder(id){const b=hFind(id);const d=clone(b.site);let nm=b.name;
+  const sw=(k,v,cur,label,style)=>`<button type="button" class="${k==='theme'?'cxsw':'cxopt'}" data-sf="${k}" data-v="${esc(v)}" aria-pressed="${cur===v}" ${style?`style="${style}"`:''}>${label}</button>`;
+  return{site:'storefront',title:'Edit '+b.name+' · Storefront',html:`${cxHead('storefront',cxA(b.site.slug+'.crx',`${ic('globe')}${esc(b.site.slug)}.crx`,'cxpill'))}
+   <div class="cxbuild"><div class="cxctl" id="sfctl">
+    <section><h2>Basics</h2><label class="field"><span>Store name</span><input id="sfname" maxlength="24" value="${esc(b.name)}"></label>
+     <label class="field"><span>Address</span><span class="cxslug"><input id="sfslug" maxlength="24" value="${esc(d.slug)}" autocapitalize="none" spellcheck="false"><em>.crx</em></span><small class="cxhint" id="sfslugh"></small></label></section>
+    <section><h2>Logo</h2><div class="cxopts">${HSHAPES.map(v=>sw('shape',v,d.logo.shape,v==='none'?'No logo':`<span class="cxlogo" data-shape="${v}" style="--lb:var(--ink);--lf:#0a0a0b">A</span>`)).join('')}</div>
+     <div class="cxrow2"><label class="field"><span>Letters</span><input id="sflt" maxlength="2" value="${esc(d.logo.text)}" autocapitalize="characters"></label><label class="field"><span>Mark color</span><input type="color" id="sflf" value="${d.logo.fg}"></label><label class="field"><span>Background</span><input type="color" id="sflb" value="${d.logo.bg}"></label></div></section>
+    <section><h2>Colors</h2><div class="cxopts th">${HTHEMES.map((T,i)=>`<button type="button" class="cxsw" data-sf="theme" data-v="${i}" aria-label="${T.n} theme" title="${T.n}" style="--a:${T.bg};--b:${T.ac};--c:${T.fg}" aria-pressed="${d.theme.bg===T.bg&&d.theme.fg===T.fg&&d.theme.ac===T.ac}"><i></i></button>`).join('')}</div>
+     <div class="cxrow2"><label class="field"><span>Background</span><input type="color" id="sfbg" value="${d.theme.bg}"></label><label class="field"><span>Text</span><input type="color" id="sffg" value="${d.theme.fg}"></label><label class="field"><span>Buttons</span><input type="color" id="sfac" value="${d.theme.ac}"></label></div><small class="cxhint" id="sfct"></small></section>
+    <section><h2>Type and style</h2><div class="cxopts">${FONTS.map(f=>sw('font',f.k,d.font,`<span style="font-family:${esc(f.f)}">${esc(f.n)}</span>`)).join('')}</div><div class="cxopts" style="margin-top:8px">${Object.keys(HSTYLE).map(k=>sw('style',k,d.style,HSTYLE[k])).join('')}</div></section>
+    <section><h2>Words</h2><label class="field"><span>Headline</span><input id="sfhero" maxlength="60" value="${esc(d.hero)}" placeholder="${esc(b.name)}"></label><label class="field"><span>Under the headline</span><input id="sfsub" maxlength="120" value="${esc(d.sub)}" placeholder="What you sell, in one line"></label><label class="field"><span>Announcement bar</span><input id="sfbar" maxlength="60" value="${esc(d.bar)}" placeholder="Free shipping this week"></label></section>
+    <section><h2>Sections</h2>${[['reviews','Customer reviews'],['trust','Shipping and returns badges'],['faq','Questions'],['about','About us']].map(([k,l])=>`<label class="item cxtog"><span class="grow">${l}</span><span class="sw"><input type="checkbox" data-sec="${k}" ${d.sec[k]?'checked':''}><i></i></span></label>`).join('')}
+     <label class="field"><span>About us</span><textarea id="sfabout" rows="4" maxlength="400" placeholder="Who you are and why you started">${esc(d.about)}</textarea></label></section>
+   </div><div class="cxprev"><div class="cxscore" id="sfscore"></div><div class="cxframe"><div class="cxframebar"><i></i><i></i><i></i><span id="sfurl">${esc(d.slug)}.crx</span></div><div class="cxframein" id="sfprev"></div></div></div></div>`,
+   mount:el=>{const prev=$('#sfprev',el),sc=$('#sfscore',el);let tm=0;
+    const draw=()=>{const tmp=Object.assign({},b,{name:nm,site:d});prev.innerHTML=cxStoreHTML(tmp,d);const r=hSiteScore(tmp);
+      sc.innerHTML=`<div class="cxsh"><b>${r.score}</b><span>/100 site score<small>${r.score>=80?'This site converts well.':r.score>=55?'Good start. A few changes will sell more.':'This site is costing you sales.'} Sales ×${(.8+.45*r.score/100).toFixed(2)}</small></span></div>${hBar(r.score/100,r.score<55?'warn':'')}<ul>${r.tips.map(t=>`<li class="${t.ok?'ok':''}">${ic(t.ok?'check':'plus')}<span>${esc(t.t)}</span><em>+${t.pts}</em></li>`).join('')}</ul>`;
+      const ct=hContrast(d.theme.fg,d.theme.bg);$('#sfct',el).textContent=ct>=4.5?`Text contrast ${ct.toFixed(1)}:1. Easy to read.`:`Text contrast ${ct.toFixed(1)}:1. Hard to read: pick colors further apart.`;$('#sfct',el).className='cxhint'+(ct>=4.5?'':' bad')};
+    const commit=()=>{clearTimeout(tm);tm=setTimeout(()=>{const slugOk=cxSlugCheck();b.site=hSiteClean(d,b);if(!slugOk)b.site.slug=hFind(id).site.slug;const n2=nm.trim().slice(0,24);if(n2)b.name=n2;hFixSlugs(S.biz.list);d.slug=b.site.slug;save()},250)};
+    const cxSlugCheck=()=>{const v=hSlugify(d.slug),h=$('#sfslugh',el),taken=CX_RESERVED.includes(v)||S.biz.list.some(x=>x!==b&&x.site&&x.site.slug===v);let ok=v.length>=3&&!taken;h.textContent=v.length<3?'At least 3 letters or numbers.':taken?`${v}.crx is taken.`:`${v}.crx is yours.`;h.className='cxhint'+(ok?' ok':' bad');$('#sfurl',el).textContent=(ok?v:b.site.slug)+'.crx';if(ok)d.slug=v;return ok};
+    const upd=()=>{draw();commit()};
+    $('#sfctl',el).addEventListener('click',e=>{const t=e.target.closest('[data-sf]');if(!t)return;const k=t.dataset.sf,v=t.dataset.v;
+      if(k==='shape')d.logo.shape=v;if(k==='font')d.font=v;if(k==='style')d.style=v;if(k==='theme'){const T=HTHEMES[+v];d.theme={bg:T.bg,fg:T.fg,ac:T.ac};d.logo.bg=T.ac;d.logo.fg=T.bg;['sfbg','sffg','sfac'].forEach((x,i)=>$('#'+x,el).value=[T.bg,T.fg,T.ac][i]);$('#sflb',el).value=T.ac;$('#sflf',el).value=T.bg}
+      $$(`[data-sf="${k}"]`,el).forEach(x=>x.setAttribute('aria-pressed',x===t));upd()});
+    const bind=(sel,f)=>{const i=$(sel,el);if(i)i.addEventListener('input',()=>{f(i.value);upd()})};
+    bind('#sfname',v=>{const was=hInitials(nm);nm=v;if(!d.logo.text||d.logo.text===was){d.logo.text=hInitials(v);$('#sflt',el).value=d.logo.text}});
+    bind('#sfslug',v=>{d.slug=v;cxSlugCheck()});bind('#sflt',v=>{d.logo.text=v.replace(/[^A-Za-z0-9&]/g,'').toUpperCase().slice(0,2)});
+    bind('#sflf',v=>d.logo.fg=v);bind('#sflb',v=>d.logo.bg=v);bind('#sfbg',v=>{d.theme.bg=v;$$('[data-sf=theme]',el).forEach(x=>x.setAttribute('aria-pressed','false'))});bind('#sffg',v=>{d.theme.fg=v;$$('[data-sf=theme]',el).forEach(x=>x.setAttribute('aria-pressed','false'))});bind('#sfac',v=>{d.theme.ac=v;$$('[data-sf=theme]',el).forEach(x=>x.setAttribute('aria-pressed','false'))});
+    bind('#sfhero',v=>d.hero=v);bind('#sfsub',v=>d.sub=v);bind('#sfbar',v=>d.bar=v);bind('#sfabout',v=>d.about=v);
+    $$('[data-sec]',el).forEach(i=>i.addEventListener('change',()=>{d.sec[i.dataset.sec]=i.checked;upd()}));
+    cxSlugCheck();draw()}}}
+function cx404(host){return{site:'crowex',title:'Not found · Crowex',html:`<div class="cxhome cx404"><span class="cxbig">${CROW}</span><h1>${esc(host)}.crx doesn’t exist</h1><p class="cxnote">Nobody has built a site here yet. Check the address, or search Crowex instead.</p><div class="cxrow2">${cxA('crowex.crx','Crowex home','btn')}${cxA('crowex.crx/search?q='+encodeURIComponent(host),'Search for it','btn ghost')}</div></div>`}}
+
+/* ---------- actions ---------- */
+function cxBuySheet(A){const p=hBuyPrice(A);openSheet('Buy '+A.n,`<div class="cxsheetart">${cxAssetArt(A)}<span class="grow"><small>${esc(A.b)}</small><b>${esc(A.n)}</b></span></div><div class="group"><div class="kv"><span>Price</span><b>${money(hVal(A))}</b></div><div class="kv"><span>Buyer fee (${H_BUYFEE*100}%)</span><b>${money(p-hVal(A))}</b></div><div class="kv"><span>Total</span><b>${money(p)}</b></div><div class="kv"><span>Selling it later</span><b>${H_SELLFEE*100}% fee${A.dep?`, and it wears ${A.dep}%/hour`:''}</b></div>${A.rent?`<div class="kv"><span>Rent</span><b>about ${money(hVal(A)*A.rent/100/60)}/min</b></div>`:''}${A.up?`<div class="kv"><span>Upkeep</span><b>about ${money(hVal(A)*A.up/100/60)}/min</b></div>`:''}</div>
+  <button class="btn" id="cxbuygo" style="margin-top:16px">Pay ${money(p)} from your wallet</button><p class="note">The price is locked when you tap. You have ${money(hWallet())}.</p>`,el=>{$('#cxbuygo',el).addEventListener('click',()=>{const now=hBuyPrice(A);if(!hPay(now,`${A.b} ${A.n}`,'Assets'))return;S.biz.assets.push({id:uid(),k:A.k,paid:r2(now),t:Date.now()});logEv(`Bought ${A.b} ${A.n} for ${money(now)}`);hAch();save();closeSheet();toast(`${A.n} is yours`);cxRefresh()})})}
+function cxSellSheet(o){const A=hAsset(o.k);if(!A)return;const v=hSellVal(o),pl=v-o.paid;openSheet('Sell '+A.n,`<div class="cxsheetart">${cxAssetArt(A)}<span class="grow"><small>${esc(A.b)}</small><b>${esc(A.n)}</b></span></div><div class="group"><div class="kv"><span>Market price</span><b>${money(hVal(A))}</b></div>${A.dep?`<div class="kv"><span>Condition</span><b>${Math.round(hCond(o,A)*100)}%</b></div>`:''}<div class="kv"><span>Seller fee (${H_SELLFEE*100}%)</span><b>−${money(hVal(A)*hCond(o,A)*H_SELLFEE)}</b></div><div class="kv"><span>You get</span><b>${money(v)}</b></div><div class="kv"><span>You paid</span><b>${money(o.paid)}</b></div><div class="kv"><span>${pl>=0?'Profit':'Loss'}</span><b class="${pl>=0?'up':'down'}">${pl>=0?'+':'−'}${money(Math.abs(pl))}</b></div></div>
+  <button class="btn" id="cxsellgo" style="margin-top:16px">Sell for ${money(v)}</button>`,el=>{$('#cxsellgo',el).addEventListener('click',()=>{const i=S.biz.assets.indexOf(o);if(i<0)return closeSheet();const now=hSellVal(o);S.biz.assets.splice(i,1);hCredit(now,`Sold ${A.b} ${A.n}`,'Assets');if(now>o.paid)hEarn(now-o.paid);logEv(`Sold ${A.b} ${A.n} for ${money(now)}`);save();closeSheet();toast(`Sold for ${money(now)}`);cxRefresh()})})}
+function cxListSheet(P){const stores=S.biz.list.filter(b=>b.type==='drop'),L=hLvl(S.biz.xp);openSheet('Sell '+P.n,`<p class="note" style="margin-top:0">A product page costs ${money(40)} from your wallet. Each store sells up to ${hSlots(L)} product${hSlots(L)>1?'s':''} at your level.</p><div class="group">${stores.map(b=>{const has=b.items.some(x=>x.p===P.id),full=b.items.length>=hSlots(L);return `<button class="item" data-cxl="${b.id}" ${has||full?'disabled':''}><span class="grow">${esc(b.name)}<br><small class="sub">${esc(hCity(b.loc).n)} · demand ${hCity(b.loc).dem[P.cat].toFixed(1)}× · ${b.items.length} of ${hSlots(L)} products</small></span>${has?'<span class="pill ok">Selling</span>':full?'<span class="pill">Full</span>':ic('chev')}</button>`}).join('')}</div><p class="note">To replace a product in a full store, open the store in Hustle and choose Swap a product.</p>`,el=>{el.addEventListener('click',e=>{const t=e.target.closest('[data-cxl]');if(!t||t.disabled)return;const b=hFind(t.dataset.cxl);if(!b||b.items.length>=hSlots(L)||b.items.some(x=>x.p===P.id))return;if(!hPay(40,'Product page · '+b.name,'Business'))return;b.items.push({p:P.id,price:P.s});logEv(`${b.name} now sells ${P.n}`);save();closeSheet();toast(`${b.name} now sells ${P.n}`);cxRefresh()})})}
+Object.assign(A,{
+ cxopen:t=>{closeSheet(true);go('browse');setTimeout(()=>cxGo(t.dataset.u),30)},
+ cxsource:t=>{const P=HP.find(p=>p.id===t.dataset.p);if(!P||P.l>hLvl(S.biz.xp)||hSourced().includes(P))return;const fee=cxSrcFee(P);if(fee&&!hPay(fee,'Sample order · '+P.n,'Business'))return;S.biz.src.push(P.id);logEv('Sourced '+P.n);save();toast(P.n+' sourced');cxRefresh()},
+ cxlist:t=>{const P=HP.find(p=>p.id===t.dataset.p);if(P)cxListSheet(P)},
+ cxbuy:t=>{const A=hAsset(t.dataset.k);if(A)cxBuySheet(A)},
+ cxsell:t=>{const o=S.biz.assets.find(x=>x.id===t.dataset.id);if(o)cxSellSheet(o)},
+ cxrent:()=>{const H=S.biz;if(H.rent>=.01){const e=H.rent;H.rent=0;hCredit(e,'Rent collected','Income');hEarn(e);toast(`${money(e)} in rent collected`)}else if(H.rent<=-.01){const owe=-H.rent,pay=Math.min(owe,hWallet());if(pay<.01)return toast('Your wallet is empty');if(!hPay(pay,'Upkeep bills','Assets'))return;H.rent+=pay;toast(pay<owe?`Paid ${money(pay)}. ${money(owe-pay)} still due`:'Bills paid')}save();cxRefresh()},
+ cxcart:()=>toast('This is your own store. Customers buy here on their own while you run it in Hustle.')});
+document.addEventListener('click',e=>{const a=e.target.closest('#cxp a[data-cx]');if(!a)return;e.preventDefault();cxGo(a.dataset.cx)});
+/* CROWEX END */
 
 function boot(){migrate();hBoot();applySpace();lastActive=Date.now();loadRates();if(DESK&&S.settings.doh===false&&window.nocta.browserDoh)window.nocta.browserDoh(false);go(location.hash.slice(1)||(S.settings.space==='crypto'?'portfolio':'wallet'));if(DESK&&S.settings.tor&&!TOR.on&&!TOR.busy)torSet(true,true)}
 addEventListener('keydown',e=>{if((e.ctrlKey||e.metaKey)&&e.key.toLowerCase()==='l'&&K){e.preventDefault();if(cur==='browse'&&DESK&&$('#burl')&&$('#lock').classList.contains('off')){$('#burl').focus();$('#burl').select();return}

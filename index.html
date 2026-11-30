@@ -25,7 +25,7 @@
 <link rel="preload" href="assets/fonts/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/fonts.css">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Nocta","applicationCategory":"GameApplication","operatingSystem":"Windows 10, Windows 11, Linux, Web","softwareVersion":"2.3.0","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"A matte-black card wallet for role-play. Sample money only.","url":"https://oi3h.github.io/nocta/"}
+{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Nocta","applicationCategory":"GameApplication","operatingSystem":"Windows 10, Windows 11, Linux, Web","softwareVersion":"2.4.0","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"A matte-black card wallet for role-play. Sample money only.","url":"https://oi3h.github.io/nocta/"}
 </script>
 <style>
 /* Nocta site. One page in bands: announcement, hero, the role-play promise, features (with a card you can design),
@@ -315,6 +315,18 @@ section.band.alt{background:var(--bg2);border-top:1px solid var(--ln);border-bot
 @media (max-width:900px){.hustle{grid-template-columns:minmax(0,1fr)}}
 @media (max-width:560px){.ladder li{grid-template-columns:minmax(0,1fr) auto;padding:16px;gap:6px 12px}.ladder .lv{grid-column:1/-1;justify-self:start}.ladder::before{display:none}.hfacts{grid-template-columns:1fr 1fr}}
 
+
+/* crowex */
+.cxsites{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.cxs{display:grid;gap:6px;align-content:start;padding:16px;border:1px solid var(--ln);border-radius:var(--r2);background:var(--p1)}
+.cxs b{font:600 15px var(--mono);letter-spacing:-.01em}.cxs>span:last-child{color:var(--t2);font-size:14px}
+.cxm{width:34px;height:34px;border-radius:10px;display:grid;place-items:center;background:var(--c);color:#0b0b0c;font:700 16px var(--disp);margin-bottom:4px}
+.cxphones{margin-top:clamp(28px,4vw,48px)}
+.cxphones .phone{width:min(230px,23%)}
+.cxphones .phone:nth-child(2){margin-top:40px}.cxphones .phone:nth-child(3){margin-top:0}.cxphones .phone:nth-child(4){margin-top:40px}
+@media (max-width:900px){.cxsites{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:560px){.cxsites{gap:8px}.cxs{padding:12px}.cxs b{font-size:13px}.cxs>span:last-child{font-size:12.5px}.cxphones .phone{width:46%}.cxphones .phone:nth-child(n+3){display:none}}
+
 /* privacy */
 .priv{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
 .spec{border:1px solid var(--ln);border-radius:var(--r3);background:var(--p1);overflow:hidden}
@@ -465,7 +477,7 @@ dialog.dlg[open]{animation:pop .35s var(--spring)}
 </svg>
 
 <div class="announce" role="region" aria-label="Announcement">
-  <div class="wrap"><span class="new">New</span><span class="txt">Nocta 2.3 is out. Start at zero and earn your money in Hustle.</span><a href="#hustle">See how&nbsp;→</a></div>
+  <div class="wrap"><span class="new">New</span><span class="txt">Nocta 2.4: Crowex Web, a whole fictional internet with supercars, homes and your own store sites.</span><a href="#crowex">Take a look&nbsp;→</a></div>
 </div>
 
 <header class="top" id="top">
@@ -474,6 +486,7 @@ dialog.dlg[open]{animation:pop .35s var(--spring)}
     <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav" aria-label="Open menu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h16M4 16h16" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></button>
     <nav class="main" id="nav" aria-label="Main">
       <a href="#hustle">Hustle</a>
+      <a href="#crowex">Crowex</a>
       <a href="#features">Features</a>
       <a href="#crypto">Crypto</a>
       <a href="#privacy">Privacy</a>
@@ -490,9 +503,9 @@ dialog.dlg[open]{animation:pop .35s var(--spring)}
 <section class="hero" aria-labelledby="hero-h">
   <div class="wrap">
     <div class="copy">
-      <span class="pill"><span class="dot" aria-hidden="true"></span>Version 2.3 · free · role-play only</span>
+      <span class="pill"><span class="dot" aria-hidden="true"></span>Version 2.4 · free · role-play only</span>
       <h1 id="hero-h">Your money, <em>sealed.</em></h1>
-      <p class="lead">A matte-black card wallet you earn your way into. Start at zero, work gigs, run your own stores, then design cards, go ghost and trade crypto with what you made. It all stays encrypted on your device.</p>
+      <p class="lead">A matte-black card wallet you earn your way into. Start at zero, work gigs and run stores, then spend it on watches, supercars and homes on Crowex, a fictional web. It all stays encrypted on your device.</p>
       <div class="cta" id="hero-cta">
         <a class="btn pri lg" href="https://github.com/oi3h/nocta/releases/latest/download/Nocta-Setup.exe" data-dl="win" data-primary="win"><svg aria-hidden="true"><use href="#i-win"/></svg>Download for Windows</a>
         <a class="btn lg" href="app/" data-primary="web"><svg aria-hidden="true"><use href="#i-open"/></svg>Open in your browser</a>
@@ -501,7 +514,7 @@ dialog.dlg[open]{animation:pop .35s var(--spring)}
         <span class="ic" aria-hidden="true">!</span>
         <p><b>Sample money only.</b> Nocta is a game prop. It isn’t a bank, it can’t hold or move real money, and its card numbers don’t work anywhere.</p>
       </div>
-      <p class="fine">Version <bdi>2.3.0</bdi> · <bdi>Windows 10/11</bdi> · <bdi>151 MB</bdi> · also for Linux and phones · no sign-up</p>
+      <p class="fine">Version <bdi>2.4.0</bdi> · <bdi>Windows 10/11</bdi> · <bdi>151 MB</bdi> · also for Linux and phones · no sign-up</p>
     </div>
     <div class="stage" aria-hidden="true">
       <div class="phone"><img src="assets/img/p-wallet.webp" alt="" width="780" height="1688" fetchpriority="high"></div>
@@ -520,7 +533,7 @@ dialog.dlg[open]{animation:pop .35s var(--spring)}
 </section>
 
 <div class="marquee" aria-hidden="true">
-  <div class="track"><span>Hustle</span><span>Dropshipping</span><span>Card studio</span><span>Ghost mode</span><span>23 currencies</span><span>8 coins</span><span>QR scanning</span><span>Private browser</span><span>Tor mode</span><span>Console</span><span>Scam Spotter</span><span>12-word recovery</span><span>Hustle</span><span>Dropshipping</span><span>Card studio</span><span>Ghost mode</span><span>23 currencies</span><span>8 coins</span><span>QR scanning</span><span>Private browser</span><span>Tor mode</span><span>Console</span><span>Scam Spotter</span><span>12-word recovery</span></div>
+  <div class="track"><span>Crowex Web</span><span>Hustle</span><span>Dropshipping</span><span>Supercars</span><span>Card studio</span><span>Ghost mode</span><span>23 currencies</span><span>8 coins</span><span>QR scanning</span><span>Private browser</span><span>Tor mode</span><span>Console</span><span>Scam Spotter</span><span>12-word recovery</span><span>Crowex Web</span><span>Hustle</span><span>Dropshipping</span><span>Supercars</span><span>Card studio</span><span>Ghost mode</span><span>23 currencies</span><span>8 coins</span><span>QR scanning</span><span>Private browser</span><span>Tor mode</span><span>Console</span><span>Scam Spotter</span><span>12-word recovery</span></div>
 </div>
 
 <!-- the promise -->
@@ -552,7 +565,31 @@ dialog.dlg[open]{animation:pop .35s var(--spring)}
         <div class="phone"><img src="assets/img/p-open.webp" alt="Opening your own brand and picking a product line" width="780" height="1688" loading="lazy"></div>
       </div>
     </div>
-    <div class="facts hfacts reveal"><div class="fact"><b>7</b><span>gigs</span></div><div class="fact"><b>4</b><span>kinds of income</span></div><div class="fact"><b>15</b><span>achievements</span></div><div class="fact"><b>8 h</b><span>of earning while away</span></div></div>
+    <div class="facts hfacts reveal"><div class="fact"><b>7</b><span>gigs</span></div><div class="fact"><b>4</b><span>kinds of income</span></div><div class="fact"><b>20</b><span>achievements</span></div><div class="fact"><b>8 h</b><span>of earning while away</span></div></div>
+  </div>
+</section>
+
+<!-- crowex -->
+<section class="band alt" id="crowex" aria-labelledby="crowex-h">
+  <div class="wrap">
+    <div class="head reveal"><span class="eyebrow">Crowex Web · new in 2.4</span><h2 id="crowex-h">A whole internet. <em>None of it real.</em></h2><p>The browser tab is now Crowex, a fictional web full of sites ending in .crx. Find products to sell, invest in things you can park, and give every store its own website.</p></div>
+    <div class="cxsites reveal">
+      <div class="cxs"><span class="cxm" style="--c:#ff8a3d">W</span><b>wholesail.crx</b><span>25 products to source and sell, with where each one sells best</span></div>
+      <div class="cxs"><span class="cxm" style="--c:#d8b56a">V</span><b>vaultique.crx</b><span>Watches, collector cards, sneakers and fashion</span></div>
+      <div class="cxs"><span class="cxm" style="--c:#ff4d3d">R</span><b>revvo.crx</b><span>From a hatchback that mostly starts to a 1967 classic</span></div>
+      <div class="cxs"><span class="cxm" style="--c:#6fb7ff">K</span><b>keyhaus.crx</b><span>Homes that pay rent, up to a private island with sharks</span></div>
+      <div class="cxs"><span class="cxm" style="--c:#9fd8d0">J</span><b>jetsetr.crx</b><span>Private jets and yachts, with upkeep to match</span></div>
+      <div class="cxs"><span class="cxm" style="--c:#a7e07b">A</span><b>atlas.crx</b><span>8 cities with their own taxes, shipping and demand</span></div>
+      <div class="cxs"><span class="cxm" style="--c:#c9b8ff">S</span><b>storefront.crx</b><span>Build your store’s site: logo, colors, fonts, words, sections</span></div>
+      <div class="cxs"><span class="cxm" style="--c:#e9e6df">★</span><b>yourstore.crx</b><span>Your site goes live. A better site score sells up to 25% more</span></div>
+    </div>
+    <div class="phones cxphones reveal">
+      <div class="phone"><img src="assets/img/p-cx-home.webp" alt="Crowex home page with search and site tiles" width="780" height="1688" loading="lazy"></div>
+      <div class="phone"><img src="assets/img/p-cx-car.webp" alt="A supercar for sale on revvo.crx with its price trend" width="780" height="1688" loading="lazy"></div>
+      <div class="phone"><img src="assets/img/p-cx-store.webp" alt="A player’s own store website at standtall.crx" width="780" height="1688" loading="lazy"></div>
+      <div class="phone"><img src="assets/img/p-cx-vault.webp" alt="My vault: net worth, rent and owned assets" width="780" height="1688" loading="lazy"></div>
+    </div>
+    <div class="facts hfacts reveal"><div class="fact"><b>34</b><span>things to buy</span></div><div class="fact"><b>8</b><span>cities</span></div><div class="fact"><b>3</b><span>products per store</span></div><div class="fact"><b>100</b><span>point site score</span></div></div>
   </div>
 </section>
 
@@ -591,7 +628,7 @@ dialog.dlg[open]{animation:pop .35s var(--spring)}
         <div class="t-wide-img"><img src="assets/img/d-markets.webp" alt="The Markets page showing a stock chart and a watchlist" width="1600" height="1000" loading="lazy"></div>
       </article>
       <article class="tile t-browse reveal">
-        <span class="tag">Desktop only</span><h3>A private browser, built in</h3><p>Blocks trackers, strips tracking codes from links, uses encrypted DNS and forgets everything when you close it. Tor mode can route Nocta through Tor to hide your IP.</p>
+        <span class="tag">Desktop</span><h3>The real web, still private</h3><p>Type a normal address in Crowex and the desktop app opens it in a private browser. It blocks trackers, strips tracking codes, uses encrypted DNS and forgets everything. Tor mode can hide your IP.</p>
         <div class="browser-mini" aria-hidden="true">
           <div class="bar"><svg width="14" height="14" class="lock"><use href="#i-lock"/></svg>news.example.com</div>
           <div class="list"><div>googletagmanager.com<b>blocked</b></div><div>connect.facebook.net<b>blocked</b></div><div>bat.bing.com<b>blocked</b></div></div>
@@ -708,6 +745,7 @@ dialog.dlg[open]{animation:pop .35s var(--spring)}
         <button type="button" role="tab" aria-selected="false" data-shot="2" tabindex="-1">Markets</button>
         <button type="button" role="tab" aria-selected="false" data-shot="3" tabindex="-1">Console</button>
         <button type="button" role="tab" aria-selected="false" data-shot="4" tabindex="-1">Crypto</button>
+        <button type="button" role="tab" aria-selected="false" data-shot="5" tabindex="-1">Crowex</button>
       </div>
       <span class="note">Windows 10 and 11 · Linux</span>
     </div>
@@ -719,6 +757,7 @@ dialog.dlg[open]{animation:pop .35s var(--spring)}
         <img src="assets/img/d-markets.webp" alt="Nocta desktop Markets page" width="1600" height="1000" loading="lazy">
         <img src="assets/img/d-console.webp" alt="Nocta desktop Console with an ASCII-art welcome" width="1600" height="1000" loading="lazy">
         <img src="assets/img/d-portfolio.webp" alt="Nocta Crypto portfolio on desktop" width="1600" height="1000" loading="lazy">
+        <img src="assets/img/d-cx-builder.webp" alt="Building a store website on storefront.crx with a live preview and site score" width="1600" height="1000" loading="lazy">
       </div>
     </figure>
     <div class="deskfeat">
@@ -749,9 +788,9 @@ dialog.dlg[open]{animation:pop .35s var(--spring)}
   <div class="wrap">
     <div class="head reveal"><span class="eyebrow">What’s new</span><h2 id="new-h">Shipping, <em>steadily.</em></h2></div>
     <div class="changes">
-      <article class="ch now reveal"><span class="v">2.3.0 · latest</span><h3>Earn every euro</h3><ul><li>New accounts start at zero</li><li>Hustle: 7 gigs with energy and XP levels</li><li>Dropshipping stores, your own brand and a subscription app</li><li>Businesses keep earning while you’re away</li><li>15 achievements and a daily streak</li></ul></article>
+      <article class="ch now reveal"><span class="v">2.4.0 · latest</span><h3>Crowex Web</h3><ul><li>A fictional internet replaces the Browse tab</li><li>Source products on wholesail.crx, up to 3 per store</li><li>Buy watches, cards, sneakers, cars, homes, jets and yachts</li><li>8 cities with their own taxes, shipping and demand</li><li>A website builder and a live .crx site for every store</li></ul></article>
+      <article class="ch reveal"><span class="v">2.3.0</span><h3>Earn every euro</h3><ul><li>New accounts start at zero</li><li>Hustle: 7 gigs with energy and XP levels</li><li>Dropshipping stores, your own brand and a subscription app</li><li>Businesses keep earning while you’re away</li><li>Achievements and a daily streak</li></ul></article>
       <article class="ch reveal"><span class="v">2.2.0</span><h3>Install like a real app</h3><ul><li>One-file Windows setup with its own interface</li><li>Matching uninstaller, with an option to keep your wallet</li><li>New app icon, drawn for every size from 16 to 256 px</li><li>File details on Nocta.exe: name, version, copyright</li></ul></article>
-      <article class="ch reveal"><span class="v">2.1.0</span><h3>Welcome, currencies and Crypto</h3><ul><li>Sign-up, log-in and a first-card maker</li><li>7-step guided tour</li><li>23 currencies and exchange between any two</li><li>Nocta and Nocta Crypto spaces</li><li>Delete account</li></ul></article>
     </div>
   </div>
 </section>
@@ -759,7 +798,7 @@ dialog.dlg[open]{animation:pop .35s var(--spring)}
 <!-- download -->
 <section class="band alt" id="download" aria-labelledby="dl-h">
   <div class="wrap">
-    <div class="head reveal"><span class="eyebrow">Download</span><h2 id="dl-h">Get Nocta. <em>It’s free.</em></h2><p>Version 2.3.0. Every file comes straight from the project’s GitHub releases.</p></div>
+    <div class="head reveal"><span class="eyebrow">Download</span><h2 id="dl-h">Get Nocta. <em>It’s free.</em></h2><p>Version 2.4.0. Every file comes straight from the project’s GitHub releases.</p></div>
     <div class="dls">
       <article class="dl main reveal">
         <img class="ico" src="assets/img/icon-512.png" alt="" width="112" height="112" loading="lazy">
@@ -810,6 +849,7 @@ dialog.dlg[open]{animation:pop .35s var(--spring)}
     <div class="faq reveal">
       <details><summary>Is any of this real money?<span class="pm" aria-hidden="true"></span></summary><div class="a"><p><b>No.</b> Nocta is a role-play prop. Every balance, card number, price and payment is sample data inside the app. It can’t connect to a bank or a card network, and its card numbers don’t work anywhere.</p><p>Please don’t use it to trick anyone into thinking they’ve been paid.</p></div></details>
       <details><summary>How do I get money in Nocta?<span class="pm" aria-hidden="true"></span></summary><div class="a"><p>You earn it in the <b>Hustle</b> tab. Every new account starts at zero. Work gigs for your first euros, open a dropshipping store at level 2, launch your own brand at level 6 and a subscription app at level 10.</p><p>Gigs use energy, which refills over time. Businesses keep earning while you’re away, for up to 8 hours, and you withdraw their balance to your wallet.</p></div></details>
+      <details><summary>What is Crowex Web?<span class="pm" aria-hidden="true"></span></summary><div class="a"><p>A fictional internet inside Nocta. Sites end in <b>.crx</b>: wholesail.crx for products to sell, vaultique, revvo, keyhaus and jetsetr for things to buy, atlas.crx for cities, and storefront.crx to build your stores’ websites. Nothing on Crowex leaves your device.</p><p>On desktop, a normal address like duckduckgo.com opens the real web in a private browser. On a phone it opens in your phone’s browser.</p></div></details>
       <details><summary>Windows says “Windows protected your PC”. Is it safe?<span class="pm" aria-hidden="true"></span></summary><div class="a"><p>That blue screen appears because Nocta is new and isn’t code-signed yet, so Windows doesn’t recognise it. It isn’t a virus warning. Choose <b>More info</b>, then <b>Run anyway</b>.</p><p>If your browser asks whether to keep the file, choose <b>Keep</b>.</p></div></details>
       <details><summary>Where is my wallet stored?<span class="pm" aria-hidden="true"></span></summary><div class="a"><p>Only on the device you use, encrypted. On desktop it’s in your user folder. In a browser it’s in that browser’s storage for this site. Nothing is uploaded, so each device has its own wallet. To move it, use <b>Settings › Backup</b> and restore with the code on the other device.</p></div></details>
       <details><summary>I forgot my passcode.<span class="pm" aria-hidden="true"></span></summary><div class="a"><p>On the log-in page, choose <b>Forgot passcode?</b> and enter your 12-word recovery phrase. If you lost both, nobody can open the vault, including us. You can delete the account from the same page and start again.</p></div></details>
